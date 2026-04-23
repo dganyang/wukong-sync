@@ -1,0 +1,319 @@
+=== COMMAND ===
+dws aitable record query --base-id N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3 --table-id 8cqzyyi --limit 20 --format json
+=== STDOUT ===
+{
+  "data": {
+    "nextCursor": "yhykIUeUAi",
+    "records": [
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "腾龙智冷-方成：皮纹样件寄样品",
+          "KVMmGS9": "客户：广东腾龙智冷科技有限公司 方成 13418501704 fangcheng@cztl.cn 地址：肇庆市高新技术开发区科技大街2号",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "HkjtaFBloM",
+            "name": "待办"
+          }
+        },
+        "recordId": "7RmI1Bcuof"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "AI客户电话系统对接-完成找客户目标",
+          "KVMmGS9": "参与人：许洋、玲姐 | 关联项目：AI客户电话系统对接 | 本周完成",
+          "WUZ0UGM": {
+            "id": "S1BdPjb6sB",
+            "name": "内部研发"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "w0JXBqR": "8"
+        },
+        "recordId": "CziRReiTug"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "保存客户联系人电话18666454360",
+          "KVMmGS9": "来源：04-07销售拜访听记，客户：来客麦汽（广州迅腾）",
+          "WUZ0UGM": {
+            "id": "TTCAEsQuZq",
+            "name": "客户对接"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "i2yctPO7SL",
+            "name": "已完成"
+          },
+          "pf3uvvg": "2026-W14",
+          "w0JXBqR": "0.2",
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "DDx3CtgLrK"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "日本陈小姐来访行程确认",
+          "HXeR2ae": "关联日本陈小姐项目",
+          "KVMmGS9": "上午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "0.5"
+        },
+        "recordId": "KsTzfLbUGa"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "北京盛世汽车需求对接",
+          "HXeR2ae": "关联北京盛世汽车项目",
+          "KVMmGS9": "下午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "1"
+        },
+        "recordId": "M2WzNDUpuH"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "发送AI电话系统资料至合作方微信群",
+          "KVMmGS9": "来源：04-07销售拜访听记，依赖：准备AI电话系统开通资料",
+          "WUZ0UGM": {
+            "id": "TTCAEsQuZq",
+            "name": "客户对接"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "8DouNuIbQA",
+            "name": "待开始"
+          },
+          "pf3uvvg": "2026-W14",
+          "w0JXBqR": "0.5",
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "XEfgMSYGuC"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "AI获客系统训练进度监督",
+          "HXeR2ae": "关联Clawbot AI获客系统项目",
+          "KVMmGS9": "下午时段执行",
+          "WUZ0UGM": {
+            "id": "S1BdPjb6sB",
+            "name": "内部研发"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "2"
+        },
+        "recordId": "XKeq7pHOuV"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "腾龙智冷-方成：皮纹样件寄样品",
+          "KVMmGS9": "客户：广东腾龙智冷科技有限公司 方成 13418501704 fangcheng@cztl.cn 地址：肇庆市高新技术开发区科技大街2号",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "HkjtaFBloM",
+            "name": "待办"
+          }
+        },
+        "recordId": "aoqRi7N8Bb"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "准备AI电话系统开通资料（营业执照、法人身份证、话术模板）",
+          "KVMmGS9": "来源：04-07销售拜访听记，用于开通AI外呼系统账号",
+          "WUZ0UGM": {
+            "id": "TTCAEsQuZq",
+            "name": "客户对接"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "pf3uvvg": "2026-W14",
+          "w0JXBqR": "2",
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "bTvII6ZRiv"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "AI客户电话系统对接-完成找客户目标",
+          "KVMmGS9": "参与人：许洋、玲姐 | 关联项目：AI客户电话系统对接 | 本周完成 | 子任务：在供应商群内提交关键词及企业优势产品资料 | 客户电话系统事项还需要拆解，今天跟供应商沟通已经用钉钉听记录制",
+          "WUZ0UGM": {
+            "id": "S1BdPjb6sB",
+            "name": "内部研发"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "w0JXBqR": "8"
+        },
+        "recordId": "hjj3ei2w35"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "W21kU8OrVV",
+            "name": "🔴紧急重要"
+          },
+          "4yk9yyC": "钢模数据修改及模具厂技术对接",
+          "HXeR2ae": "宾利飞驰13后款升级项目",
+          "KVMmGS9": "需重点关注钢模数据的精度，确保与原厂图纸一致；模具厂沟通需明确交期和试模时间。数据已经发给模具厂评估初步成本，但不是最终数据",
+          "X1vW3fU": "2026-04-11T00:00:00+08:00",
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "672660400436941641"
+            },
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "ircVu7Khmk"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "成都盈卡宋总样品物流跟进",
+          "HXeR2ae": "关联成都盈卡宋总项目",
+          "KVMmGS9": "上午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "1.5"
+        },
+        "recordId": "uxqsu41x2o"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "朋友圈懂行式互动建立技术信任",
+          "HXeR2ae": "关联成都盈卡宋总项目",
+          "KVMmGS9": "上午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "1"
+        },
+        "recordId": "yhykIUeUAi"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 13 record(s) from table 8cqzyyi in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}
+=== STDERR ===

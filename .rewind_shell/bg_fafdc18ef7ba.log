@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --name
+  hint: available: get, get-self, search, search-mobile, run: dws contact user --help

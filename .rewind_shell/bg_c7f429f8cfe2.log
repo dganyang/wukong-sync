@@ -1,0 +1,44 @@
+[
+  {
+    "last_modified_time": 1638515947000,
+    "report_template_id": "17d7f2934b4c753aac77c5f4880a98cb",
+    "report_template_logo_url": null,
+    "report_template_name": "空白模板"
+  },
+  {
+    "last_modified_time": 1564884992000,
+    "report_template_id": "16c5a6a009b9188aba12b834775a6be4",
+    "report_template_logo_url": null,
+    "report_template_name": "日报"
+  },
+  {
+    "last_modified_time": 1564884992000,
+    "report_template_id": "16c5a6a00ab16e578702c1a4d31997cd",
+    "report_template_logo_url": null,
+    "report_template_name": "周报"
+  },
+  {
+    "last_modified_time": 1564884992000,
+    "report_template_id": "16c5a6a00bc7885cb1e8f61469bb757f",
+    "report_template_logo_url": null,
+    "report_template_name": "月报"
+  },
+  {
+    "last_modified_time": 1564884992000,
+    "report_template_id": "16c5a6a00cc756efdf3081d45e3896da",
+    "report_template_logo_url": "https://landray.dingtalkapps.com/alid/app/report/images/ico-png/16.png",
+    "report_template_name": "拜访记录"
+  },
+  {
+    "last_modified_time": 1564884992000,
+    "report_template_id": "16c5a6a00e03a6a150e35254ccbbc536",
+    "report_template_logo_url": "https://landray.dingtalkapps.com/alid/app/report/images/ico-png/25.png",
+    "report_template_name": "业绩日报"
+  },
+  {
+    "last_modified_time": 1564884992000,
+    "report_template_id": "16c5a6a00f3cce4b0bce2ed4ddaa7426",
+    "report_template_logo_url": "https://landray.dingtalkapps.com/alid/app/report/images/ico-png/20.png",
+    "report_template_name": "客户经理日报"
+  }
+]

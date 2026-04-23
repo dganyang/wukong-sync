@@ -1,0 +1,37 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "todoDetailModel": {
+      "bizTag": "certify_todo",
+      "createdTime": 1775798646458,
+      "creatorId": "661294057",
+      "detailUrl": {
+        "appUrl": "https://aflow.dingtalk.com/dingtalk/mobile/homepage.htm?corpid=ding8bf7bb4e2e26885635c2f4657eb6378f\u0026dd_share=false\u0026showmenu=false\u0026dd_progress=false\u0026back=native\u0026procInstId=Xd2Yv8k6Tb-d8tJGFRCoxg09401775798645\u0026taskId=100338415600\u0026swfrom=onebox\u0026dinghash=approval\u0026dtaction=os\u0026dd_from=onebox#approval",
+        "pcUrl": "https://aflow.dingtalk.com/dingtalk/pc/query/pchomepage.htm?corpid=ding8bf7bb4e2e26885635c2f4657eb6378f\u0026dd_share=false\u0026showmenu=false\u0026dd_progress=false\u0026back=native\u0026procInstId=Xd2Yv8k6Tb-d8tJGFRCoxg09401775798645\u0026taskId=100338415600\u0026swfrom=onebox\u0026dinghash=approval\u0026dtaction=os\u0026dd_from=onebox#/approval"
+      },
+      "dueTime": 1775805846459,
+      "executorIds": [
+        "492992932"
+      ],
+      "finishTime": 0,
+      "isDone": true,
+      "modifiedTime": 1775802327246,
+      "modifierId": "661294057",
+      "orgId": 30255265,
+      "participantIds": [
+        "492992932",
+        "661294057"
+      ],
+      "source": "certify",
+      "sourceId": "100338415600#openid#492992932",
+      "sourceTitle": "OA审批",
+      "subject": "毛佳禾提交的请假",
+      "taskId": "52132264269",
+      "tenantId": "30255265",
+      "tenantType": "org"
+    }
+  },
+  "success": true
+}

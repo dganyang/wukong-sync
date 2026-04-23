@@ -1,0 +1,459 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace && python3 << 'EOF'
+from docx import Document
+from docx.shared import Pt, RGBColor, Inches
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml.ns import qn
+
+# 创建文档
+doc = Document()
+
+# 设置默认字体
+doc.styles['Normal'].font.name = '微软雅黑'
+doc.styles['Normal']._element.rPr.rFonts.set(qn('w:eastAsia'), '微软雅黑')
+doc.styles['Normal'].font.size = Pt(11)
+
+# 标题
+title = doc.add_heading('乾润科技 - 2026年4月9日 全公司工作计划（时间优化版）', 0)
+title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+# 基本信息
+info = doc.add_paragraph()
+info.add_run('日期：').bold = True
+info.add_run('2026年4月9日（周四）\n')
+info.add_run('编制：').bold = True
+info.add_run('哪吒\n')
+info.add_run('优化重点：').bold = True
+info.add_run('区分上午/下午，合理分配时间，确保可完成')
+
+doc.add_paragraph()
+
+# 分隔线
+doc.add_paragraph('─' * 50)
+
+# 林伟峰
+doc.add_heading('1️⃣ 林伟峰（项目/客户跟进/复购）', level=1)
+p = doc.add_paragraph()
+p.add_run('今日核心目标：').bold = True
+p.add_run('完成菱形造型设计定稿 + 宝马Mini项目交付')
+
+doc.add_heading('☀️ 上午（专注设计工作）', level=2)
+p = doc.add_paragraph()
+p.add_run('1. 菱形造型图纸设计（3版高度）').bold = True
+doc.add_paragraph('时段：09:00-12:00（3小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 完成3版不同高度的菱形造型图纸', style='List Bullet')
+doc.add_paragraph('• 打印确认外观，标注修改意见', style='List Bullet')
+doc.add_paragraph('• 与郭鹏程确认技术可行性', style='List Bullet')
+doc.add_paragraph('预期产出：3版图纸 + 外观确认单')
+doc.add_paragraph('协同：郭鹏程（技术确认）')
+
+doc.add_heading('🌆 下午（交付与沟通）', level=2)
+p = doc.add_paragraph()
+p.add_run('2. 宝马Mini车灯贴片项目交付').bold = True
+doc.add_paragraph('时段：14:00-15:30（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 检查成品质量', style='List Bullet')
+doc.add_paragraph('• 安排物流发货', style='List Bullet')
+doc.add_paragraph('• 通知客户发货信息', style='List Bullet')
+doc.add_paragraph('预期产出：发货完成 + 客户通知')
+doc.add_paragraph('协同：玲姐（物流安排）、许敏（仓库）')
+
+p = doc.add_paragraph()
+p.add_run('3. 911门板喇叭方案确认').bold = True
+doc.add_paragraph('时段：15:30-16:30（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 整理方案文档', style='List Bullet')
+doc.add_paragraph('• 与客户确认技术参数', style='List Bullet')
+doc.add_paragraph('• 记录客户反馈', style='List Bullet')
+doc.add_paragraph('预期产出：方案确认记录')
+doc.add_paragraph('协同：郭鹏程（方案支持）')
+
+p = doc.add_paragraph()
+p.add_run('4. 911仪表外观进度跟进').bold = True
+doc.add_paragraph('时段：16:30-17:00（0.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 检查生产进度', style='List Bullet')
+doc.add_paragraph('• 确认本周完工时间节点', style='List Bullet')
+doc.add_paragraph('预期产出：进度更新')
+doc.add_paragraph('协同：黄海健（生产跟进）')
+
+p = doc.add_paragraph()
+p.add_run('今日工时合计：').bold = True
+p.add_run('6小时（上午3h + 下午3h）')
+
+# 郭鹏程
+doc.add_paragraph('─' * 50)
+doc.add_heading('2️⃣ 郭鹏程（设计主管/报价评估）', level=1)
+p = doc.add_paragraph()
+p.add_run('今日核心目标：').bold = True
+p.add_run('完成菱形造型技术评估 + 配合林伟峰方案确认')
+
+doc.add_heading('☀️ 上午（技术评估工作）', level=2)
+p = doc.add_paragraph()
+p.add_run('1. 菱形造型技术可行性评估').bold = True
+doc.add_paragraph('时段：09:00-11:00（2小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 审核林伟峰提交的3版图纸', style='List Bullet')
+doc.add_paragraph('• 评估打印后外观修改工艺', style='List Bullet')
+doc.add_paragraph('• 提出技术优化建议', style='List Bullet')
+doc.add_paragraph('预期产出：技术评估报告')
+doc.add_paragraph('协同：林伟峰（图纸对接）、黄海健（工艺支持）')
+
+p = doc.add_paragraph()
+p.add_run('2. 成都盈卡项目技术评估准备').bold = True
+doc.add_paragraph('时段：11:00-12:00（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 整理大G老改新项目资料', style='List Bullet')
+doc.add_paragraph('• 准备原厂件复制技术方案框架', style='List Bullet')
+doc.add_paragraph('• 预判不锈钢拉丝工艺难点', style='List Bullet')
+doc.add_paragraph('预期产出：技术方案框架')
+doc.add_paragraph('协同：丁亚婷（商务方案协同）')
+
+doc.add_heading('🌆 下午（方案确认与协同）', level=2)
+p = doc.add_paragraph()
+p.add_run('3. 911门板喇叭方案技术支持').bold = True
+doc.add_paragraph('时段：14:00-15:00（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 配合林伟峰完成方案确认', style='List Bullet')
+doc.add_paragraph('• 提供技术参数支持', style='List Bullet')
+doc.add_paragraph('预期产出：技术参数确认单')
+doc.add_paragraph('协同：林伟峰（方案确认）')
+
+p = doc.add_paragraph()
+p.add_run('4. CLS门板饰板外观确认准备').bold = True
+doc.add_paragraph('时段：15:00-16:00（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 整理CLS项目资料', style='List Bullet')
+doc.add_paragraph('• 准备外观确认清单', style='List Bullet')
+doc.add_paragraph('预期产出：确认清单')
+doc.add_paragraph('协同：林伟峰（本周内确认）')
+
+p = doc.add_paragraph()
+p.add_run('今日工时合计：').bold = True
+p.add_run('5小时（上午3h + 下午2h）')
+
+# 黄海健
+doc.add_paragraph('─' * 50)
+doc.add_heading('3️⃣ 黄海健（工程部+手工部主管）', level=1)
+p = doc.add_paragraph()
+p.add_run('今日核心目标：').bold = True
+p.add_run('跟进生产进度 + 支持设计优化')
+
+doc.add_heading('☀️ 上午（生产跟进）', level=2)
+p = doc.add_paragraph()
+p.add_run('1. 面具治具生产进度跟进').bold = True
+doc.add_paragraph('时段：09:00-10:30（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 检查第一款面具治具生产状态', style='List Bullet')
+doc.add_paragraph('• 确认第二款治具本周完工计划', style='List Bullet')
+doc.add_paragraph('预期产出：生产进度报告')
+doc.add_paragraph('协同：玲姐（生产调度）')
+
+p = doc.add_paragraph()
+p.add_run('2. 911仪表生产进度检查').bold = True
+doc.add_paragraph('时段：10:30-12:00（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 检查生产进度', style='List Bullet')
+doc.add_paragraph('• 确认本周完工时间节点', style='List Bullet')
+doc.add_paragraph('• 记录生产问题', style='List Bullet')
+doc.add_paragraph('预期产出：进度更新')
+doc.add_paragraph('协同：林伟峰（进度同步）')
+
+doc.add_heading('🌆 下午（工艺支持）', level=2)
+p = doc.add_paragraph()
+p.add_run('3. 菱形造型外观修改工艺支持').bold = True
+doc.add_paragraph('时段：14:00-16:00（2小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 协助解决打印后外观修改工艺问题', style='List Bullet')
+doc.add_paragraph('• 提供工艺优化建议', style='List Bullet')
+doc.add_paragraph('• 测试修改方案', style='List Bullet')
+doc.add_paragraph('预期产出：工艺优化方案')
+doc.add_paragraph('协同：郭鹏程（技术支持）、林伟峰（设计对接）')
+
+p = doc.add_paragraph()
+p.add_run('今日工时合计：').bold = True
+p.add_run('5小时（上午3h + 下午2h）')
+
+# 丁亚婷
+doc.add_paragraph('─' * 50)
+doc.add_heading('4️⃣ 丁亚婷（外协/报价）', level=1)
+p = doc.add_paragraph()
+p.add_run('今日核心目标：').bold = True
+p.add_run('完成成都盈卡商务方案初稿 + 外协订单跟进')
+
+doc.add_heading('☀️ 上午（商务方案起草）', level=2)
+p = doc.add_paragraph()
+p.add_run('1. 成都盈卡商务方案起草').bold = True
+doc.add_paragraph('时段：09:00-12:00（3小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 起草定制化商务方案', style='List Bullet')
+doc.add_paragraph('• 进行市场对标分析', style='List Bullet')
+doc.add_paragraph('• 整理合作模式选项', style='List Bullet')
+doc.add_paragraph('预期产出：商务方案初稿')
+doc.add_paragraph('协同：许洋（客户信息支持）、郭鹏程（技术方案协同）')
+
+doc.add_heading('🌆 下午（外协跟进）', level=2)
+p = doc.add_paragraph()
+p.add_run('2. 外协订单进度跟进').bold = True
+doc.add_paragraph('时段：14:00-15:30（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 跟进在制外协订单进度', style='List Bullet')
+doc.add_paragraph('• 确认今日到货计划', style='List Bullet')
+doc.add_paragraph('• 处理质量问题反馈', style='List Bullet')
+doc.add_paragraph('预期产出：外协进度表')
+doc.add_paragraph('协同：玲姐（生产调度）、黄海健（质量验收）')
+
+p = doc.add_paragraph()
+p.add_run('3. 报价支持响应').bold = True
+doc.add_paragraph('时段：15:30-17:00（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 响应业务部报价需求', style='List Bullet')
+doc.add_paragraph('• 更新报价单模板', style='List Bullet')
+doc.add_paragraph('• 维护供应商价格表', style='List Bullet')
+doc.add_paragraph('预期产出：报价单更新')
+doc.add_paragraph('协同：郭鹏程（技术参数确认）')
+
+p = doc.add_paragraph()
+p.add_run('今日工时合计：').bold = True
+p.add_run('6小时（上午3h + 下午3h）')
+
+# 玲姐
+doc.add_paragraph('─' * 50)
+doc.add_heading('5️⃣ 玲姐（财务/生产调度）', level=1)
+p = doc.add_paragraph()
+p.add_run('今日核心目标：').bold = True
+p.add_run('完成账号清理重塑 + 生产调度')
+
+doc.add_heading('☀️ 上午（账号运营）', level=2)
+p = doc.add_paragraph()
+p.add_run('1. 抖音和视频号历史内容清理').bold = True
+doc.add_paragraph('时段：09:00-12:00（3小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 清空历史低质内容', style='List Bullet')
+doc.add_paragraph('• 规划主页内容定位', style='List Bullet')
+doc.add_paragraph('• 设计IP标签体系', style='List Bullet')
+doc.add_paragraph('预期产出：账号主页重塑完成')
+doc.add_paragraph('协同：许洋（IP定位确认）')
+
+doc.add_heading('🌆 下午（生产调度与财务）', level=2)
+p = doc.add_paragraph()
+p.add_run('2. 生产调度与财务处理').bold = True
+doc.add_paragraph('时段：14:00-16:00（2小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 确认今日生产排期', style='List Bullet')
+doc.add_paragraph('• 处理外协订单付款事宜', style='List Bullet')
+doc.add_paragraph('• 核对昨日出货单据', style='List Bullet')
+doc.add_paragraph('预期产出：生产排期表 + 财务单据')
+doc.add_paragraph('协同：黄海健（车间产能）、丁亚婷（外协到货）')
+
+p = doc.add_paragraph()
+p.add_run('3. 车间日常检查').bold = True
+doc.add_paragraph('时段：16:00-17:00（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 检查车间生产状态', style='List Bullet')
+doc.add_paragraph('• 确认物料库存', style='List Bullet')
+doc.add_paragraph('预期产出：车间状态报告')
+doc.add_paragraph('协同：许敏（仓库盘点）')
+
+p = doc.add_paragraph()
+p.add_run('今日工时合计：').bold = True
+p.add_run('6小时（上午3h + 下午3h）')
+
+# 许洋
+doc.add_paragraph('─' * 50)
+doc.add_heading('6️⃣ 许洋（CEO/大客户/Clawbot）', level=1)
+p = doc.add_paragraph()
+p.add_run('今日核心目标：').bold = True
+p.add_run('成都盈卡样品跟进 + AI系统训练监督')
+
+doc.add_heading('☀️ 上午（客户攻坚）', level=2)
+p = doc.add_paragraph()
+p.add_run('1. 成都盈卡宋总样品物流跟进').bold = True
+doc.add_paragraph('时段：09:00-10:30（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 跟进样品物流状态', style='List Bullet')
+doc.add_paragraph('• 预计到货时间确认', style='List Bullet')
+doc.add_paragraph('• 准备样品接收安排', style='List Bullet')
+doc.add_paragraph('预期产出：物流状态更新')
+doc.add_paragraph('协同：丁亚婷（商务方案协同）')
+
+p = doc.add_paragraph()
+p.add_run('2. 朋友圈"懂行式"互动建立技术信任').bold = True
+doc.add_paragraph('时段：10:30-11:30（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 分析宋总朋友圈动态', style='List Bullet')
+doc.add_paragraph('• 准备技术型互动内容', style='List Bullet')
+doc.add_paragraph('• 发送专业评论建立信任', style='List Bullet')
+doc.add_paragraph('预期产出：互动记录')
+doc.add_paragraph('协同：无')
+
+p = doc.add_paragraph()
+p.add_run('3. 日本陈小姐来访行程确认').bold = True
+doc.add_paragraph('时段：11:30-12:00（0.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 确认4月底至5月初来访时间', style='List Bullet')
+doc.add_paragraph('• 准备接待方案框架', style='List Bullet')
+doc.add_paragraph('预期产出：接待方案框架')
+doc.add_paragraph('协同：许敏（行政支持）')
+
+doc.add_heading('🌆 下午（AI系统监督）', level=2)
+p = doc.add_paragraph()
+p.add_run('4. AI获客系统训练进度监督').bold = True
+doc.add_paragraph('时段：14:00-16:00（2小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 检查总编剧模块训练进度', style='List Bullet')
+doc.add_paragraph('• 确认剪辑师素材准备情况', style='List Bullet')
+doc.add_paragraph('• 验证微信客服话术训练质量', style='List Bullet')
+doc.add_paragraph('预期产出：训练进度报告')
+doc.add_paragraph('协同：玲姐（账号运营协同）')
+
+p = doc.add_paragraph()
+p.add_run('5. 北京盛世汽车需求对接').bold = True
+doc.add_paragraph('时段：16:00-17:00（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 跟进电镀挂档头需求', style='List Bullet')
+doc.add_paragraph('• 确认技术参数', style='List Bullet')
+doc.add_paragraph('• 准备报价资料', style='List Bullet')
+doc.add_paragraph('预期产出：需求确认记录')
+doc.add_paragraph('协同：郭鹏程（技术评估）')
+
+p = doc.add_paragraph()
+p.add_run('今日工时合计：').bold = True
+p.add_run('6小时（上午3h + 下午3h）')
+
+# 许敏
+doc.add_paragraph('─' * 50)
+doc.add_heading('7️⃣ 许敏（人事/行政/仓库）', level=1)
+p = doc.add_paragraph()
+p.add_run('今日核心目标：').bold = True
+p.add_run('人事考勤管理 + 仓库物料盘点')
+
+doc.add_heading('☀️ 上午（仓库管理）', level=2)
+p = doc.add_paragraph()
+p.add_run('1. 仓库物料盘点').bold = True
+doc.add_paragraph('时段：09:00-11:00（2小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 检查样品库存状态', style='List Bullet')
+doc.add_paragraph('• 盘点原材料库存', style='List Bullet')
+doc.add_paragraph('• 更新库存台账', style='List Bullet')
+doc.add_paragraph('预期产出：库存盘点表')
+doc.add_paragraph('协同：林伟峰（样品库存确认）')
+
+p = doc.add_paragraph()
+p.add_run('2. 样品接收与发放准备').bold = True
+doc.add_paragraph('时段：11:00-12:00（1小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 准备样品接收区域', style='List Bullet')
+doc.add_paragraph('• 确认发放流程', style='List Bullet')
+doc.add_paragraph('• 准备归档标签', style='List Bullet')
+doc.add_paragraph('预期产出：接收流程准备完成')
+doc.add_paragraph('协同：玲姐（生产调度）')
+
+doc.add_heading('🌆 下午（人事行政）', level=2)
+p = doc.add_paragraph()
+p.add_run('3. 人事考勤管理').bold = True
+doc.add_paragraph('时段：14:00-15:30（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 处理日常考勤事务', style='List Bullet')
+doc.add_paragraph('• 更新考勤记录', style='List Bullet')
+doc.add_paragraph('• 处理请假审批', style='List Bullet')
+doc.add_paragraph('预期产出：考勤记录更新')
+doc.add_paragraph('协同：玲姐（人事协同）')
+
+p = doc.add_paragraph()
+p.add_run('4. 行政支持响应').bold = True
+doc.add_paragraph('时段：15:30-17:00（1.5小时）')
+doc.add_paragraph('具体行动：')
+doc.add_paragraph('• 响应各部门行政需求', style='List Bullet')
+doc.add_paragraph('• 处理临时事务', style='List Bullet')
+doc.add_paragraph('预期产出：行政支持完成')
+doc.add_paragraph('协同：全团队')
+
+p = doc.add_paragraph()
+p.add_run('今日工时合计：').bold = True
+p.add_run('6小时（上午3h + 下午3h）')
+
+# 统计表格
+doc.add_paragraph('─' * 50)
+doc.add_heading('📊 今日任务汇总统计', level=1)
+
+table = doc.add_table(rows=8, cols=5)
+table.style = 'Light Grid Accent 1'
+
+# 表头
+header_cells = table.rows[0].cells
+header_cells[0].text = '成员'
+header_cells[1].text = '上午工时'
+header_cells[2].text = '下午工时'
+header_cells[3].text = '合计'
+header_cells[4].text = '核心事项'
+
+# 数据行
+data = [
+    ['林伟峰', '3h', '3h', '6h', '菱形造型设计、宝马Mini交付'],
+    ['郭鹏程', '3h', '2h', '5h', '菱形造型评估、成都盈卡技术准备'],
+    ['黄海健', '3h', '2h', '5h', '面具治具跟进、工艺支持'],
+    ['丁亚婷', '3h', '3h', '6h', '成都盈卡商务方案、外协跟进'],
+    ['玲姐', '3h', '3h', '6h', '账号清理重塑、生产调度'],
+    ['许洋', '3h', '3h', '6h', '成都盈卡样品跟进、AI系统监督'],
+    ['许敏', '3h', '3h', '6h', '仓库盘点、人事考勤']
+]
+
+for i, row_data in enumerate(data):
+    row = table.rows[i+1]
+    for j, cell_data in enumerate(row_data):
+        row.cells[j].text = cell_data
+
+doc.add_paragraph()
+p = doc.add_paragraph()
+p.add_run('团队总工时：').bold = True
+p.add_run('40小时\n')
+p.add_run('人均工时：').bold = True
+p.add_run('5.7小时（合理范围5-6小时）')
+
+# 协同关键节点
+doc.add_paragraph('─' * 50)
+doc.add_heading('🎯 今日协同关键节点', level=1)
+
+doc.add_heading('上午协同', level=2)
+doc.add_paragraph('1. 林伟峰 ↔ 郭鹏程：菱形造型设计技术确认（09:00-12:00）')
+doc.add_paragraph('2. 丁亚婷 ↔ 许洋：成都盈卡商务方案协同（09:00-12:00）')
+doc.add_paragraph('3. 黄海健 ↔ 玲姐：面具治具生产进度同步（09:00-10:30）')
+
+doc.add_heading('下午协同', level=2)
+doc.add_paragraph('1. 林伟峰 ↔ 玲姐/许敏：宝马Mini交付发货（14:00-15:30）')
+doc.add_paragraph('2. 郭鹏程 ↔ 林伟峰：911门板喇叭方案确认（14:00-15:00）')
+doc.add_paragraph('3. 许洋 ↔ 玲姐：AI系统训练进度同步（14:00-16:00）')
+
+# 待确认事项
+doc.add_paragraph('─' * 50)
+doc.add_heading('📝 今日待确认事项', level=1)
+doc.add_paragraph('1. 成都盈卡样品预计到货时间？（许洋 → 物流方）')
+doc.add_paragraph('2. 菱形造型3版图纸是否全部完成？（林伟峰 → 郭鹏程）')
+doc.add_paragraph('3. 宝马Mini发货物流是否已安排？（林伟峰 → 玲姐）')
+doc.add_paragraph('4. 抖音/视频号账号清理是否完成？（玲姐 → 许洋确认）')
+
+# 时间安排原则
+doc.add_paragraph('─' * 50)
+doc.add_heading('💡 时间安排原则', level=1)
+doc.add_paragraph('1. 上午专注：安排需要专注和创造力的工作（设计、方案起草、技术评估）')
+doc.add_paragraph('2. 下午沟通：安排沟通协调类工作（交付、协同、跟进）')
+doc.add_paragraph('3. 工时控制：每人每日5-6小时，留出缓冲时间处理临时事务')
+doc.add_paragraph('4. 事项具体：每项任务明确具体行动和预期产出，确保可执行')
+
+# 使用说明
+doc.add_paragraph('─' * 50)
+doc.add_heading('💡 使用说明', level=1)
+doc.add_paragraph('• 每个成员的事项按上午/下午清晰划分')
+doc.add_paragraph('• 每项任务标注具体时段和工时，方便自我管理')
+doc.add_paragraph('• 协同事项明确对接人，提高沟通效率')
+doc.add_paragraph('• 支持手机端钉钉/WPS编辑')
+
+# 保存文档
+doc.save('/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/2026-04-09_全公司工作计划_时间优化版.docx')
+print('Word文档创建成功！')
+EOF
+=== STDOUT ===
+Word文档创建成功！
+=== STDERR ===

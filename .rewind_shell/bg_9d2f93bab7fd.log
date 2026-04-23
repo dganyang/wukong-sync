@@ -1,0 +1,8 @@
+Resolved 3 packages in 444ms
+Downloading lxml (8.2MiB)
+ Downloading lxml
+Prepared 1 package in 313ms
+Installed 3 packages in 3ms
+ + lxml==6.0.2
+ + python-docx==1.2.0
+ + typing-extensions==4.15.0

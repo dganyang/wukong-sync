@@ -1,0 +1,35 @@
+{
+  "data": {
+    "fields": [
+      {
+        "config": {
+          "options": [
+            {
+              "id": "W21kU8OrVV",
+              "name": "🔴紧急重要"
+            },
+            {
+              "id": "UQ4AZkNCIS",
+              "name": "🟡重要不紧急"
+            },
+            {
+              "id": "nZFANlXlrA",
+              "name": "🔵紧急不重要"
+            },
+            {
+              "id": "CMY03TbRBU",
+              "name": "⚪不紧急不重要"
+            }
+          ]
+        },
+        "fieldId": "1oCq9Vd",
+        "fieldName": "优先级",
+        "type": "singleSelect"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 1 fields from table 8cqzyyi"
+}

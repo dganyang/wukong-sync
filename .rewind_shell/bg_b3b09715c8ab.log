@@ -1,0 +1,5 @@
+-rw-r--r--@ 1 misszhang  staff   9769  4  3 07:27 analyze_minutes.py
+-rw-r--r--@ 1 misszhang  staff  10465  4  3 07:43 analyze_team_minutes.py
+-rw-r--r--@ 1 misszhang  staff     13  4  3 07:29 analyze_xu_yang_minutes.py
+-rw-r--r--@ 1 misszhang  staff  10002  4  3 09:44 auto_minutes_analysis.py
+-rw-r--r--@ 1 misszhang  staff  12984  4  3 11:36 send_minutes_summary.py

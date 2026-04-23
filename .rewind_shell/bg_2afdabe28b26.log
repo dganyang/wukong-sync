@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --field-id
+Did you mean --field-ids?

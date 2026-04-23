@@ -1,0 +1,51 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"许洋协助重启第二套账号并指导起号方法，包括内部转发、点赞和评论\"}",
+      "{\"mark\":[],\"value\":\"确定并修改第二套账号的微信名称，用于接待设计类客户\"}",
+      "{\"mark\":[],\"value\":\"注册并启动新的抖音账号作为第三套账号，关联小批量业务\"}",
+      "{\"mark\":[],\"value\":\"协调相关人员协助完成新手机号的实名认证，以支持抖音账号注册\"}",
+      "{\"mark\":[],\"value\":\"明确两套视频号分别对接小批量与设计类业务，并制定客户引流流程\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 1351170,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775030003409998",
+        "title": "注册并启动新的抖音账号作为第三套账号，关联小批量业务"
+      },
+      {
+        "createdTime": 1326840,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775030003409999",
+        "title": "协调相关人员协助完成新手机号的实名认证，以支持抖音账号注册"
+      },
+      {
+        "createdTime": 1292080,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775030003410000",
+        "title": "明确两套视频号分别对接小批量与设计类业务，并制定客户引流流程"
+      },
+      {
+        "createdTime": 1138010,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775030003409996",
+        "title": "许洋协助重启第二套账号并指导起号方法，包括内部转发、点赞和评论"
+      },
+      {
+        "createdTime": 1078910,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775030003409997",
+        "title": "确定并修改第二套账号的微信名称，用于接待设计类客户"
+      }
+    ]
+  },
+  "success": true
+}

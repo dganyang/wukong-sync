@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"errorCode\": \"invalidRequest.inputArgs.invalid\", \"errorMsg\": \"当前节点是钉钉AI表格（多维表，扩展名=able），不是钉钉在线文档（扩展名=adoc），无法使用文档相关工具操作。请改用钉钉AI表格相关 MCP Tool 或相关 CLI 命令进行操作。dentryUuid: vy20BglGWOZMN4o9TGwDZLLE8A7depqY\", \"success\": false, \"trace_id\": \"2106d98117748759643463787e0ad1\"}"
+  }
+}

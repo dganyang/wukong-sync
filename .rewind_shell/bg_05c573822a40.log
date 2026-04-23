@@ -1,0 +1,50 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "hasNext": true,
+    "nextToken": "1774928682912000_249470",
+    "paragraphList": [
+      {
+        "endTime": 25870,
+        "gmtCreate": 1774928682355,
+        "gmtModified": 1774928682355,
+        "nickName": "发言人 1",
+        "paragraph": "你应该会",
+        "paragraphId": 1774928682359000,
+        "recordId": 491253674001,
+        "sentenceList": [
+          {
+            "endTime": 25870,
+            "sentence": "你应该会",
+            "startTime": 25150,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 25150,
+        "subSpeakerId": "",
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 28990,
+        "gmtCreate": 1774928682368,
+        "gmtModified": 1774928682368,
+        "nickName": "发言人 2",
+        "paragraph": "呀，我不会。",
+        "paragraphId": 1774928682374000,
+        "recordId": 491253674001,
+        "sentenceList": [
+          {
+            "endTime": 28990,
+            "sentence": "呀，我不会。",
+            "startTime": 25790,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"

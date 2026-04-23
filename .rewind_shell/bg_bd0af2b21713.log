@@ -1,0 +1,20 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "hasNext": true,
+    "nextToken": "1774928682912000_249470",
+    "paragraphList": [
+      {
+        "endTime": 25870,
+        "gmtCreate": 1774928682355,
+        "gmtModified": 1774928682355,
+        "nickName": "发言人 1",
+        "paragraph": "你应该会",
+        "paragraphId": 1774928682359000,
+        "recordId": 491253674001,
+        "sentenceList": [
+          {
+            "endTime": 25870,
+            "sentence": "你应该会",
+            "startTime": 25150,

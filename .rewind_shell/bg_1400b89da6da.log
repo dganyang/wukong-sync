@@ -1,0 +1,1000 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "hasNext": true,
+    "nextToken": "1775613920036000_695050",
+    "paragraphList": [
+      {
+        "endTime": 8800,
+        "gmtCreate": 1775613919454,
+        "gmtModified": 1775613919454,
+        "nickName": "发言人 2",
+        "paragraph": "如果是这种换系统的话呢就说。",
+        "paragraphId": 1775613919457000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 8800,
+            "sentence": "如果是这种换系统的话呢就说。",
+            "startTime": 2960,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 2960,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 50040,
+        "gmtCreate": 1775613919467,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "呢就是吧啊，就比如有像像那做力啊动狗就他们安狗啊，就种用户模。做的那么的，是我们我们我们呢，就是我们这边做的最多的就是做那个什么呃仪表台啊、门板啊这种这种内饰包附件，呃，外饰件它确实是算起来成本啊，包括车上其实成本也。也挺高的，就是要看可接受的客户的范围就少了很多。就如果是那个嗯。",
+        "paragraphId": 1775613919471000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 18180,
+            "sentence": "呢就是吧啊，就比如有像像那做力啊动狗就他们安狗啊，就种用户模。",
+            "startTime": 8800,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 39170,
+            "sentence": "做的那么的，是我们我们我们呢，就是我们这边做的最多的就是做那个什么呃仪表台啊、门板啊这种这种内饰包附件，呃，外饰件它确实是算起来成本啊，包括车上其实成本也。",
+            "startTime": 18730,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 46030,
+            "sentence": "也挺高的，就是要看可接受的客户的范围就少了很多。",
+            "startTime": 39670,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 50040,
+            "sentence": "就如果是那个嗯。",
+            "startTime": 48600,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 8800,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 53800,
+        "gmtCreate": 1775613919479,
+        "gmtModified": 1775613919479,
+        "nickName": "发言人 2",
+        "paragraph": "直接策那导导屏的话是。",
+        "paragraphId": 1775613919481000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 53800,
+            "sentence": "直接策那导导屏的话是。",
+            "startTime": 50040,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 50040,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 86380,
+        "gmtCreate": 1775613919491,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "仪表台大概一个的话。嗯，你可能做几十个就适合吧。我们一个的话大概是要两三千。你对对对你你你还是发一些具体的产品的照片，这样子还有尺寸，因为它仪表台有有的很复杂的，有的很简单，这个要要根据实际。嗯。",
+        "paragraphId": 1775613919493000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 59560,
+            "sentence": "仪表台大概一个的话。",
+            "startTime": 56280,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 62600,
+            "sentence": "嗯，你可能做几十个就适合吧。",
+            "startTime": 60360,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 65520,
+            "sentence": "我们一个的话大概是要两三千。",
+            "startTime": 62680,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 83370,
+            "sentence": "你对对对你你你还是发一些具体的产品的照片，这样子还有尺寸，因为它仪表台有有的很复杂的，有的很简单，这个要要根据实际。",
+            "startTime": 67610,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 86380,
+            "sentence": "嗯。",
+            "startTime": 85780,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 56280,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 90360,
+        "gmtCreate": 1775613919500,
+        "gmtModified": 1775613919500,
+        "nickName": "发言人 2",
+        "paragraph": "第一个问题的话，他最后是就是。",
+        "paragraphId": 1775613919504000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 90360,
+            "sentence": "第一个问题的话，他最后是就是。",
+            "startTime": 87330,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 87330,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 124760,
+        "gmtCreate": 1775613919511,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "嗯，内饰只只要是做耐高温的材料就行了。对他，因为仪表台我们也，我们公司有设计部门嘛，呃，我们我们在那个仪表台的时候，很多车仪表台其实它里面它是有有骨架的。就是他是不会说你去撞，因为外观有时候。车容易被撞一撞就会容易出问题嘛，但是内饰它就不存在这个情况嘛。",
+        "paragraphId": 1775613919514000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 96280,
+            "sentence": "嗯，内饰只只要是做耐高温的材料就行了。",
+            "startTime": 91280,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 110970,
+            "sentence": "对他，因为仪表台我们也，我们公司有设计部门嘛，呃，我们我们在那个仪表台的时候，很多车仪表台其实它里面它是有有骨架的。",
+            "startTime": 99450,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 119980,
+            "sentence": "就是他是不会说你去撞，因为外观有时候。",
+            "startTime": 114090,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 124760,
+            "sentence": "车容易被撞一撞就会容易出问题嘛，但是内饰它就不存在这个情况嘛。",
+            "startTime": 120200,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 91280,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 135920,
+        "gmtCreate": 1775613919521,
+        "gmtModified": 1775613919521,
+        "nickName": "发言人 2",
+        "paragraph": " 哦，对对对，就这个内饰板，然后内饰板的话大概多少？就像我们的这个什么吉利啊，嗯，现代啊，可以可以可以。",
+        "paragraphId": 1775613919525000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 130360,
+            "sentence": " 哦，对对对，就这个内饰板，然后内饰板的话大概多少？",
+            "startTime": 125840,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 135920,
+            "sentence": "就像我们的这个什么吉利啊，嗯，现代啊，可以可以可以。",
+            "startTime": 130560,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 125840,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 140690,
+        "gmtCreate": 1775613919530,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "内饰板是指哪个部位的？",
+        "paragraphId": 1775613919534000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 140690,
+            "sentence": "内饰板是指哪个部位的？",
+            "startTime": 138610,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 138610,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 158350,
+        "gmtCreate": 1775613919539,
+        "gmtModified": 1775613919539,
+        "nickName": "发言人 2",
+        "paragraph": "嗯，内饰版的那个那个内饰版的话，就我想我在我想问那个那个那个内饰版做什么样的内饰，如何内饰，那个都是会的，如何内饰，我上。",
+        "paragraphId": 1775613919542000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 158350,
+            "sentence": "嗯，内饰版的那个那个内饰版的话，就我想我在我想问那个那个那个内饰版做什么样的内饰，如何内饰，那个都是会的，如何内饰，我上。",
+            "startTime": 142430,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 142430,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 186200,
+        "gmtCreate": 1775613919549,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "嗯嗯听的嗯我刚刚不是说内版的我很说吗基啊啊啊啊啊你是说汽车内饰这车内饰就包含门板啊仪表啊这些东西。还有桃木这些我们统称叫内饰嘛。我刚才我。",
+        "paragraphId": 1775613919552000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 178520,
+            "sentence": "嗯嗯听的嗯我刚刚不是说内版的我很说吗基啊啊啊啊啊你是说汽车内饰这车内饰就包含门板啊仪表啊这些东西。",
+            "startTime": 163010,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 183400,
+            "sentence": "还有桃木这些我们统称叫内饰嘛。",
+            "startTime": 180160,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 186200,
+            "sentence": "我刚才我。",
+            "startTime": 185040,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 163010,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 191480,
+        "gmtCreate": 1775613919561,
+        "gmtModified": 1775613919561,
+        "nickName": "发言人 2",
+        "paragraph": "内饰板，因为我之前是内饰板也是找你做的。",
+        "paragraphId": 1775613919564000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 191480,
+            "sentence": "内饰板，因为我之前是内饰板也是找你做的。",
+            "startTime": 187120,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 187120,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 198040,
+        "gmtCreate": 1775613919572,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "啊内饰板，啊啊内饰板你是指的哪个部位啊？",
+        "paragraphId": 1775613919576000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 198040,
+            "sentence": "啊内饰板，啊啊内饰板你是指的哪个部位啊？",
+            "startTime": 191960,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 191960,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 200040,
+        "gmtCreate": 1775613919583,
+        "gmtModified": 1775613919583,
+        "nickName": "发言人 2",
+        "paragraph": "是我们。",
+        "paragraphId": 1775613919586000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 200040,
+            "sentence": "是我们。",
+            "startTime": 199040,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 199040,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 217430,
+        "gmtCreate": 1775613919594,
+        "gmtModified": 1775613919594,
+        "nickName": "发言人 2",
+        "paragraph": "我们那个就是呃就是开车，嗯，那个主驾主驾驶，就车门那个那个的内饰板，我们当时做的是这个。",
+        "paragraphId": 1775613919597000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 217430,
+            "sentence": "我们那个就是呃就是开车，嗯，那个主驾主驾驶，就车门那个那个的内饰板，我们当时做的是这个。",
+            "startTime": 207630,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 207630,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 228990,
+        "gmtCreate": 1775613919604,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "明白，车门上的，车门上的内饰，我们叫桃木面板吧。就是相当于有那种什么水转印工艺的那一种是吧？",
+        "paragraphId": 1775613919608000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 222670,
+            "sentence": "明白，车门上的，车门上的内饰，我们叫桃木面板吧。",
+            "startTime": 218030,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 228990,
+            "sentence": "就是相当于有那种什么水转印工艺的那一种是吧？",
+            "startTime": 224110,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 218030,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 239980,
+        "gmtCreate": 1775613919615,
+        "gmtModified": 1775613919615,
+        "nickName": "发言人 2",
+        "paragraph": "嗯不是不是那种不是做的是那种我们都是嗯也是改改装的然后呢就中间用用皮。",
+        "paragraphId": 1775613919618000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 239980,
+            "sentence": "嗯不是不是那种不是做的是那种我们都是嗯也是改改装的然后呢就中间用用皮。",
+            "startTime": 231140,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 231140,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 243800,
+        "gmtCreate": 1775613919631,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "包起来的啊，用皮啊。",
+        "paragraphId": 1775613919634000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 243800,
+            "sentence": "包起来的啊，用皮啊。",
+            "startTime": 240160,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 240160,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 304920,
+        "gmtCreate": 1775613919642,
+        "gmtModified": 1775613919642,
+        "nickName": "发言人 2",
+        "paragraph": "用皮包起来。那现在，对对，那请问一下哈，就是假，我我有那个门板，那我的我门板，呃，那个就这种呃，就开模具，嗯，呃，开模做完之后，开模做完之后呢，然后呢我就用皮把它包起来，嗯。哦，把用那个皮包起来的话，呃，那里面呢，其实是说实话，它也不需要什么打磨呀，应该都不需要的。因为它你用包起来的时候，它中间呢，它还得有个海绵给它粘上，因为嗯嗯那个哦，对，那个板和皮中间是用那种海绵嗯给它弄上去的嗯嗯，哦，然后。呃，做一些，就是中间可能嗯是另外一个皮，然后旁边又是另外一个皮，然后中间又什么拿那个什么呃金条给他弄一下啊，嗯，呃，就不是什么的。好，那这种情况下，这种等到就可以理解了。",
+        "paragraphId": 1775613919647000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 244440,
+            "sentence": "用皮包起来。",
+            "startTime": 243880,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 263080,
+            "sentence": "那现在，对对，那请问一下哈，就是假，我我有那个门板，那我的我门板，呃，那个就这种呃，就开模具，嗯，呃，开模做完之后，开模做完之后呢，然后呢我就用皮把它包起来，嗯。",
+            "startTime": 244560,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 273340,
+            "sentence": "哦，把用那个皮包起来的话，呃，那里面呢，其实是说实话，它也不需要什么打磨呀，应该都不需要的。",
+            "startTime": 264180,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 288380,
+            "sentence": "因为它你用包起来的时候，它中间呢，它还得有个海绵给它粘上，因为嗯嗯那个哦，对，那个板和皮中间是用那种海绵嗯给它弄上去的嗯嗯，哦，然后。",
+            "startTime": 273420,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 299970,
+            "sentence": "呃，做一些，就是中间可能嗯是另外一个皮，然后旁边又是另外一个皮，然后中间又什么拿那个什么呃金条给他弄一下啊，嗯，呃，就不是什么的。",
+            "startTime": 288610,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 304920,
+            "sentence": "好，那这种情况下，这种等到就可以理解了。",
+            "startTime": 300080,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 243880,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 338660,
+        "gmtCreate": 1775613919654,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "你做的话就是做个款，嗯，都可以的。就是说我们也可以说设计方面可以给你评估优化一下，因为你毕竟是改装嘛，你要考虑装配，还有还有一些缝隙啊，那些啊，我们都是可以。呃，你你可以你们调整好给我们，我们就只是做，也可以说我们提供一些建议，你们怎么去改，也可以说我们从头到尾我们来做，我们来来设计。",
+        "paragraphId": 1775613919658000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 309260,
+            "sentence": "你做的话就是做个款，嗯，都可以的。",
+            "startTime": 305260,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 323660,
+            "sentence": "就是说我们也可以说设计方面可以给你评估优化一下，因为你毕竟是改装嘛，你要考虑装配，还有还有一些缝隙啊，那些啊，我们都是可以。",
+            "startTime": 309780,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 338660,
+            "sentence": "呃，你你可以你们调整好给我们，我们就只是做，也可以说我们提供一些建议，你们怎么去改，也可以说我们从头到尾我们来做，我们来来设计。",
+            "startTime": 324420,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 305260,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 352700,
+        "gmtCreate": 1775613919668,
+        "gmtModified": 1775613919668,
+        "nickName": "发言人 2",
+        "paragraph": "哦，那请问一下，如果是那个呃因为呃包皮不是包皮哈，只做那个里面的嗯，只做那个板多少钱呢？如果我做那个就是开这种膜。做的话。",
+        "paragraphId": 1775613919672000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 349260,
+            "sentence": "哦，那请问一下，如果是那个呃因为呃包皮不是包皮哈，只做那个里面的嗯，只做那个板多少钱呢？",
+            "startTime": 338940,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 351980,
+            "sentence": "如果我做那个就是开这种膜。",
+            "startTime": 349620,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 352700,
+            "sentence": "做的话。",
+            "startTime": 352140,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 338940,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 357860,
+        "gmtCreate": 1775613919686,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "车门，制作版大概大概多多大尺寸？",
+        "paragraphId": 1775613919690000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 357860,
+            "sentence": "车门，制作版大概大概多多大尺寸？",
+            "startTime": 353380,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 353380,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 368920,
+        "gmtCreate": 1775613919702,
+        "gmtModified": 1775613919702,
+        "nickName": "发言人 2",
+        "paragraph": "呃。就按照那个像，呃，就是那种奇爱呀，就韩国的那个呃现代呀，以这种丰田啊，以这种尺寸小轿车。",
+        "paragraphId": 1775613919706000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 359980,
+            "sentence": "呃。",
+            "startTime": 359790,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 368920,
+            "sentence": "就按照那个像，呃，就是那种奇爱呀，就韩国的那个呃现代呀，以这种丰田啊，以这种尺寸小轿车。",
+            "startTime": 360080,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 359790,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 382080,
+        "gmtCreate": 1775613919714,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "嗯，轿车大概是二三十公分还是多少？就是大概是有没有三百毫米的长长度。",
+        "paragraphId": 1775613919718000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 375240,
+            "sentence": "嗯，轿车大概是二三十公分还是多少？",
+            "startTime": 369240,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 382080,
+            "sentence": "就是大概是有没有三百毫米的长长度。",
+            "startTime": 375360,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 369240,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 389340,
+        "gmtCreate": 1775613919727,
+        "gmtModified": 1775613919727,
+        "nickName": "发言人 2",
+        "paragraph": "哦，丰田，因为我们都是给他们直接样品的啊。",
+        "paragraphId": 1775613919730000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 389340,
+            "sentence": "哦，丰田，因为我们都是给他们直接样品的啊。",
+            "startTime": 384180,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 384180,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 391100,
+        "gmtCreate": 1775613919737,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "你有没有样品照片？",
+        "paragraphId": 1775613919740000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 391100,
+            "sentence": "你有没有样品照片？",
+            "startTime": 389660,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 389660,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 416320,
+        "gmtCreate": 1775613919747,
+        "gmtModified": 1775613919747,
+        "nickName": "发言人 2",
+        "paragraph": "专门专门。等一下哈，嗯，我找一下。这个这种车灯哦车灯的话是有点贵那就想做很多车灯嗯。",
+        "paragraphId": 1775613919750000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 396550,
+            "sentence": "专门专门。",
+            "startTime": 393190,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 404280,
+            "sentence": "等一下哈，嗯，我找一下。",
+            "startTime": 398520,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 416320,
+            "sentence": "这个这种车灯哦车灯的话是有点贵那就想做很多车灯嗯。",
+            "startTime": 407960,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 393190,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 440160,
+        "gmtCreate": 1775613919757,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "车车灯车灯还有个问题我们现在是嗯。嗯，就是壳子都是没有问题的哈，就是他那个他那个那个那个透明的 pc 啊，他那个 pc 我们的材料呢，他它高温，就是说放个一两年，它会有一点点发黄的这种情况有可能出现。",
+        "paragraphId": 1775613919761000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 419980,
+            "sentence": "车车灯车灯还有个问题我们现在是嗯。",
+            "startTime": 416320,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 440160,
+            "sentence": "嗯，就是壳子都是没有问题的哈，就是他那个他那个那个那个透明的 pc 啊，他那个 pc 我们的材料呢，他它高温，就是说放个一两年，它会有一点点发黄的这种情况有可能出现。",
+            "startTime": 420160,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 416320,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 442530,
+        "gmtCreate": 1775613919773,
+        "gmtModified": 1775613919773,
+        "nickName": "发言人 2",
+        "paragraph": "嗯，哪哪个部分？",
+        "paragraphId": 1775613919776000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 442530,
+            "sentence": "嗯，哪哪个部分？",
+            "startTime": 441410,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 441410,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 445570,
+        "gmtCreate": 1775613919784,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "哪哪个部位？就是透明的那个灯罩。",
+        "paragraphId": 1775613919786000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 443410,
+            "sentence": "哪哪个部位？",
+            "startTime": 442650,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 445570,
+            "sentence": "就是透明的那个灯罩。",
+            "startTime": 443450,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 442650,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 470470,
+        "gmtCreate": 1775613919795,
+        "gmtModified": 1775613919795,
+        "nickName": "发言人 2",
+        "paragraph": "啊，不是这样的，我透明的灯罩的话，透明灯罩的话，我就不在这个，就是我是我我透明灯罩，我有专门的地方，在那个丹阳那边，我专门做这个灯罩，我是用注塑件来做的，所以呢，我当跟那个许洋说，我说灯罩不要给我报。啊啊，灯罩我会那个就是进去那个做的啊。",
+        "paragraphId": 1775613919800000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 464820,
+            "sentence": "啊，不是这样的，我透明的灯罩的话，透明灯罩的话，我就不在这个，就是我是我我透明灯罩，我有专门的地方，在那个丹阳那边，我专门做这个灯罩，我是用注塑件来做的，所以呢，我当跟那个许洋说，我说灯罩不要给我报。",
+            "startTime": 446460,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 470470,
+            "sentence": "啊啊，灯罩我会那个就是进去那个做的啊。",
+            "startTime": 465310,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 446460,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 473670,
+        "gmtCreate": 1775613919812,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "那行，那我可以做其他的。",
+        "paragraphId": 1775613919815000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 473670,
+            "sentence": "那行，那我可以做其他的。",
+            "startTime": 470790,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 470790,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 484720,
+        "gmtCreate": 1775613919827,
+        "gmtModified": 1775613919827,
+        "nickName": "发言人 2",
+        "paragraph": "对对对，对我灯罩的话，我已经呃这个是嗯已经快十年了。做了很多种灯罩，说我有专门的那供应商，他们专门给我做这个灯罩。",
+        "paragraphId": 1775613919831000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 479950,
+            "sentence": "对对对，对我灯罩的话，我已经呃这个是嗯已经快十年了。",
+            "startTime": 474790,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 484720,
+            "sentence": "做了很多种灯罩，说我有专门的那供应商，他们专门给我做这个灯罩。",
+            "startTime": 480080,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 474790,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 487280,
+        "gmtCreate": 1775613919837,
+        "gmtModified": 1775613987805,
+        "nickName": "许洋",
+        "paragraph": "啊，那那挺那挺好。",
+        "paragraphId": 1775613919841000,
+        "recordId": 125378766,
+        "sentenceList": [
+          {
+            "endTime": 487280,
+            "sentence": "啊，那那挺那挺好。",
+            "startTime": 485160,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 485160,
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {

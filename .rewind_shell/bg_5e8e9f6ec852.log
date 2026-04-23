@@ -1,0 +1,100 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "hasNext": true,
+    "nextToken": "1774928682912000_249470",
+    "paragraphList": [
+      {
+        "endTime": 25870,
+        "gmtCreate": 1774928682355,
+        "gmtModified": 1774928682355,
+        "nickName": "发言人 1",
+        "paragraph": "你应该会",
+        "paragraphId": 1774928682359000,
+        "recordId": 491253674001,
+        "sentenceList": [
+          {
+            "endTime": 25870,
+            "sentence": "你应该会",
+            "startTime": 25150,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 25150,
+        "subSpeakerId": "",
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 28990,
+        "gmtCreate": 1774928682368,
+        "gmtModified": 1774928682368,
+        "nickName": "发言人 2",
+        "paragraph": "呀，我不会。",
+        "paragraphId": 1774928682374000,
+        "recordId": 491253674001,
+        "sentenceList": [
+          {
+            "endTime": 28990,
+            "sentence": "呀，我不会。",
+            "startTime": 25790,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 25790,
+        "subSpeakerId": "",
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 33470,
+        "gmtCreate": 1774928682377,
+        "gmtModified": 1774928682377,
+        "nickName": "发言人 1",
+        "paragraph": "百万了，是不是？",
+        "paragraphId": 1774928682382000,
+        "recordId": 491253674001,
+        "sentenceList": [
+          {
+            "endTime": 33470,
+            "sentence": "百万了，是不是？",
+            "startTime": 28630,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 28630,
+        "subSpeakerId": "",
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 40310,
+        "gmtCreate": 1774928682389,
+        "gmtModified": 1774928682389,
+        "nickName": "发言人 3",
+        "paragraph": "哎，现在有个盒子，他们国外呢，中国只有盒子，就像手机一样，呃，一说马上就更细分，分出来没",
+        "paragraphId": 1774928682393000,
+        "recordId": 491253674001,
+        "sentenceList": [
+          {
+            "endTime": 40310,
+            "sentence": "哎，现在有个盒子，他们国外呢，中国只有盒子，就像手机一样，呃，一说马上就更细分，分出来没",
+            "startTime": 33430,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 33430,

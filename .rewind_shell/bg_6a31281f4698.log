@@ -1,0 +1,32 @@
+查询日期: 2026-04-07
+Base ID: N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3
+Table ID: 8cqzyyi
+--------------------------------------------------
+
+1. 获取表结构...
+字段映射: {
+  "日期": "X1vW3fU",
+  "所属周": "pf3uvvg",
+  "今日目标": "4yk9yyC",
+  "实际完成": "pU7CCof",
+  "完成状态": "pUhRAgC",
+  "阻碍问题": "99ggwVT",
+  "明日计划": "BB7ycmp",
+  "任务类型": "WUZ0UGM",
+  "优先级": "1oCq9Vd",
+  "预计耗时": "w0JXBqR",
+  "实际耗时": "qTpSBGn",
+  "负责人": "z7vDlFl",
+  "关联周计划": "HXeR2ae",
+  "备注": "KVMmGS9"
+}
+
+2. 查询所有记录...
+共找到 2 条记录
+
+3. 筛选今日 (2026-04-07) 许洋的任务...
+找到 0 条今日许洋的任务
+
+任务列表:
+
+结果已保存到: /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/today_tasks.json

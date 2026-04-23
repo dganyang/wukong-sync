@@ -1,0 +1,35 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"准备并提供公司营业执照、法人身份证正反面及话术模板\"}",
+      "{\"mark\":[],\"value\":\"将准备好的资料发送至双方建立的微信群中\"}",
+      "{\"mark\":[],\"value\":\"保存发言人1的联系电话18666454360用于后续联系\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 6486720,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775569305420000",
+        "title": "保存发言人1的联系电话18666454360用于后续联系"
+      },
+      {
+        "createdTime": 6424920,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775569305419999",
+        "title": "将准备好的资料发送至双方建立的微信群中"
+      },
+      {
+        "createdTime": 5976230,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775569305419998",
+        "title": "准备并提供公司营业执照、法人身份证正反面及话术模板"
+      }
+    ]
+  },
+  "success": true
+}

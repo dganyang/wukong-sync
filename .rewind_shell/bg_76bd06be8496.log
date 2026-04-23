@@ -1,0 +1,10 @@
+register_callback_handler 签名:
+(self, topic, handler: dingtalk_stream.handlers.CallbackHandler)
+
+可用的Handler:
+  - AsyncChatbotHandler
+  - CallbackHandler
+  - ChatbotHandler
+  - EventHandler
+  - GraphHandler
+  - SystemHandler

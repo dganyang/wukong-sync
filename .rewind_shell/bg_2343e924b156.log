@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"errorCode\": \"invalidRequest.inputArgs.invalid\", \"errorMsg\": \"指定的节点不存在或无权访问，请确认节点 ID 正确且您有权访问该节点。dentryUuid: K2g5jy8pPmN9DZndxl4bRqG7V3e1wEfo\", \"success\": false, \"trace_id\": \"0bb7c36217748761642483392e04c8\"}"
+  }
+}

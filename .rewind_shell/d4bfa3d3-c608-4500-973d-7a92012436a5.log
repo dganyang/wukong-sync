@@ -1,0 +1,410 @@
+=== COMMAND ===
+dws todo task list --page 1 --size 50 --status false --format json
+=== STDOUT ===
+{
+  "result": {
+    "todoCards": [
+      {
+        "createdTime": 1775703752000,
+        "dueTime": 1775710952121,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51967634083"
+      },
+      {
+        "createdTime": 1775703248000,
+        "dueTime": 1775710448021,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51966826044"
+      },
+      {
+        "createdTime": 1775703103000,
+        "dueTime": 1775710303941,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51994773699"
+      },
+      {
+        "createdTime": 1775702227000,
+        "dueTime": 1775709427618,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52084100560"
+      },
+      {
+        "createdTime": 1775697861000,
+        "dueTime": 1775705061370,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51988705321"
+      },
+      {
+        "createdTime": 1775640029000,
+        "dueTime": 1775647229295,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51946878916"
+      },
+      {
+        "createdTime": 1775639985000,
+        "dueTime": 1775647185857,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52066084428"
+      },
+      {
+        "createdTime": 1775639800000,
+        "dueTime": 1775647000898,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52065920487"
+      },
+      {
+        "createdTime": 1775637571000,
+        "dueTime": 1775644771429,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51944786247"
+      },
+      {
+        "createdTime": 1775632811000,
+        "dueTime": 1775640011719,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51969305587"
+      },
+      {
+        "createdTime": 1775632725000,
+        "dueTime": 1775639925564,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52059568948"
+      },
+      {
+        "createdTime": 1775631461000,
+        "dueTime": 1775638661886,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51939370406"
+      },
+      {
+        "createdTime": 1775628848000,
+        "dueTime": 1775636048288,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52056364699"
+      },
+      {
+        "createdTime": 1775628723000,
+        "dueTime": 1775635923400,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51847143044"
+      },
+      {
+        "createdTime": 1775616772000,
+        "dueTime": 1775623972723,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52043548905"
+      },
+      {
+        "createdTime": 1775610282000,
+        "dueTime": 1775617482403,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52035492087"
+      },
+      {
+        "createdTime": 1775609921000,
+        "dueTime": 1775617121306,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51915534263"
+      },
+      {
+        "createdTime": 1775548136000,
+        "dueTime": 1775555336659,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「供应商对账」有新的流程待办事项",
+        "taskId": "51899570152"
+      },
+      {
+        "createdTime": 1775546314000,
+        "dueTime": 1775553514600,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51807015294"
+      },
+      {
+        "createdTime": 1775546119000,
+        "dueTime": 1775553319191,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "52016748858"
+      },
+      {
+        "createdTime": 1775534484000,
+        "dueTime": 1775541684271,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52009096506"
+      },
+      {
+        "createdTime": 1775534326000,
+        "dueTime": 1775541526685,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52009072265"
+      },
+      {
+        "createdTime": 1775534213000,
+        "dueTime": 1775541413411,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51889098927"
+      },
+      {
+        "createdTime": 1775533485000,
+        "dueTime": 1775540685955,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51797735409"
+      },
+      {
+        "createdTime": 1775271902000,
+        "dueTime": 1775279102543,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51835670541"
+      },
+      {
+        "createdTime": 1775270657000,
+        "dueTime": 1775277857875,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51953936455"
+      },
+      {
+        "createdTime": 1775268594000,
+        "dueTime": 1775275794569,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51860333026"
+      },
+      {
+        "createdTime": 1775199882000,
+        "dueTime": 1775207082572,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「供应商对账」有新的流程待办事项",
+        "taskId": "51843041194"
+      },
+      {
+        "createdTime": 1775199850000,
+        "dueTime": 1775207050337,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「供应商对账」有新的流程待办事项",
+        "taskId": "51815850758"
+      },
+      {
+        "createdTime": 1775188693000,
+        "dueTime": 1775195893951,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51717555298"
+      },
+      {
+        "createdTime": 1775188313000,
+        "dueTime": 1775195513173,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51717271033"
+      },
+      {
+        "createdTime": 1775185430000,
+        "dueTime": 1775192630630,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51805114458"
+      },
+      {
+        "createdTime": 1775185132000,
+        "dueTime": 1775192332384,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51831305793"
+      },
+      {
+        "createdTime": 1775184959000,
+        "dueTime": 1775192159078,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51804346899"
+      },
+      {
+        "createdTime": 1775184687000,
+        "dueTime": 1775191887390,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51922512571"
+      },
+      {
+        "createdTime": 1775182449000,
+        "dueTime": 1775189649470,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51827813849"
+      },
+      {
+        "createdTime": 1775181917000,
+        "dueTime": 1775189117992,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51919136252"
+      },
+      {
+        "createdTime": 1775181773000,
+        "dueTime": 1775188973223,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51918672945"
+      },
+      {
+        "createdTime": 1775181665000,
+        "dueTime": 1775188865989,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51709111266"
+      },
+      {
+        "createdTime": 1775179101000,
+        "dueTime": 1775186301947,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51798166333"
+      },
+      {
+        "createdTime": 1775171389000,
+        "dueTime": 1775815200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "钉盘清理 - 删除空文件和审查备份文件",
+        "taskId": "51912420511"
+      },
+      {
+        "createdTime": 1775171383000,
+        "dueTime": 1775383200000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "钉盘空间优化 - 删除 3 个重复视频文件（可释放 4.32GB）",
+        "taskId": "51702443985"
+      },
+      {
+        "createdTime": 1775115149000,
+        "dueTime": 1775122349322,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51779862344"
+      },
+      {
+        "createdTime": 1775115109000,
+        "dueTime": 1775122309617,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51779618873"
+      },
+      {
+        "createdTime": 1775115074000,
+        "dueTime": 1775122274576,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51779686659"
+      },
+      {
+        "createdTime": 1775034235000,
+        "dueTime": 1775041435858,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51745618744"
+      },
+      {
+        "createdTime": 1775033935000,
+        "dueTime": 1775041135104,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51653043895"
+      },
+      {
+        "createdTime": 1775032934000,
+        "dueTime": 1775040134777,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51771421162"
+      },
+      {
+        "createdTime": 1775032288000,
+        "dueTime": 1775039488519,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51651523756"
+      },
+      {
+        "createdTime": 1775032288000,
+        "dueTime": 1775039488164,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「物料采购单」有新的流程待办事项",
+        "taskId": "51770713354"
+      }
+    ]
+  }
+}
+=== STDERR ===

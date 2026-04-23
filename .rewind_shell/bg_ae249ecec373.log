@@ -1,0 +1,26 @@
+删除指定 Table 中的一个字段（Field），删除操作不可逆。禁止删除主字段，且禁止删除最后一个字段
+
+此操作不可逆，会永久删除字段及其所有数据。
+必须提供准确的 baseId、tableId 和 fieldId，不得使用名称代替 ID。
+若字段不存在或无权限，将返回错误。
+
+Usage:
+  dws aitable field delete [flags]
+
+Examples:
+  dws aitable field delete --base-id BASE_ID --table-id TABLE_ID --field-id FIELD_ID --yes
+
+Flags:
+      --base-id string    Base ID（通过 base list 获取）(必填)
+      --field-id string   待删除字段 ID（通过 table get 获取）(必填)
+  -h, --help              help for delete
+      --table-id string   Table ID（通过 base get 获取）(必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

@@ -1,0 +1,23 @@
+=== COMMAND ===
+python3 -c "
+import dingtalk_stream
+
+# 查看SDK示例文件
+import os
+sdk_path = '/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/site-packages/dingtalk_stream/'
+example_files = []
+for f in os.listdir(sdk_path):
+    if f.endswith('.py') and not f.startswith('_'):
+        example_files.append(f)
+print('SDK Python文件:', example_files)
+
+# 查看是否有示例目录
+example_dir = sdk_path + 'examples'
+if os.path.exists(example_dir):
+    print('\n示例目录内容:')
+    for f in os.listdir(example_dir):
+        print('  -', f)
+"
+=== STDOUT ===
+SDK Python文件: ['version.py', 'log.py', 'graph.py', 'card_replier.py', 'handlers.py', 'stream.py', 'card_callback.py', 'card_instance.py', 'frames.py', 'utils.py', 'interactive_card.py', 'chatbot.py', 'credential.py']
+=== STDERR ===

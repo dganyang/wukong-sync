@@ -1,0 +1,21 @@
+获取指定听记的基础元数据信息。
+返回字段：创建人、开始时间、截止时间、听记标题、听记访问链接URL。
+
+Usage:
+  dws minutes get info [flags]
+
+Examples:
+  dws minutes get info --id <taskUuid>
+
+Flags:
+  -h, --help        help for info
+      --id string   听记 taskUuid (必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

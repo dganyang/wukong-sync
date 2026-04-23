@@ -1,0 +1,4 @@
+usage: export_group_media.py [-h] [--group GROUP] [--query QUERY] --time TIME
+                             [--no-forward] [--limit LIMIT] [--output OUTPUT]
+                             [--media-only] [--dry-run]
+export_group_media.py: error: unrecognized arguments: G 仪表项目聊天记录.json

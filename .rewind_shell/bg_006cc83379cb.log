@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"result\": {}, \"success\": false, \"errorCode\": \"invalidRequest.dingpan.insufficientCapacity\", \"arguments\": [], \"errorMsg\": \"钉盘存储空间已满，无法上传文件。建议：1）清理钉盘中的旧文件或回收站；2）联系企业管理员扩容存储空间。\", \"trace_id\": \"213ee25c17759905249652250e0acf\"}"
+  }
+}

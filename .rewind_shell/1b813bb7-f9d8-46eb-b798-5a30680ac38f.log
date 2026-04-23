@@ -1,0 +1,40 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace && python3 team_analysis_v6.py 2>&1 | head -40
+=== STDOUT ===
+================================================================================
+乾润科技团队听记智能分析 v6 - 洋哥专享版
+================================================================================
+
+共发现 10 个听记
+
+[1/10]  03-31 客户会议: 行车记录仪出口与展会合作
+  ⚠️ 缺少 transcription 字段：{"hasNext": true, "nextToken": "1774928682912000_249470", "paragraphList": [{"endTime": 25870, "gmtCreate": 1774928682355, "gmtModified": 1774928682355, "nickName": "发言人 1", "paragraph": "你应该会", "para
+[2/10]  03-31 语音备忘: 中餐选择讨论
+  ⚠️ 缺少 transcription 字段：{"paragraphList": [{"endTime": 7600, "gmtCreate": 1774927247028, "gmtModified": 1774927247028, "nickName": "发言人 1", "paragraph": "是的是的。不要得罪吧，他他这个人", "paragraphId": 1774927247031000, "recordId": 491173
+[3/10]  03-31 内部会议: 模具修改与量产问题讨论
+  ⚠️ 缺少 transcription 字段：{"hasNext": true, "nextToken": "1774926782753000_603820", "paragraphList": [{"endTime": 76580, "gmtCreate": 1774926782151, "gmtModified": 1774926782151, "nickName": "发言人 1", "paragraph": "拍一个", "parag
+[4/10]  03-31 客户会议: 产品适配年份与价格讨论
+  ⚠️ 缺少 transcription 字段：{"paragraphList": [{"endTime": 19240, "gmtCreate": 1774925297358, "gmtModified": 1774925297358, "nickName": "发言人 1", "paragraph": "嗯。你看索罗德，那那那三个月可以完成，而且做双系统。啊，也不能说等。", "paragraphId": 1774925297362000,
+[5/10]  03-31 课堂授课: 商业项目定位与升维方法
+  ⚠️ 缺少 transcription 字段：{"paragraphList": [{"endTime": 37300, "gmtCreate": 1774917240075, "gmtModified": 1774917240075, "nickName": "发言人 1", "paragraph": "九十分以上的文案是要靠写框架的，给各位去讲一个核心啊，就是你不要认为你写出了八十分的文案，已经超过了百分之八十的人，你就能够搞到流量了。你
+[6/10]  03-30 内部会议: AI视频自动化流程搭建
+  ⚠️ 缺少 transcription 字段：{"hasNext": true, "nextToken": "1774837550395999_542130", "paragraphList": [{"endTime": 31730, "gmtCreate": 1774837549786, "gmtModified": 1774837549786, "nickName": "发言人 1", "paragraph": "匹配的那个输视频给调出来
+[7/10]  03-27 内部会议: 车型年份款数据管理与配件追溯
+  ⚠️ 缺少 transcription 字段：{"hasNext": true, "nextToken": "1774618687200000_1175210", "paragraphList": [{"endTime": 34630, "gmtCreate": 1774617518265, "gmtModified": 1774617546034, "nickName": "许洋", "paragraph": "找到09款的，找到小七的，0
+[8/10]  03-27 内部会议: 车型适配与翻转屏开发问题
+  ⚠️ 缺少 transcription 字段：{"hasNext": true, "nextToken": "1774617216245000_437050", "paragraphList": [{"endTime": 25110, "gmtCreate": 1774617215623, "gmtModified": 1774617215623, "nickName": "发言人 1", "paragraph": "12款车型当中，我们只是
+[9/10]  03-27 内部会议: 仪表台装配问题分析
+  ⚠️ 缺少 transcription 字段：{"hasNext": true, "nextToken": "1774605512898000_526130", "paragraphList": [{"endTime": 16750, "gmtCreate": 1774605512284, "gmtModified": 1774605512284, "nickName": "发言人 1", "paragraph": "是有有两个问题为主，第一
+[10/10]  03-27 内部会议: 车型电路测试与全国市场推进
+  ⚠️ 缺少 transcription 字段：{"hasNext": true, "nextToken": "1774589386201000_532030", "paragraphList": [{"endTime": 4330, "gmtCreate": 1774589385583, "gmtModified": 1774589385583, "nickName": "发言人 1", "paragraph": "我们是售后的，他是", "
+
+================================================================================
+✅ 分析完成！
+================================================================================
+
+📄 报告已保存：team_report_v6.md
+👥 共识别 0 位发言人
+📅 共分析 10 场会议
+
+【核心团队成员统计】
+=== STDERR ===

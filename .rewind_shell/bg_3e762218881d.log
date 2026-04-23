@@ -1,0 +1,6 @@
+✓ 成功注册字体：/System/Library/Fonts/STHeiti Light.ttc
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/generate_strategy_pdf.py", line 203, in <module>
+    story.append(PageBreak())
+                 ^^^^^^^^^
+NameError: name 'PageBreak' is not defined

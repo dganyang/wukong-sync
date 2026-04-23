@@ -1,0 +1,32 @@
+更新指定字段的名称或配置。不可变更字段类型（type 不可修改）。
+newFieldName 与 config 至少传入一项。
+
+注意：更新 singleSelect/multipleSelect 的 options 时，需传入完整列表（含已有选项），
+系统以新列表整体覆盖，不是追加。为避免已有单元格因 option id 变化而丢数据，
+更新时已有选项应尽量回传原 id；新增选项无需传 id。
+如果请求中传入的 option id 在当前字段配置中不存在，系统会丢弃该 id，并按新增选项处理；
+若 id 合法但 name 改了，属于正常更新，会保留该 id。
+
+Usage:
+  dws aitable field update [flags]
+
+Examples:
+  dws aitable field update --base-id BASE_ID --table-id TABLE_ID --field-id FIELD_ID --name "新字段名"
+  dws aitable field update --base-id BASE_ID --table-id TABLE_ID --field-id FIELD_ID --config '{"options":[{"name":"A"},{"name":"B"}]}'
+
+Flags:
+      --base-id string    Base ID（可通过 base list 获取）(必填)
+      --config string     更新后的字段配置 JSON，结构与 field create 的 config 完全一致。不修改配置时省略。更新 singleSelect/multipleSelect 的 options 时需传入完整列表，系统以新列表整体覆盖；已有选项应回传原 id，新增选项无需传 id
+      --field-id string   Field ID（可通过 table get 获取）(必填)
+  -h, --help              help for update
+      --name string       更新后的字段名称，最大100字。不修改名称时省略
+      --table-id string   Table ID（可通过 base get 获取）(必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

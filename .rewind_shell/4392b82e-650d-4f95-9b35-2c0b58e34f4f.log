@@ -1,0 +1,105 @@
+=== COMMAND ===
+python3 analyze_drive.py
+=== STDOUT ===
+开始扫描钉盘...
+扫描完成，共发现 12 个文件
+================================================================================
+钉盘文件分析报告
+================================================================================
+
+扫描文件总数：12
+文件总大小：905.6 KB
+
+================================================================================
+📦 大容量文件（>10MB）
+================================================================================
+
+✅ 未发现大于 10MB 的文件
+
+================================================================================
+🔄 重复文件检测
+================================================================================
+
+✅ 未发现重复文件
+
+================================================================================
+📊 文件类型分布
+================================================================================
+
+类型                    数量             总大小
+----------------------------------------
+axls                  10        691.5 KB
+adoc                   2        214.1 KB
+
+================================================================================
+💡 优化建议
+================================================================================
+
+3. 发现 2 个临时/备份文件，建议审查后清理
+
+📄 详细数据已导出到：drive_analysis.json
+================================================================================
+=== STDERR ===
+命令执行失败：dws drive list --max 50 --parent-id 171100580606 --format json
+错误：{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：171100580606（12 个字符）。\", \"result\": {}, \"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"trace_id\": \"2132f5ca17751712215941066e0abe\"}"
+  }
+}
+
+命令执行失败：dws drive list --max 50 --parent-id 157088491511 --format json
+错误：{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"result\": {}, \"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：157088491511（12 个字符）。\", \"trace_id\": \"213ee25c17751712218918907e0b11\"}"
+  }
+}
+
+命令执行失败：dws drive list --max 50 --parent-id 137279694861 --format json
+错误：{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"result\": {}, \"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：137279694861（12 个字符）。\", \"trace_id\": \"2106d98117751712221977587e0b34\"}"
+  }
+}
+
+命令执行失败：dws drive list --max 50 --parent-id 98320440838 --format json
+错误：{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：98320440838（11 个字符）。\", \"result\": {}, \"trace_id\": \"0bab027317751712225161202e0761\"}"
+  }
+}
+
+命令执行失败：dws drive list --max 50 --parent-id 96620019259 --format json
+错误：{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：96620019259（11 个字符）。\", \"result\": {}, \"trace_id\": \"213ee25c17751712228118922e0b11\"}"
+  }
+}
+
+命令执行失败：dws drive list --max 50 --parent-id 72808567900 --format json
+错误：{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"result\": {}, \"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：72808567900（11 个字符）。\", \"trace_id\": \"2106d98117751712231032592e0af2\"}"
+  }
+}
+
+命令执行失败：dws drive list --max 50 --parent-id 47737555226 --format json
+错误：{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：47737555226（11 个字符）。\", \"result\": {}, \"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"trace_id\": \"0bab027317751712234025265e07a4\"}"
+  }
+}
+

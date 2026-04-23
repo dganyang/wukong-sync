@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/send_minutes_summary.py", line 351, in <module>
+    days = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+           ^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '0.5'

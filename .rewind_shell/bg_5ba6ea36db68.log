@@ -1,0 +1,52 @@
+{
+  "result": [
+    {
+      "isAdmin": true,
+      "orgEmployeeModel": {
+        "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+        "depts": [
+          {
+            "deptId": 154045768,
+            "deptName": "营运部"
+          }
+        ],
+        "hasSubordinate": true,
+        "labels": [
+          {
+            "groupName": "默认",
+            "id": 477109109,
+            "name": "主管",
+            "tagGroupCode": "477109109"
+          },
+          {
+            "groupName": "默认",
+            "id": 477109106,
+            "name": "主管理员",
+            "tagGroupCode": "477109106"
+          },
+          {
+            "groupName": "职务",
+            "id": 1158419066,
+            "name": "董事长",
+            "tagGroupCode": "1158419066"
+          },
+          {
+            "groupName": "职务",
+            "id": 477109114,
+            "name": "项目经理",
+            "tagGroupCode": "477109114"
+          }
+        ],
+        "orgAuthEmail": null,
+        "orgMasterDisplayName": null,
+        "orgMasterUserId": null,
+        "orgName": "广东乾润科技有限公司",
+        "orgUserMobile": "13559738018",
+        "orgUserName": "许洋",
+        "stateCode": "86",
+        "userId": "manager7986"
+      }
+    }
+  ],
+  "success": true
+}

@@ -1,0 +1,36 @@
+{
+    "id": "062bb69c42d1a541136ee9b59fc463fd",
+    "choices": [
+        {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+                "content": "<think>\nThe user says: \"\u8bf7\u56de\u590d\uff1a\u914d\u7f6e\u6d4b\u8bd5\u6210\u529f\". The user is requesting: \"\n</think>\n",
+                "role": "assistant",
+                "name": "MiniMax AI",
+                "audio_content": ""
+            }
+        }
+    ],
+    "created": 1776059292,
+    "model": "MiniMax-M2.7",
+    "object": "chat.completion",
+    "usage": {
+        "total_tokens": 67,
+        "total_characters": 0,
+        "prompt_tokens": 47,
+        "completion_tokens": 20,
+        "completion_tokens_details": {
+            "reasoning_tokens": 20
+        }
+    },
+    "input_sensitive": false,
+    "output_sensitive": false,
+    "input_sensitive_type": 0,
+    "output_sensitive_type": 0,
+    "output_sensitive_int": 0,
+    "base_resp": {
+        "status_code": 0,
+        "status_msg": ""
+    }
+}

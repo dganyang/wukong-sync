@@ -1,0 +1,12 @@
+{
+  "authenticated": true,
+  "corp_id": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+  "corp_name": "",
+  "expires_at": "2026-04-02T00:50:06.966423+08:00",
+  "refresh_expires_at": "2026-05-01T22:50:06.966423+08:00",
+  "refresh_token_valid": true,
+  "refreshed": true,
+  "token_valid": true,
+  "user_id": "",
+  "user_name": ""
+}

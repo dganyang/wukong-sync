@@ -1,0 +1,34 @@
+=== COMMAND ===
+dws minutes list all --format json 2>&1 | python3 -c "
+import json, sys
+data = json.load(sys.stdin)
+items = data.get('result', {}).get('itemList', [])
+print(f'Total items: {len(items)}')
+for item in items:
+    url = item.get('shareUrl', '')
+    if '3638373933' in url or '36383739335f32343636323332315f32' in url:
+        print('Found:', item.get('title', ''))
+        print('TranscriptId:', item.get('transcriptId', ''))
+        print('URL:', url)
+        break
+else:
+    print('Target URL not found in list')
+    print('All URLs:')
+    for item in items:
+        print(' -', item.get('shareUrl', '')[-50:])
+"
+=== STDOUT ===
+Total items: 10
+Target URL not found in list
+All URLs:
+ - 64323533313931353838303330355f32343636323332315f35
+ - 64323532373738343631303330355f32343636323332315f35
+ - 64323532373931303136303330355f32343636323332315f35
+ - 64323532363937383631303330355f32343636323332315f35
+ - 64323532373137343132303330355f32343636323332315f35
+ - 64323532333730323935303330355f32343636323332315f35
+ - 64323436363834363439303330355f32343636323332315f35
+ - 64323435363333363731303330355f32343636323332315f35
+ - 64323434323033353934303330355f32343636323332315f35
+ - 64323434323836303438303330355f32343636323332315f35
+=== STDERR ===

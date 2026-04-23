@@ -1,0 +1,44 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "todoDetailModel": {
+      "activities": [
+        {
+          "action": "task.create",
+          "activityId": "12968442388",
+          "creatorId": 24662321
+        }
+      ],
+      "attachments": [],
+      "bizTag": "teambition",
+      "createdTime": 1775548472408,
+      "creatorId": "24662321",
+      "detailUrl": {
+        "appUrl": "https://n.dingtalk.com/dingding/dd-todo/detail/index.html?dd_darkmode=true\u0026android_scroll=false\u0026dd_mini_app_id=5000000004746689\u0026dt_editor=true\u0026dd_full_screen=true\u0026showmenu=false\u0026dd_progress=false\u0026dd_amplify=false\u0026newPage=true\u0026at_iframe=1\u0026from=homePage\u0026taskId=51928193023\u0026bizTag=teambition#/detail",
+        "pcUrl": "https://n.dingtalk.com/dingding/dd-todo/detail/index.html?dd_darkmode=true\u0026android_scroll=false\u0026dd_mini_app_id=5000000004746689\u0026dt_editor=true\u0026dd_full_screen=true\u0026showmenu=false\u0026dd_progress=false\u0026dd_amplify=false\u0026newPage=true\u0026at_iframe=1\u0026from=homePage\u0026taskId=51928193023\u0026bizTag=teambition#/detail"
+      },
+      "dueTime": 1775815200000,
+      "executorIds": [
+        "1617884804"
+      ],
+      "finishTime": 0,
+      "isDone": false,
+      "modifiedTime": 1775548472476,
+      "modifierId": "24662321",
+      "orgId": 90488011,
+      "participantIds": [
+        "1617884804",
+        "24662321"
+      ],
+      "priority": 30,
+      "source": "teambition",
+      "subject": "宾利飞驰钢模数据评审",
+      "taskId": "51928193023",
+      "tenantId": "24662321",
+      "tenantType": "user"
+    }
+  },
+  "success": true
+}

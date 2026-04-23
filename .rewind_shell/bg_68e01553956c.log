@@ -1,0 +1,39 @@
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "07dc32b7084326a58244a193666afb6b95807881980b1a3f18f2a0e36f4c6570",
+    "offset": 0,
+    "total": 4,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-05-05 08:26:20",
+        "memberCount": 1,
+        "openConversationId": "cidWsFZ5h3ACXwjmZX/91JjMQ==",
+        "title": "乾润组织文化"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-04-09 09:18:37",
+        "memberCount": 30,
+        "openConversationId": "cidT7gU0caonG1aOPGXn0tdiQ==",
+        "title": "广东乾润科技有限公司"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-03-10 20:56:12",
+        "memberCount": 5,
+        "openConversationId": "cidovyk2W2TlOeZ2LMh09bm7w==",
+        "title": "乾润设计部"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-09-27 13:29:54",
+        "memberCount": 5,
+        "openConversationId": "cidHYUqYkvMzbvKL1hGUEtjyg==",
+        "title": "乾润项目进度沟通"
+      }
+    ]
+  },
+  "success": true
+}

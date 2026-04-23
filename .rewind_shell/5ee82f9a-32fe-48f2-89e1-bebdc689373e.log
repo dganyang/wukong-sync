@@ -1,0 +1,208 @@
+=== COMMAND ===
+python todo_batch_create.py /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/atomic_todos_batch.json --format json
+=== STDOUT ===
+📋 准备创建 25 条待办
+
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775836799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [1/25] 翻转屏桃木硬度方案确认（替代材料评估）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775836799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [2/25] 翻转屏测试数据复盘（广州测试结果确认）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775836799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [3/25] 成都盈卡样品物流跟进（宋总样品到货状态）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775836799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [4/25] 车灯后壳样品照片发送（标注工艺参数）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775836799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [5/25] claw报价公式验证（第一批历史报价倒推）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775836799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [6/25] 菱形造型外观确认跟进（3版图纸评估）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776009599000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [7/25] 座椅骨架报价准备（等待客户提供尺寸）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776268799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [8/25] 路虎内饰件硅胶模技术评估（郭鹏程）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776009599000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [9/25] 北京盛世汽车电镀挂档头需求对接
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776009599000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [10/25] 日本陈小姐来访行程确认（4月底/5月初）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776009599000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [11/25] 翻转屏铜套到货跟进（许敏采购）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776182399000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [12/25] claw训练进度提升至30%（本周目标）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776009599000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [13/25] 成都盈卡商务方案完善（丁亚婷）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776009599000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [14/25] 面具治具生产进度跟进（黄海健）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775923199000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [15/25] 911仪表外观进度跟进（本周完工节点）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1775923199000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [16/25] CLS门板饰板外观确认（本周内）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776182399000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [17/25] AI获客系统训练质量验证（总编剧+剪辑师）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776009599000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [18/25] 客户资料归档（车灯客户发言人2信息录入）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1777132799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [19/25] 客户来访接待准备（4月底/5月初车灯客户）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776614399000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [20/25] 发言人3路虎需求跟进（硅胶模方案）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776268799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [21/25] 抖音/视频号内容规划（玲姐账号运营）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776268799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [22/25] 钉钉审批流程清理（42个逾期审批处理）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776700799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [23/25] 保时捷911项目甘特图维护
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776700799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [24/25] 腾龙智冷客户跟进（方成皮纹样件）
+  ✗ 错误：{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "cannot parse time for --due (input: \"1776700799000\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}
+  ✗ [25/25] AI电话话术V3实战测试（首批100客户）
+
+完成: 成功 0, 失败 25
+=== STDERR ===

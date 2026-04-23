@@ -1,0 +1,93 @@
+{
+  "data": {
+    "tables": [
+      {
+        "fields": [
+          {
+            "fieldId": "AcmRD0h",
+            "fieldName": "项目名称",
+            "type": "text"
+          },
+          {
+            "fieldId": "5nfRYFJ",
+            "fieldName": "项目负责人",
+            "type": "user"
+          },
+          {
+            "fieldId": "GxhLVjv",
+            "fieldName": "当前阶段",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "ssolCtu",
+            "fieldName": "预计上线日",
+            "type": "date"
+          },
+          {
+            "fieldId": "gbx2ilg",
+            "fieldName": "优先级",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "8EqVpwE",
+            "fieldName": "关键备注",
+            "type": "text"
+          },
+          {
+            "fieldId": "JfNfAjL",
+            "fieldName": "父记录",
+            "type": "unidirectionalLink"
+          },
+          {
+            "fieldId": "coc9uoX",
+            "fieldName": "项目类型",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "T3zhICO",
+            "fieldName": "目标金额",
+            "type": "number"
+          },
+          {
+            "fieldId": "XqUHuYD",
+            "fieldName": "当前完成率",
+            "type": "number"
+          },
+          {
+            "fieldId": "QBbwQ9x",
+            "fieldName": "开始日期",
+            "type": "date"
+          },
+          {
+            "fieldId": "W5Ym1Uv",
+            "fieldName": "结束日期",
+            "type": "date"
+          },
+          {
+            "fieldId": "AsEYGZq",
+            "fieldName": "关联客户",
+            "type": "bidirectionalLink"
+          },
+          {
+            "fieldId": "2d8iAN1",
+            "fieldName": "进度记录",
+            "type": "text"
+          }
+        ],
+        "tableId": "wsKdaJ0",
+        "tableName": "项目表",
+        "views": [
+          {
+            "type": "Grid",
+            "viewId": "nnD9EDe",
+            "viewName": "表格视图"
+          }
+        ]
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 1 tables from base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3. URL rules: AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}; AI 表格视图访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}%26viewId%3D{viewId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

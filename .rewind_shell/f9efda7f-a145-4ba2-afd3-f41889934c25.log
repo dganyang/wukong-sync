@@ -1,0 +1,89 @@
+=== COMMAND ===
+python3 -c "
+import json
+with open('/tmp/all_records.json') as f:
+    data = json.load(f)
+records = data.get('data', {}).get('records', [])
+for r in records:
+    cells = r.get('cells', {})
+    task_name = cells.get('4yk9yyC', '')
+    date = cells.get('X1vW3fU', '')
+    status = cells.get('pUhRAgC', {})
+    if isinstance(status, dict):
+        status_name = status.get('name', '')
+    else:
+        status_name = str(status)
+    owner = cells.get('z7vDlFl', [])
+    owner_ids = [o.get('userId', '') for o in owner] if isinstance(owner, list) else []
+    print(f'Task: {task_name}')
+    print(f'  Date: {date}')
+    print(f'  Status: {status_name}')
+    print(f'  Owner: {owner_ids}')
+    print()
+"
+=== STDOUT ===
+Task: 腾龙智冷-方成：皮纹样件寄样品
+  Date: 2026-04-07T00:00:00+08:00
+  Status: 待办
+  Owner: []
+
+Task: AI客户电话系统对接-完成找客户目标
+  Date: 2026-04-07T00:00:00+08:00
+  Status: 进行中
+  Owner: []
+
+Task: 保存客户联系人电话18666454360
+  Date: 2026-04-07T00:00:00+08:00
+  Status: 已完成
+  Owner: ['manager7986']
+
+Task: 日本陈小姐来访行程确认
+  Date: 2026-04-09T00:00:00+08:00
+  Status: 未开始
+  Owner: []
+
+Task: 北京盛世汽车需求对接
+  Date: 2026-04-09T00:00:00+08:00
+  Status: 未开始
+  Owner: []
+
+Task: 发送AI电话系统资料至合作方微信群
+  Date: 2026-04-07T00:00:00+08:00
+  Status: 待开始
+  Owner: ['manager7986']
+
+Task: AI获客系统训练进度监督
+  Date: 2026-04-09T00:00:00+08:00
+  Status: 未开始
+  Owner: []
+
+Task: 腾龙智冷-方成：皮纹样件寄样品
+  Date: 2026-04-07T00:00:00+08:00
+  Status: 待办
+  Owner: []
+
+Task: 准备AI电话系统开通资料（营业执照、法人身份证、话术模板）
+  Date: 2026-04-07T00:00:00+08:00
+  Status: 进行中
+  Owner: ['manager7986']
+
+Task: AI客户电话系统对接-完成找客户目标
+  Date: 2026-04-07T00:00:00+08:00
+  Status: 进行中
+  Owner: []
+
+Task: 钢模数据修改及模具厂技术对接
+  Date: 2026-04-11T00:00:00+08:00
+  Status: 
+  Owner: ['672660400436941641', 'manager7986']
+
+Task: 成都盈卡宋总样品物流跟进
+  Date: 2026-04-09T00:00:00+08:00
+  Status: 进行中
+  Owner: []
+
+Task: 朋友圈懂行式互动建立技术信任
+  Date: 2026-04-09T00:00:00+08:00
+  Status: 进行中
+  Owner: []
+

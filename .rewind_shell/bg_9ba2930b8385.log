@@ -1,0 +1,9 @@
+{
+  "data": {
+    "tables": []
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 0 tables from base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3. Requested tableIds not returned: N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3. URL rules: AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}; AI 表格视图访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}%26viewId%3D{viewId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

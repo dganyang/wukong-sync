@@ -1,0 +1,219 @@
+=== COMMAND ===
+dws minutes list mine --format json
+=== STDOUT ===
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "hasNext": true,
+    "minutesDetails": [
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 1756874000,
+        "size": 28109997,
+        "startTime": 1774835771000,
+        "status": 4,
+        "taskUuid": "7632756964323435363333363731303330355f32343636323332315f35",
+        "title": "03-30 内部会议: AI视频自动化流程搭建"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 3897938000,
+        "size": 62367021,
+        "startTime": 1774617504000,
+        "status": 4,
+        "taskUuid": "7632756964323434323033353934303330355f32343636323332315f35",
+        "title": "03-27 内部会议: 车型年份款数据管理与配件追溯"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 965198000,
+        "size": 15443181,
+        "startTime": 1774616231000,
+        "status": 4,
+        "taskUuid": "7632756964323434323836303438303330355f32343636323332315f35",
+        "title": "03-27 内部会议: 车型适配与翻转屏开发问题"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 676730000,
+        "size": 10846125,
+        "startTime": 1774604818000,
+        "status": 4,
+        "taskUuid": "7632756964323434303930303938303330355f32343636323332315f35",
+        "title": "03-27 内部会议: 仪表台装配问题分析"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 886286000,
+        "size": 14180589,
+        "startTime": 1774588478000,
+        "status": 4,
+        "taskUuid": "7632756964323433363431303035303330355f32343636323332315f35",
+        "title": "03-27 内部会议: 车型电路测试与全国市场推进"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 3129596000,
+        "size": 50103495,
+        "startTime": 1774530107000,
+        "status": 4,
+        "taskUuid": "7632756964323433303933333831303330355f32343636323332315f35",
+        "title": "03-26 家庭闲聊: 食补养生与生活琐事"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 52490000,
+        "size": 839853,
+        "startTime": 1774525105000,
+        "status": 4,
+        "taskUuid": "7632756964323433303438313339303330355f32343636323332315f35",
+        "title": "03-26 语音备忘: 行动提醒与位置协调"
+      },
+      {
+        "bizType": 2,
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 2234000000,
+        "size": 35744750,
+        "startTime": 1774494613000,
+        "status": 14,
+        "taskUuid": "76327569643234323235343932375f32343636323332315f32",
+        "title": "03-26 内部会议: 项目进度与技术方案协调"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 791930000,
+        "size": 12692781,
+        "startTime": 1774443151000,
+        "status": 4,
+        "taskUuid": "7632756964323431373939393336303330355f32343636323332315f35",
+        "title": "03-25 内部会议: 订单批量与外部合作"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 1025822000,
+        "size": 16413165,
+        "startTime": 1774441534000,
+        "status": 4,
+        "taskUuid": "7632756964323431383432343435303330355f32343636323332315f35",
+        "title": "2026-03-25 20:25 录音"
+      },
+      {
+        "bizType": 2,
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 10801000000,
+        "size": 172816972,
+        "startTime": 1774313396000,
+        "status": 14,
+        "taskUuid": "76327569643234323235383737325f32343636323332315f32",
+        "title": "03-24 内部会议: 项目进度与客户跟进"
+      },
+      {
+        "bizType": 2,
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 6777000000,
+        "size": 108445824,
+        "startTime": 1774073764000,
+        "status": 14,
+        "taskUuid": "76327569643233373633313434315f32343636323332315f32",
+        "title": "03-21 内部会议: AI硬件与open cloud融合"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 1656182000,
+        "size": 26498925,
+        "startTime": 1773891253000,
+        "status": 4,
+        "taskUuid": "7632756964323333393834303430303330355f32343636323332315f35",
+        "title": "03-19 内部会议: 采购流程优化与利润管控"
+      },
+      {
+        "bizType": 2,
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 3125000000,
+        "size": 50003009,
+        "startTime": 1773716536000,
+        "status": 14,
+        "taskUuid": "76327569643233313637353533305f32343636323332315f32",
+        "title": "03-17 内部会议: 展会筹备与AI营销系统搭建"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 7088591000,
+        "size": 113417460,
+        "startTime": 1773660474000,
+        "status": 4,
+        "taskUuid": "7632756964323331323034363434303330355f32343636323332315f35",
+        "title": "03-16 内部会议: 股东权责与项目推进"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 1170254000,
+        "size": 18724077,
+        "startTime": 1773560522000,
+        "status": 4,
+        "taskUuid": "7632756964323330303339313532303330355f32343636323332315f35",
+        "title": "03-15 内部会议: 模具开发与生产对账"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 2732549000,
+        "size": 43720794,
+        "startTime": 1773554952000,
+        "status": 4,
+        "taskUuid": "7632756964323330303137303738303330355f32343636323332315f35",
+        "title": "03-15 内部会议: 卡簧装配与展会备机方案"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 5628494000,
+        "size": 90055917,
+        "startTime": 1773397199000,
+        "status": 4,
+        "taskUuid": "7632756964323238393835333836303330355f32343636323332315f35",
+        "title": "03-13 客户会议: 保时捷内饰改装方案与报价"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 1775564000,
+        "size": 28413063,
+        "startTime": 1773322410000,
+        "status": 4,
+        "taskUuid": "7632756964323238303530303739303330355f32343636323332315f35",
+        "title": "03-12 内部会议: 税务合规与AI转型"
+      },
+      {
+        "creatorNick": "许洋",
+        "creatorUnionId": "fDGeW6714q5CRmeMh4TiiWwiEiE",
+        "durationMicros": 5886473000,
+        "size": 94208346,
+        "startTime": 1773130630000,
+        "status": 4,
+        "taskUuid": "7632756964323235343835383135303330355f32343636323332315f35",
+        "title": "03-10 内部会议: 客户分级与转化策略"
+      }
+    ],
+    "nextToken": "345f31365f305f305f30"
+  },
+  "success": true
+}
+=== STDERR ===

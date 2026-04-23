@@ -1,0 +1,18 @@
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "ba0b06f9b87bde61bc880f4742f43f2068b3a48ee60fbeae10f3ff5d377e7f04",
+    "offset": 0,
+    "total": 1,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-10 20:05:41",
+        "memberCount": 2,
+        "openConversationId": "cid1QFyNbCBtEUoMOsb5IMSuw==",
+        "title": "丁亚婷客户服务群"
+      }
+    ]
+  },
+  "success": true
+}

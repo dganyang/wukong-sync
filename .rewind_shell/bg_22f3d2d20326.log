@@ -1,0 +1,2 @@
+42:    def register_all_event_handler(self, handler: EventHandler):
+47:    def register_callback_handler(self, topic, handler: CallbackHandler):

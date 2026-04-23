@@ -1,0 +1,36 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace && python3 -c "
+import json
+with open('quotes_all.json', 'r', encoding='utf-8') as f:
+    data = json.load(f)
+
+messages = data.get('result', {}).get('messages', [])
+images = []
+for msg in messages:
+    content = msg.get('content', '')
+    if '![图片]' in content:
+        images.append({
+            'time': msg.get('createTime', ''),
+            'sender': msg.get('sender', '')
+        })
+
+print(f'总共找到 {len(images)} 张图片')
+if images:
+    print(f'最早的图片：{images[-1][\"time\"]}')
+    print(f'最新的图片：{images[0][\"time\"]}')
+    
+    # 统计各年份的图片数量
+    from collections import Counter
+    years = [img['time'].split('-')[0] for img in images if img['time']]
+    print(f'\n按年份统计:')
+    for year, count in sorted(Counter(years).items()):
+        print(f'  {year}年：{count}张')
+"
+=== STDOUT ===
+总共找到 39 张图片
+最早的图片：2023-06-20 09:21:04
+最新的图片：2023-12-07 14:31:13
+
+按年份统计:
+  2023年：39张
+=== STDERR ===

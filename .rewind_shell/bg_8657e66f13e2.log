@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"arguments\": [], \"errorMsg\": \"参数 parentId 格式不合法，须为 dentryUuid：32 位字母数字字符串（如 pGBa2Lm8aeGay94YuDllbe2K8gN7R35y）。收到：171100580606（12 个字符）。\", \"result\": {}, \"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"trace_id\": \"2106d98117751712516148091e0b34\"}"
+  }
+}

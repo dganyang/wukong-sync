@@ -1,0 +1,62 @@
+=== COMMAND ===
+python3 capture_screenshots_api.py /Users/misszhang/Desktop/d.stp
+=== STDOUT ===
+======================================================================
+🔧 3D 模具截图工具 (3D模具分析API 版)
+======================================================================
+
+📦 模型文件：/Users/misszhang/Desktop/d.stp
+📁 输出目录：/Users/lvma/Desktop/公司物料/优克拉/自动评审输出/截图
+   文件大小：26.91 MB
+=== STDERR ===
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/lvma/Desktop/公司物料/优克拉/自动评审输出/截图'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/lvma/Desktop/公司物料/优克拉/自动评审输出'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/lvma/Desktop/公司物料/优克拉'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/lvma/Desktop/公司物料'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/lvma/Desktop'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/b6653804-2c9e-4b66-b5d5-506d2b6911bd/capture_screenshots_api.py", line 188, in <module>
+    result = capture_screenshots(sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/b6653804-2c9e-4b66-b5d5-506d2b6911bd/capture_screenshots_api.py", line 94, in capture_screenshots
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1315, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1315, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1315, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+  [Previous line repeated 2 more times]
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+PermissionError: [Errno 1] Operation not permitted: '/Users/lvma'

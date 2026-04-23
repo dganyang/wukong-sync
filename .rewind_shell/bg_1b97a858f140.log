@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --table
+  hint: available: create, delete, query, update, run: dws aitable record --help

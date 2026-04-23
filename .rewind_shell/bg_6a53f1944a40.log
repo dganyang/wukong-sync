@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --query
+Run 'dws contact search --help' to see available options

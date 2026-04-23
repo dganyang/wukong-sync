@@ -1,0 +1,4 @@
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/generate_ai_phone_script_v2.py", line 271
+    doc.add_paragraph('- 专业定位："汽车配件的硅胶复模生产"）
+                      ^
+SyntaxError: unterminated string literal (detected at line 271)

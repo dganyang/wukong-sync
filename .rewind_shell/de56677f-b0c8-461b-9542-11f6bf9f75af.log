@@ -1,0 +1,36 @@
+=== COMMAND ===
+cat /tmp/minutes_0418_1.md /tmp/minutes_0418_2.md /tmp/minutes_0418_3.md /tmp/minutes_0418_4.md /tmp/minutes_0418_5.md /tmp/minutes_0418_6.md /tmp/minutes_0417_1.md | python3 -c "
+import sys, re
+
+content = sys.stdin.read()
+
+# Extract Action Items
+actions = re.findall(r'\| (.*?) \| (.*?) \| (.*?) \|', content)
+decisions = re.findall(r'\d+\.\s+\*\*(.*?)\*\*：\*\*(.*?)\*\*', content)
+
+print('### 📋 本周关键待办 (Action Items)')
+for action in actions[:10]:
+    print(f'- [ ] **{action[0].strip()}** — 负责人: {action[1].strip()} — 节点: {action[2].strip()}')
+
+print('\n### 💡 核心决策 (Key Decisions)')
+for decision in decisions[:10]:
+    print(f'- **{decision[0].strip()}**: {decision[1].strip()}')
+"
+=== STDOUT ===
+### 📋 本周关键待办 (Action Items)
+- [ ] **行动项** — 负责人: 负责人 — 节点: 时间节点
+- [ ] **:---** — 负责人: :--- — 节点: :---
+- [ ] **完成3D打印件数据最终检查** — 负责人: 发言人 — 节点: 待定
+- [ ] **制作一套完整样品用于英国市场推广** — 负责人: 发言人 — 节点: 待定
+- [ ] **修改合伙协议中的责任与竞业条款** — 负责人: 发言人 — 节点: 待定
+- [ ] **推进门板加强尼龙内衬设计方案落地** — 负责人: 发言人 — 节点: 待定
+- [ ] **拜访广东当地优秀改装服务商并洽谈合作** — 负责人: 发言人 — 节点: 待定
+- [ ] **行动项** — 负责人: 负责人 — 节点: 时间节点
+- [ ] **:---** — 负责人: :--- — 节点: :---
+- [ ] **发送项目投入清单及选配报价** — 负责人: 发言人 — 节点: 已安排立即发送
+
+### 💡 核心决策 (Key Decisions)
+- **数据验证优先级**: 已确认
+- **样板策略**: 已确认
+- **生产工艺改进**: 已确认
+- **法律条款调整**: 已确认

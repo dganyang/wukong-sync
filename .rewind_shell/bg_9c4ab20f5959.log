@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --base-id
+  hint: available: create, delete, get, update, run: dws aitable field --help

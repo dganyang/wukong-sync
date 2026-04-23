@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "error": {
+    "code": "QUERY_RECORDS_ERROR",
+    "message": "Invalid filter operator: 'or'. Supported operators: [gt, ne, before, from_now, date_between, date_eq, exclusive, gte, un_exist, not_before, eq, lte, all_of, exist, not_after, any_of, contain, after, none_of, lt]",
+    "retryable": true,
+    "type": "SYSTEM_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to query records for table 8cqzyyi in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3",
+  "trace_id": "2127d89817755587681014022e0a1f"
+}

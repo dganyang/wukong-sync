@@ -1,0 +1,77 @@
+{
+  "data": {
+    "nextCursor": "uwgV9in7az",
+    "records": [
+      {
+        "cells": {
+          "3LNGgOQ": "2026-04-06T00:00:00+08:00",
+          "JK8avK0": {
+            "id": "4YLqYKQkMz",
+            "name": "高"
+          },
+          "K2PqJyL": "本周开始尝试让AI剪辑一个视频以测试效果",
+          "K6hlduu": "03-30 内部会议: AI视频自动化流程搭建",
+          "gD4Jh3Q": {
+            "id": "vhnHRqA2Y2",
+            "name": "待办"
+          },
+          "tahRVUZ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "BzmYax7oty"
+      },
+      {
+        "cells": {
+          "3LNGgOQ": "2026-04-13T00:00:00+08:00",
+          "JK8avK0": {
+            "id": "4YLqYKQkMz",
+            "name": "高"
+          },
+          "K2PqJyL": "完善底层逻辑以便让AI开始剪辑视频，负责人在两周内完成",
+          "K6hlduu": "03-30 内部会议: AI视频自动化流程搭建",
+          "gD4Jh3Q": {
+            "id": "vhnHRqA2Y2",
+            "name": "待办"
+          },
+          "tahRVUZ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "XyG97N32Pg"
+      },
+      {
+        "cells": {
+          "3LNGgOQ": "2026-04-06T00:00:00+08:00",
+          "JK8avK0": {
+            "id": "4YLqYKQkMz",
+            "name": "高"
+          },
+          "K2PqJyL": "本周调整并发布用于私域营销的H5官网页面",
+          "K6hlduu": "03-30 内部会议: AI视频自动化流程搭建",
+          "gD4Jh3Q": {
+            "id": "vhnHRqA2Y2",
+            "name": "待办"
+          },
+          "tahRVUZ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "uwgV9in7az"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 3 record(s) from table JcmCLyS in base NZQYprEoWoAbgB1GTqwdayzpJ1waOeDk"
+}

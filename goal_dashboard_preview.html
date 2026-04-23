@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>许洋 & 哪吒 · 战略作战室</title>
+    <style>
+        body { font-family: 'PingFang SC', sans-serif; background-color: #f5f7fa; padding: 20px; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .header { text-align: center; margin-bottom: 30px; color: #333; }
+        .card { background: white; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .progress-bar { background: #e0e0e0; border-radius: 10px; height: 20px; width: 100%; overflow: hidden; }
+        .progress-fill { height: 100%; text-align: right; padding-right: 10px; color: white; font-size: 12px; line-height: 20px; transition: width 0.5s; }
+        .p0 { background-color: #ff4d4f; } /* 红色 - 紧急 */
+        .p1 { background-color: #faad14; } /* 黄色 - 重要 */
+        .p2 { background-color: #52c41a; } /* 绿色 - 正常 */
+        .task-item { border-left: 4px solid #ddd; padding: 10px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+        .tag { padding: 2px 8px; border-radius: 4px; font-size: 12px; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 许洋 & 哪吒 · 战略作战室</h1>
+            <p>最后更新: 2026-04-04 13:38</p>
+        </div>
+
+        <h2>🎯 核心目标追踪 (OKR)</h2>
+
+        <div class="card">
+            <div style="display:flex; justify-content:space-between;">
+                <strong>Q2 新客户增长破局 (目标: 90个)</strong>
+                <span style="color:#1890ff">8%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 8%; background-color: #1890ff;"></div>
+            </div>
+            <small>负责人: 许洋 | 状态: 进行中</small>
+        </div>
+    
+        <div class="card">
+            <div style="display:flex; justify-content:space-between;">
+                <strong>保时捷 911 项目交付 (30天周期)</strong>
+                <span style="color:#ff4d4f">12%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 12%; background-color: #ff4d4f;"></div>
+            </div>
+            <small>负责人: 许洋 | 状态: 高风险</small>
+        </div>
+    
+        <div class="card">
+            <div style="display:flex; justify-content:space-between;">
+                <strong>AI 营销系统搭建与上线</strong>
+                <span style="color:#1890ff">45%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 45%; background-color: #1890ff;"></div>
+            </div>
+            <small>负责人: 哪吒 | 状态: 进行中</small>
+        </div>
+    
+        <h2>🔥 紧急待办清单 (Action Items)</h2>
+        <div class="card">
+
+            <div class="task-item" style="border-left-color: #ff4d4f">
+                <div>
+                    <span class="tag p0">P0</span>
+                    <strong>确认保时捷 911 CNC 加工方案并报价</strong>
+                    <br><small>截止: 2026-04-05 | 关联目标: G2 | +5 进度分</small>
+                </div>
+                <button onclick="completeTask('T1')" style="padding:5px 10px; cursor:pointer;">完成</button>
+            </div>
+    
+            <div class="task-item" style="border-left-color: #ff4d4f">
+                <div>
+                    <span class="tag p0">P0</span>
+                    <strong>整理 Q1 流失客户名单并制定召回话术</strong>
+                    <br><small>截止: 2026-04-05 | 关联目标: G1 | +3 进度分</small>
+                </div>
+                <button onclick="completeTask('T2')" style="padding:5px 10px; cursor:pointer;">完成</button>
+            </div>
+    
+            <div class="task-item" style="border-left-color: #faad14">
+                <div>
+                    <span class="tag p1">P1</span>
+                    <strong>优化听记待办提取脚本，增加项目关联功能</strong>
+                    <br><small>截止: 2026-04-06 | 关联目标: G3 | +10 进度分</small>
+                </div>
+                <button onclick="completeTask('T3')" style="padding:5px 10px; cursor:pointer;">完成</button>
+            </div>
+    
+            <div class="task-item" style="border-left-color: #faad14">
+                <div>
+                    <span class="tag p1">P1</span>
+                    <strong>拍摄并发布 2 条硅胶复模工艺科普视频</strong>
+                    <br><small>截止: 2026-04-07 | 关联目标: G1 | +2 进度分</small>
+                </div>
+                <button onclick="completeTask('T4')" style="padding:5px 10px; cursor:pointer;">完成</button>
+            </div>
+    
+        </div>
+    </div>
+    <script>
+        function completeTask(id) {
+            alert('任务 ' + id + ' 已完成！对应目标进度已自动更新。');
+            // 实际应用中这里会调用后端 API 更新钉钉表格
+        }
+    </script>
+</body>
+</html>

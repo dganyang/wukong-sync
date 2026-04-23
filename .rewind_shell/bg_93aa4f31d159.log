@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --uuid
+  hint: available: batch, info, keywords, summary, todos, transcription, run: dws minutes get --help

@@ -1,0 +1,2 @@
+usage: minutes_extract_todos.py [-h] [--max MAX] [--id ID] [--dry-run]
+minutes_extract_todos.py: error: unrecognized arguments: --url https://shanji.dingtalk.com/app/transcribes/76327569643234383633393232325f32343636323332315f32 --format json

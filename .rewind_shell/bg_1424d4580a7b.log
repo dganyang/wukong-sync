@@ -1,0 +1,7 @@
+register_all_event_handler签名:
+   (self, handler: dingtalk_stream.handlers.EventHandler)
+
+查看dingtalk_stream模块的所有常量:
+  - Card_Callback_Router_Topic = /v1.0/card/instances/callback
+  - __cached__ = /Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/site-packages/dingtalk_stream/__pycache__/__init__.cpython-312.pyc
+  - __file__ = /Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/site-packages/dingtalk_stream/__init__.py

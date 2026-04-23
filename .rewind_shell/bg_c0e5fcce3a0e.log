@@ -1,0 +1,31 @@
+            "fieldId": "WUZ0UGM",
+            "fieldName": "任务类型",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "1oCq9Vd",
+            "fieldName": "优先级",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "w0JXBqR",
+            "fieldName": "预计耗时",
+            "type": "number"
+          },
+          {
+            "fieldId": "qTpSBGn",
+            "fieldName": "实际耗时",
+            "type": "number"
+          },
+          {
+            "fieldId": "z7vDlFl",
+            "fieldName": "负责人",
+            "type": "user"
+          },
+          {
+            "fieldId": "HXeR2ae",
+            "fieldName": "关联周计划",
+            "type": "text"
+          },
+          {
+            "fieldId": "KVMmGS9",

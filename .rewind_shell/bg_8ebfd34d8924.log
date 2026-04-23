@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"errorCode\": \"999\", \"arguments\": [], \"errorMsg\": \"system error: java.lang.NullPointerException\", \"success\": false, \"trace_id\": \"0bb7c36217758920795194227e054a\"}"
+  }
+}

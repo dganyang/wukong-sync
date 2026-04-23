@@ -1,0 +1,18 @@
+=== COMMAND ===
+dws aitable record create --base-id G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn --table-id 2tonobq --records '[{"cells":{"m5KxBEU":"T001","xFB74Vf":"完成技术评估报告","jj8lceC":"PRS-911-202603-001","q4HdfhL":"技术可行性评估，含门板、中控台、仪表台等部件的改装方案","pbzbwqx":"郭鹏程","HlVA76B":"高","AZIfUku":"进行中","XXVii6I":"2026-03-28","wwKuQr5":50,"pNSzdbf":"周五下午 16:00 评审"}},{"cells":{"m5KxBEU":"T002","xFB74Vf":"设计人员招聘","jj8lceC":"PRS-911-202603-001","q4HdfhL":"招聘 3D 建模和扫描技术人员","pbzbwqx":"林伟峰","HlVA76B":"高","AZIfUku":"待办","XXVii6I":"2026-03-28","wwKuQr5":0,"pNSzdbf":"🔴最高优先级风险"}},{"cells":{"m5KxBEU":"T003","xFB74Vf":"客户资料收集（图片/视频）","jj8lceC":"PRS-911-202603-001","q4HdfhL":"收集老款车照片、视频、尺寸数据","pbzbwqx":"许洋","HlVA76B":"高","AZIfUku":"待办","XXVii6I":"2026-03-27","wwKuQr5":0}},{"cells":{"m5KxBEU":"T004","xFB74Vf":"技术方案评审会议","jj8lceC":"PRS-911-202603-001","q4HdfhL":"全体参加，评审技术方案可行性","pbzbwqx":"全体","HlVA76B":"高","AZIfUku":"待办","XXVii6I":"2026-03-29","wwKuQr5":0,"pNSzdbf":"3 月 29 日周五 16:00"}}]' --format json
+=== STDOUT ===
+{
+  "data": {
+    "newRecordIds": [
+      "KRNGdoYxsj",
+      "1vFJODWTAh",
+      "Fmb3QYptZf",
+      "o9TpUcLm7K"
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully created 4 record(s) in table 2tonobq of base G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn"
+}
+=== STDERR ===

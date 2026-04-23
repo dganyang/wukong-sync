@@ -1,0 +1,37 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "todoDetailModel": {
+      "bizTag": "certify_todo",
+      "createdTime": 1775798646836,
+      "creatorId": "444485351",
+      "detailUrl": {
+        "appUrl": "dingtalk://dingtalkclient/action/openapp?corpid=dinge7d4d633179b9bb9\u0026container_type=work_platform\u0026app_id=668\u0026redirect_type=jump\u0026redirect_url=https%3A%2F%2Fdingtalk.jiandaoyun.com%2Fdingtalk%2Fcorp%2Fdinge7d4d633179b9bb9%2Fprocess%2F69d60512adbe5663c9a25664%2Ftask%2F69d8897638232a2ee20e0702%3F_pc%3Dtrue",
+        "pcUrl": "dingtalk://dingtalkclient/action/openapp?corpid=dinge7d4d633179b9bb9\u0026container_type=work_platform\u0026app_id=668\u0026redirect_type=jump\u0026redirect_url=https%3A%2F%2Fdingtalk.jiandaoyun.com%2Fdingtalk%2Fcorp%2Fdinge7d4d633179b9bb9%2Fprocess%2F69d60512adbe5663c9a25664%2Ftask%2F69d8897638232a2ee20e0702%3F_pc%3Dtrue"
+      },
+      "dueTime": 1775805846837,
+      "executorIds": [
+        "57499455"
+      ],
+      "finishTime": 0,
+      "isDone": false,
+      "modifiedTime": 1775798646848,
+      "modifierId": "444485351",
+      "orgId": 4310386,
+      "participantIds": [
+        "57499455",
+        "444485351"
+      ],
+      "source": "certify",
+      "sourceId": "100406277191#openid#57499455",
+      "sourceTitle": "OA审批",
+      "subject": "「为老费用报销申请（v5)」有新的流程待办事项",
+      "taskId": "52132264270",
+      "tenantId": "4310386",
+      "tenantType": "org"
+    }
+  },
+  "success": true
+}

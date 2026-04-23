@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"errorMsg\": \"taskUuid is invalid\", \"result\": {}, \"success\": false, \"dingOpenErrcode\": 300, \"trace_id\": \"0b5deb3217752005794481947e0be5\"}"
+  }
+}

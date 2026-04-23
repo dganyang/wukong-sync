@@ -1,0 +1,18 @@
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "1da5a2d664febeb5faacecf308c8a4a986ef8e288f4faef5f42adbee3cc1668a",
+    "offset": 0,
+    "total": 1,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2026-04-01 17:24:13",
+        "memberCount": 4,
+        "openConversationId": "cidT3HsFhAoZe4J2Lcjgj4m1A==",
+        "title": "保时捷911 内饰升级项目群"
+      }
+    ]
+  },
+  "success": true
+}

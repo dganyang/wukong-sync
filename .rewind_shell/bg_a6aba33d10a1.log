@@ -1,0 +1,175 @@
+{
+  "data": {
+    "nextCursor": "wCh7U8hpvC",
+    "records": [
+      {
+        "cells": {
+          "8h98RpE": "Q3目标",
+          "Dj7LpjH": "2500000",
+          "DocWWkh": {
+            "id": "iOrgxulkkG",
+            "name": "季度目标"
+          },
+          "KOJiOZ7": "2026年度总目标",
+          "P6Tu1ol": {
+            "id": "0umZ6V4Qel",
+            "name": "🟢正常"
+          },
+          "hvgvvvM": "2026-09-30T00:00:00+08:00",
+          "looYC9s": "2026-07-01T00:00:00+08:00",
+          "ovKWnDp": "0",
+          "pUdO7hJ": "0",
+          "rZsux9Q": {
+            "id": "CLY6HcPRoW",
+            "name": "未开始"
+          }
+        },
+        "recordId": "CYTFZ7CScp"
+      },
+      {
+        "cells": {
+          "8h98RpE": "腾龙智冷-方成客户跟进",
+          "DocWWkh": {
+            "id": "kPozPudMsl",
+            "name": "客户开发"
+          },
+          "P6Tu1ol": {
+            "id": "TwzSsabzCx",
+            "name": "高"
+          },
+          "TtjD82N": "联系人：方成 13418501704 fangcheng@cztl.cn | 公司：广东腾龙智冷科技有限公司 | 职位：副总经理/研发部长 | 地址：肇庆市高新技术开发区科技大街2号 | 当前阶段：皮纹样件寄样",
+          "hvgvvvM": "2026-06-30T00:00:00+08:00",
+          "looYC9s": "2026-04-07T00:00:00+08:00",
+          "rZsux9Q": {
+            "id": "Mp61FZeo7G",
+            "name": "进行中"
+          }
+        },
+        "recordId": "K42oTAOIty"
+      },
+      {
+        "cells": {
+          "8h98RpE": "2026年度总目标",
+          "Dj7LpjH": "10000000",
+          "DocWWkh": {
+            "id": "yyhO6BVL4d",
+            "name": "年度目标"
+          },
+          "P6Tu1ol": {
+            "id": "4AGWifevw6",
+            "name": "🔴最高"
+          },
+          "TtjD82N": "全年营收目标1000万，Q2重点实现Clawbot自动化",
+          "hvgvvvM": "2026-12-31T00:00:00+08:00",
+          "looYC9s": "2026-01-01T00:00:00+08:00",
+          "ovKWnDp": "0",
+          "pUdO7hJ": "0",
+          "rZsux9Q": {
+            "id": "Mp61FZeo7G",
+            "name": "进行中"
+          }
+        },
+        "recordId": "QDVpdC7SIb"
+      },
+      {
+        "cells": {
+          "8h98RpE": "Q1目标",
+          "Dj7LpjH": "2500000",
+          "DocWWkh": {
+            "id": "iOrgxulkkG",
+            "name": "季度目标"
+          },
+          "KOJiOZ7": "2026年度总目标",
+          "P6Tu1ol": {
+            "id": "0umZ6V4Qel",
+            "name": "🟢正常"
+          },
+          "TtjD82N": "Q1已完成250万，达标",
+          "hvgvvvM": "2026-03-31T00:00:00+08:00",
+          "looYC9s": "2026-01-01T00:00:00+08:00",
+          "ovKWnDp": "100",
+          "pUdO7hJ": "2500000",
+          "rZsux9Q": {
+            "id": "pQ5IvA2SMj",
+            "name": "已完成"
+          }
+        },
+        "recordId": "WvzwCQau1e"
+      },
+      {
+        "cells": {
+          "8h98RpE": "AI客户电话系统对接",
+          "DocWWkh": {
+            "id": "B50E2cPPHd",
+            "name": "内部研发"
+          },
+          "P6Tu1ol": {
+            "id": "TwzSsabzCx",
+            "name": "高"
+          },
+          "TtjD82N": "参与人：许洋、玲姐 | 目标：完成找客户目标 | 本周完成",
+          "hvgvvvM": "2026-04-13T00:00:00+08:00",
+          "looYC9s": "2026-04-07T00:00:00+08:00",
+          "rZsux9Q": {
+            "id": "Mp61FZeo7G",
+            "name": "进行中"
+          }
+        },
+        "recordId": "gOCUTNuiJy"
+      },
+      {
+        "cells": {
+          "8h98RpE": "Q4目标",
+          "Dj7LpjH": "2000000",
+          "DocWWkh": {
+            "id": "iOrgxulkkG",
+            "name": "季度目标"
+          },
+          "KOJiOZ7": "2026年度总目标",
+          "P6Tu1ol": {
+            "id": "0umZ6V4Qel",
+            "name": "🟢正常"
+          },
+          "hvgvvvM": "2026-12-31T00:00:00+08:00",
+          "looYC9s": "2026-10-01T00:00:00+08:00",
+          "ovKWnDp": "0",
+          "pUdO7hJ": "0",
+          "rZsux9Q": {
+            "id": "CLY6HcPRoW",
+            "name": "未开始"
+          }
+        },
+        "recordId": "m7V5obhESo"
+      },
+      {
+        "cells": {
+          "8h98RpE": "Q2目标",
+          "Dj7LpjH": "3000000",
+          "DocWWkh": {
+            "id": "iOrgxulkkG",
+            "name": "季度目标"
+          },
+          "KOJiOZ7": "2026年度总目标",
+          "P6Tu1ol": {
+            "id": "4AGWifevw6",
+            "name": "🔴最高"
+          },
+          "TtjD82N": "Q2核心：Clawbot跑顺，营销/管理/私域系统自动化",
+          "hvgvvvM": "2026-06-30T00:00:00+08:00",
+          "looYC9s": "2026-04-01T00:00:00+08:00",
+          "ovKWnDp": "0",
+          "pUdO7hJ": "0",
+          "rZsux9Q": {
+            "id": "Mp61FZeo7G",
+            "name": "进行中"
+          }
+        },
+        "recordId": "wCh7U8hpvC"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 7 record(s) from table yCCSYWY in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}

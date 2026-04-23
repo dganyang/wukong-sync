@@ -1,0 +1,94 @@
+{
+  "data": {
+    "nextCursor": "o9TpUcLm7K",
+    "records": [
+      {
+        "cells": {
+          "AZIfUku": {
+            "id": "2GrW0z2BkG",
+            "name": "待办"
+          },
+          "HlVA76B": {
+            "id": "kF2V9OFmUI",
+            "name": "高"
+          },
+          "XXVii6I": "2026-03-28T00:00:00+08:00",
+          "jj8lceC": "PRS-911-202603-001",
+          "m5KxBEU": "T002",
+          "pNSzdbf": "🔴最高优先级风险",
+          "pbzbwqx": "林伟峰",
+          "q4HdfhL": "招聘 3D 建模和扫描技术人员",
+          "wwKuQr5": "0",
+          "xFB74Vf": "设计人员招聘"
+        },
+        "recordId": "1vFJODWTAh"
+      },
+      {
+        "cells": {
+          "AZIfUku": {
+            "id": "UyhTLzQziQ",
+            "name": "✅已完成"
+          },
+          "HlVA76B": {
+            "id": "kF2V9OFmUI",
+            "name": "高"
+          },
+          "XXVii6I": "2026-03-27T00:00:00+08:00",
+          "jj8lceC": "PRS-911-202603-001",
+          "m5KxBEU": "T003",
+          "pbzbwqx": "许洋",
+          "q4HdfhL": "收集老款车照片、视频、尺寸数据",
+          "wwKuQr5": "0",
+          "xFB74Vf": "客户资料收集（图片/视频）"
+        },
+        "recordId": "Fmb3QYptZf"
+      },
+      {
+        "cells": {
+          "AZIfUku": {
+            "id": "EmL4g5nmCQ",
+            "name": "进行中"
+          },
+          "HlVA76B": {
+            "id": "kF2V9OFmUI",
+            "name": "高"
+          },
+          "XXVii6I": "2026-03-28T00:00:00+08:00",
+          "jj8lceC": "PRS-911-202603-001",
+          "m5KxBEU": "T001",
+          "pNSzdbf": "周五下午 16:00 评审",
+          "pbzbwqx": "郭鹏程",
+          "q4HdfhL": "技术可行性评估，含门板、中控台、仪表台等部件的改装方案",
+          "wwKuQr5": "50",
+          "xFB74Vf": "完成技术评估报告"
+        },
+        "recordId": "KRNGdoYxsj"
+      },
+      {
+        "cells": {
+          "AZIfUku": {
+            "id": "2GrW0z2BkG",
+            "name": "待办"
+          },
+          "HlVA76B": {
+            "id": "kF2V9OFmUI",
+            "name": "高"
+          },
+          "XXVii6I": "2026-03-29T00:00:00+08:00",
+          "jj8lceC": "PRS-911-202603-001",
+          "m5KxBEU": "T004",
+          "pNSzdbf": "3 月 29 日周五 16:00",
+          "pbzbwqx": "全体",
+          "q4HdfhL": "全体参加，评审技术方案可行性",
+          "wwKuQr5": "0",
+          "xFB74Vf": "技术方案评审会议"
+        },
+        "recordId": "o9TpUcLm7K"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 4 record(s) from table 2tonobq in base G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn"
+}

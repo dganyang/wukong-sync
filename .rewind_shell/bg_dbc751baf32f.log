@@ -1,0 +1,115 @@
+{
+  "data": {
+    "fields": [
+      {
+        "config": {
+          "options": [
+            {
+              "id": "i2yctPO7SL",
+              "name": "已完成"
+            },
+            {
+              "id": "LlK7NkV9Vu",
+              "name": "进行中"
+            },
+            {
+              "id": "VbPRHIDElI",
+              "name": "未开始"
+            },
+            {
+              "id": "xHDPek2ero",
+              "name": "已延期"
+            },
+            {
+              "id": "HkjtaFBloM",
+              "name": "待办"
+            },
+            {
+              "id": "8DouNuIbQA",
+              "name": "待开始"
+            }
+          ]
+        },
+        "fieldId": "pUhRAgC",
+        "fieldName": "完成状态",
+        "type": "singleSelect"
+      },
+      {
+        "config": {
+          "options": [
+            {
+              "id": "W21kU8OrVV",
+              "name": "🔴紧急重要"
+            },
+            {
+              "id": "UQ4AZkNCIS",
+              "name": "🟡重要不紧急"
+            },
+            {
+              "id": "nZFANlXlrA",
+              "name": "🔵紧急不重要"
+            },
+            {
+              "id": "CMY03TbRBU",
+              "name": "⚪不紧急不重要"
+            },
+            {
+              "id": "onfv9S81Wz",
+              "name": "高"
+            },
+            {
+              "id": "LhoFi8ju0e",
+              "name": "P0"
+            },
+            {
+              "id": "oeZ6wqvWSg",
+              "name": "P1"
+            }
+          ]
+        },
+        "fieldId": "1oCq9Vd",
+        "fieldName": "优先级",
+        "type": "singleSelect"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 2 fields from table 8cqzyyi"
+}
+{
+  "data": {
+    "fields": [
+      {
+        "config": {
+          "options": [
+            {
+              "id": "hb8NxaQGXl",
+              "name": "规划中"
+            },
+            {
+              "id": "vMprVVHTKf",
+              "name": "进行中"
+            },
+            {
+              "id": "4qHVdsQRKw",
+              "name": "已完成"
+            },
+            {
+              "id": "ogze7CKWZt",
+              "name": "已延期"
+            }
+          ]
+        },
+        "fieldId": "gg5JPPd",
+        "fieldName": "状态",
+        "type": "singleSelect"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 1 fields from table q7gvb0M"
+}

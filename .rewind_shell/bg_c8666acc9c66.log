@@ -1,0 +1,31 @@
+在已有表格中批量新增字段。适用于建表后补充一批字段，或一次性添加多个关联、流转等复杂类型字段。
+单次最多创建 15 个字段；若超过该数量，请拆分多次调用。
+允许部分成功，返回结果会逐项说明每个字段是否创建成功；失败项会返回 reason 说明失败原因。
+系统会按数组顺序依次创建，返回结果顺序与入参保持一致，并逐项标明成功/失败状态。
+
+每个字段对象包含：
+  fieldName（必填）: 字段名称，最大 100 字，不支持换行
+  type（必填）: 字段类型（参考见 table create --help）
+  config（可选）: 字段配置（参考见 table create --help）
+
+Usage:
+  dws aitable field create [flags]
+
+Examples:
+  dws aitable field create --base-id BASE_ID --table-id TABLE_ID \
+    --fields '[{"fieldName":"状态","type":"singleSelect","config":{"options":[{"name":"待办"},{"name":"进行中"},{"name":"已完成"}]}}]'
+
+Flags:
+      --base-id string    Base ID（通过 base list 获取）(必填)
+      --fields string     待新增字段列表 JSON 数组，至少包含 1 个字段，单次最多 15 个。系统会按数组顺序依次创建，返回结果顺序与入参保持一致，并逐项标明成功/失败状态 (必填)
+  -h, --help              help for create
+      --table-id string   Table ID（通过 base get 获取）(必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

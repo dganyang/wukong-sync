@@ -1,0 +1,35 @@
+管理钉钉 AI 表格：Base 管理、数据表、字段、记录、模板搜索。
+
+命令结构:
+  dws aitable base       [list|search|get|create|update|delete]     Base 管理
+  dws aitable table      [get|create|update|delete]                 数据表管理
+  dws aitable field      [get|create|update|delete]                 字段管理
+  dws aitable record     [query|create|update|delete]               记录管理
+  dws aitable attachment upload                                     附件上传准备
+  dws aitable template   search                                     模板搜索
+
+Usage:
+  dws aitable [flags]
+  dws aitable [command]
+
+Available Commands:
+  attachment  附件管理
+  base        Base 管理
+  field       字段管理
+  record      记录管理
+  table       数据表管理
+  template    模板搜索
+
+Flags:
+  -h, --help   help for aitable
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws aitable [command] --help" for more information about a command.

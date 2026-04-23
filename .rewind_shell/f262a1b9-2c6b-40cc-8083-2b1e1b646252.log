@@ -1,0 +1,35 @@
+=== COMMAND ===
+python3 -c "
+import json
+with open('/tmp/all_records.json') as f:
+    data = json.load(f)
+records = data.get('data', {}).get('records', [])
+yang_tasks = []
+for r in records:
+    cells = r.get('cells', {})
+    owner = cells.get('z7vDlFl', [])
+    if isinstance(owner, list):
+        owner_ids = [o.get('userId', '') for o in owner]
+        if 'manager7986' in owner_ids:
+            task_name = cells.get('4yk9yyC', '')
+            date = cells.get('X1vW3fU', '')
+            status = cells.get('pUhRAgC', {})
+            if isinstance(status, dict):
+                status_name = status.get('name', '')
+            else:
+                status_name = str(status)
+            yang_tasks.append({
+                'task': task_name,
+                'date': date,
+                'status': status_name
+            })
+print('许洋负责任务:')
+for t in yang_tasks:
+    print(f\"  - {t['task']} (日期: {t['date']}, 状态: {t['status']})\")
+print(f'\n共 {len(yang_tasks)} 条任务')
+"
+=== STDERR ===
+  File "<string>", line 28
+    print(f'
+          ^
+SyntaxError: unterminated f-string literal (detected at line 28)

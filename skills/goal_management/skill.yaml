@@ -1,0 +1,57 @@
+name: goal_management
+description: 乾润科技目标管理系统 - 年度目标分解、每日进度追踪、团队协同
+version: 1.0.0
+author: 许洋
+
+# 目标管理核心功能
+capabilities:
+  - 年度目标分解到月周日
+  - 每日进度条可视化
+  - 团队协同任务分配
+  - 琐事快速录入与管理
+  - 智能提醒与预警
+
+# 数据源配置
+data_sources:
+  aitable_base_id: N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3
+  tables:
+    goals: yCCSYWY          # 目标主表
+    weekly_plans: 8cqzyyi   # 周计划表
+    daily_tasks: tblXXX     # 每日任务表（待获取）
+
+# 定时任务配置
+scheduled_tasks:
+  - name: daily_goal_push
+    schedule: "0 9 * * *"    # 每天9点推送
+    action: push_daily_goals
+  
+  - name: weekly_plan_push
+    schedule: "0 9 * * 1"    # 每周一9点推送
+    action: push_weekly_goals
+  
+  - name: progress_sync
+    schedule: "*/30 * * * *" # 每30分钟同步进度
+    action: sync_progress
+
+# 输入端口配置
+input_ports:
+  - name: aitable_direct
+    type: primary
+    description: AI表格直接录入（首选）
+  
+  - name: dingtalk_todo_sync
+    type: secondary
+    description: 钉钉待办自动同步
+    sync_interval: 300  # 5分钟
+  
+  - name: voice_chat
+    type: quick
+    description: 语音@Clawbot快速录入
+    trigger: "@Clawbot 待办"
+
+# 输出配置
+outputs:
+  - type: dingtalk_message
+    target: user_direct
+  - type: dingtalk_group
+    target: team_group

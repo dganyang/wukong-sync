@@ -1,0 +1,35 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"发言人2请求许洋报价座椅骨架制作费用\"}",
+      "{\"mark\":[],\"value\":\"发言人2请求许洋在后续提供座椅骨架的报价\"}",
+      "{\"mark\":[],\"value\":\"发言人3咨询许洋关于路虎原车内饰件硅胶模的硬度与耐高温性能\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 2235880,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775613956036000",
+        "title": "发言人3咨询许洋关于路虎原车内饰件硅胶模的硬度与耐高温性能"
+      },
+      {
+        "createdTime": 2091470,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775613956035999",
+        "title": "发言人2请求许洋在后续提供座椅骨架的报价"
+      },
+      {
+        "createdTime": 1873280,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1775613956035998",
+        "title": "发言人2请求许洋报价座椅骨架制作费用"
+      }
+    ]
+  },
+  "success": true
+}

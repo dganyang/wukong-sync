@@ -1,0 +1,51 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"发言人3调出去年的数据并评估两台车数据是否可通用一个模具，需在下午与发言人4沟通确认造型\"}",
+      "{\"mark\":[],\"value\":\"发言人3将屏的电路板相关资料调出后交由林工处理，并安排与发言人4线上沟通\"}",
+      "{\"mark\":[],\"value\":\"发言人3在获取底座样品后进行数据修改和单价评估\"}",
+      "{\"mark\":[],\"value\":\"发言人4提供两个外壳的具体信息及文件备注内容以便发言人3评估成本\"}",
+      "{\"mark\":[],\"value\":\"发言人3准备微信所需的一款数据并开始处理\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 486640,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776053416559000",
+        "title": "发言人3准备微信所需的一款数据并开始处理"
+      },
+      {
+        "createdTime": 470300,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776053416558998",
+        "title": "发言人3在获取底座样品后进行数据修改和单价评估"
+      },
+      {
+        "createdTime": 262000,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776053416558996",
+        "title": "发言人3调出去年的数据并评估两台车数据是否可通用一个模具，需在下午与发言人4沟通确认造型"
+      },
+      {
+        "createdTime": 205960,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776053416558997",
+        "title": "发言人3将屏的电路板相关资料调出后交由林工处理，并安排与发言人4线上沟通"
+      },
+      {
+        "createdTime": 85560,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776053416558999",
+        "title": "发言人4提供两个外壳的具体信息及文件备注内容以便发言人3评估成本"
+      }
+    ]
+  },
+  "success": true
+}

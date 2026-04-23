@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "error": {
+    "code": "InvalidArgument",
+    "message": "the value '8小时' is invalid for field 'w0JXBqR'",
+    "retryable": false,
+    "type": "USER_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to create records",
+  "trace_id": "2132f5ca17755689443874348e0a1a"
+}

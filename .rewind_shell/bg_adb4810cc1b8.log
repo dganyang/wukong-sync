@@ -1,0 +1,21 @@
+根据 taskUuid 列表批量查询听记详情。
+返回字段：听记标题、时长、参与人列表、创建时间、taskUuid、听记状态。
+
+Usage:
+  dws minutes get batch [flags]
+
+Examples:
+  dws minutes get batch --ids uuid1,uuid2,uuid3
+
+Flags:
+  -h, --help         help for batch
+      --ids string   听记 taskUuid 列表，逗号分隔 (必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

@@ -1,0 +1,22 @@
+Wrote to /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/package.json:
+
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "create_lin_weifeng_plan.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
+
+
+
+added 22 packages in 237ms
+
+1 package is looking for funding
+  run `npm fund` for details

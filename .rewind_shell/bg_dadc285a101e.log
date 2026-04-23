@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --field-ids
+Space required between flag and value: --field-id s

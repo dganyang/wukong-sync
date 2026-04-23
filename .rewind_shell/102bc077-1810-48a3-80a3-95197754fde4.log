@@ -1,0 +1,48 @@
+=== COMMAND ===
+dws todo task create --title "claw训练进度提升至30%（本周目标）" --executors manager7986 --priority 30 --due "2026-04-14T18:00:00+08:00" --format json && \
+dws todo task create --title "成都盈卡商务方案完善（丁亚婷）" --executors manager7986 --priority 30 --due "2026-04-12T18:00:00+08:00" --format json && \
+dws todo task create --title "面具治具生产进度跟进（黄海健）" --executors manager7986 --priority 30 --due "2026-04-12T18:00:00+08:00" --format json && \
+dws todo task create --title "911仪表外观进度跟进（本周完工节点）" --executors manager7986 --priority 30 --due "2026-04-11T18:00:00+08:00" --format json && \
+dws todo task create --title "CLS门板饰板外观确认（本周内）" --executors manager7986 --priority 30 --due "2026-04-11T18:00:00+08:00" --format json
+=== STDOUT ===
+{
+  "arguments": [],
+  "result": {
+    "subject": "claw训练进度提升至30%（本周目标）",
+    "taskId": "52041689919"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "成都盈卡商务方案完善（丁亚婷）",
+    "taskId": "52041813514"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "面具治具生产进度跟进（黄海健）",
+    "taskId": "51921887692"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "911仪表外观进度跟进（本周完工节点）",
+    "taskId": "51921951493"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "CLS门板饰板外观确认（本周内）",
+    "taskId": "52012966651"
+  },
+  "success": true
+}
+=== STDERR ===

@@ -1,0 +1,14 @@
+Executing: dws aitable record create --base-id N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3 --table-id wsKdaJ0 --records [{"cells": {"AcmRD0h": "\u81ea\u52a8\u62a5\u4ef7\u7cfb\u7edf V1.0", "5nfRYFJ": [{"userId": "1464192128847608"}], "GxhLVjv": {"id": "gOOuB1gFIW"}, "gbx2ilg": {"id": "zh98zFzxbn"}, "8EqVpwE": "\u6838\u5fc3\u57fa\u5efa\u9879\u76ee\uff0c\u9700\u7ed3\u5408Clawbot\u5b9e\u73b0\u81ea\u7136\u8bed\u8a00\u62a5\u4ef7\uff0c\u66ff\u4ee3\u73b0\u6709Excel\u6d41\u7a0b\u3002"}}, {"cells": {"AcmRD0h": "\u4e7e\u6da6\u79d1\u6280 H5 \u5b98\u7f51", "5nfRYFJ": [{"userId": "1464192128847608"}], "GxhLVjv": {"id": "giAcIbyztw"}, "gbx2ilg": {"id": "XUfnl0SPGl"}, "8EqVpwE": "\u7528\u4e8e\u6296\u97f3\u5f15\u6d41\u53ca\u79c1\u57df\u6c89\u6dc0\uff0c\u9700\u5305\u542b\u6848\u4f8b\u5c55\u793a\u3001\u5728\u7ebf\u8be2\u4ef7\u5165\u53e3\u3002"}}] --format json
+Success: {
+  "data": {
+    "newRecordIds": [
+      "KH5rRsDjU2",
+      "cmdjXknF6v"
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully created 2 record(s) in table wsKdaJ0 of base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}
+

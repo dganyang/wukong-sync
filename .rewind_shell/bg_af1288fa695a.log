@@ -1,0 +1,8 @@
+{
+  "error": {
+    "cause": "unknown subcommand \"get\" for \"dws contact\"\n  available: dept, user\n  hint: dws contact --help",
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "unknown subcommand \"get\" for \"dws contact\"\n  available: dept, user\n  hint: dws contact --help"
+  }
+}

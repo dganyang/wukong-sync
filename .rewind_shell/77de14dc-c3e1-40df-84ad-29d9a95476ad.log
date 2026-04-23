@@ -1,0 +1,410 @@
+=== COMMAND ===
+dws todo task list --page 1 --size 50 --status false --format json
+=== STDOUT ===
+{
+  "result": {
+    "todoCards": [
+      {
+        "createdTime": 1775878225000,
+        "dueTime": 1775885425374,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52160596109"
+      },
+      {
+        "createdTime": 1775831875000,
+        "dueTime": 1776247200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "抖音/视频号内容规划（玲姐）",
+        "taskId": "51940259925"
+      },
+      {
+        "createdTime": 1775831875000,
+        "dueTime": 1776160800000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "公域到私域成交流程sop设计",
+        "taskId": "52060125648"
+      },
+      {
+        "createdTime": 1775831875000,
+        "dueTime": 1776592800000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "发言人3路虎需求跟进",
+        "taskId": "51940331762"
+      },
+      {
+        "createdTime": 1775831874000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "客户资料归档（车灯客户发言人2信息录入）",
+        "taskId": "52150772937"
+      },
+      {
+        "createdTime": 1775831874000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "腾龙智冷客户跟进（方成皮纹样件）",
+        "taskId": "52060125647"
+      },
+      {
+        "createdTime": 1775831874000,
+        "dueTime": 1776160800000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "AI获客系统训练质量验证（总编剧+剪辑师）",
+        "taskId": "51940559184"
+      },
+      {
+        "createdTime": 1775831863000,
+        "dueTime": 1776160800000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "claw训练进度提升至30%",
+        "taskId": "52032090009"
+      },
+      {
+        "createdTime": 1775831863000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "北京盛世汽车电镀挂档头对接",
+        "taskId": "52151148039"
+      },
+      {
+        "createdTime": 1775831863000,
+        "dueTime": 1776247200000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "路虎内饰件硅胶模评估（郭工只评估画图时长不参与报价）",
+        "taskId": "52150704952"
+      },
+      {
+        "createdTime": 1775831862000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "座椅骨架报价准备（日本客户已报价模具费11000产品一套900）",
+        "taskId": "52060321078"
+      },
+      {
+        "createdTime": 1775831862000,
+        "dueTime": 1775901600000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "成都盈卡商务方案完善（周六收到货要抓紧评估）",
+        "taskId": "52150848732"
+      },
+      {
+        "createdTime": 1775831850000,
+        "dueTime": 1775898000000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "CLS门板饰板外观确认",
+        "taskId": "51940459319"
+      },
+      {
+        "createdTime": 1775831850000,
+        "dueTime": 1775901600000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "开模数据统筹",
+        "taskId": "52059893966"
+      },
+      {
+        "createdTime": 1775831849000,
+        "dueTime": 1775898000000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "面具治具打印造型安排（给客户确认）",
+        "taskId": "51940639047"
+      },
+      {
+        "createdTime": 1775831849000,
+        "dueTime": 1775880000000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "翻转屏桃木硬度方案确认（替代材料评估）",
+        "taskId": "51940515238"
+      },
+      {
+        "createdTime": 1775831849000,
+        "dueTime": 1775901600000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "claw报价公式验证第一批（使用亚婷提供的历史报价公式表格）",
+        "taskId": "52060141542"
+      },
+      {
+        "createdTime": 1775831848000,
+        "dueTime": 1775869200000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "911仪表外观进度跟进（一上班就要确认）",
+        "taskId": "51940583108"
+      },
+      {
+        "createdTime": 1775800549000,
+        "dueTime": 1775807749847,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "51922963907"
+      },
+      {
+        "createdTime": 1775800474000,
+        "dueTime": 1775807674104,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "「外发加工单」有新的流程待办事项",
+        "taskId": "52133376417"
+      },
+      {
+        "createdTime": 1775798692000,
+        "dueTime": 1776679200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "AI电话话术V3实战测试（首批100客户）",
+        "taskId": "52012894816"
+      },
+      {
+        "createdTime": 1775798691000,
+        "dueTime": 1776679200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "腾龙智冷客户跟进（方成皮纹样件）",
+        "taskId": "52132076767"
+      },
+      {
+        "createdTime": 1775798685000,
+        "dueTime": 1776679200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "保时捷911项目甘特图维护",
+        "taskId": "52041897243"
+      },
+      {
+        "createdTime": 1775798685000,
+        "dueTime": 1776247200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "钉钉审批流程清理（42个逾期审批处理）",
+        "taskId": "52013226015"
+      },
+      {
+        "createdTime": 1775798684000,
+        "dueTime": 1776592800000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "发言人3路虎需求跟进（硅胶模方案）",
+        "taskId": "51922095154"
+      },
+      {
+        "createdTime": 1775798684000,
+        "dueTime": 1776247200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "抖音/视频号内容规划（玲姐账号运营）",
+        "taskId": "52012850958"
+      },
+      {
+        "createdTime": 1775798683000,
+        "dueTime": 1777111200000,
+        "finalStatusStage": 0,
+        "priority": 20,
+        "subject": "客户来访接待准备（4月底/5月初车灯客户）",
+        "taskId": "52013054503"
+      },
+      {
+        "createdTime": 1775798675000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "客户资料归档（车灯客户发言人2信息录入）",
+        "taskId": "52041973050"
+      },
+      {
+        "createdTime": 1775798675000,
+        "dueTime": 1776160800000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "AI获客系统训练质量验证（总编剧+剪辑师）",
+        "taskId": "52013002493"
+      },
+      {
+        "createdTime": 1775798669000,
+        "dueTime": 1775901600000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "CLS门板饰板外观确认（本周内）",
+        "taskId": "52012966651"
+      },
+      {
+        "createdTime": 1775798668000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "面具治具生产进度跟进（黄海健）",
+        "taskId": "51921887692"
+      },
+      {
+        "createdTime": 1775798668000,
+        "dueTime": 1775901600000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "911仪表外观进度跟进（本周完工节点）",
+        "taskId": "51921951493"
+      },
+      {
+        "createdTime": 1775798667000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "成都盈卡商务方案完善（丁亚婷）",
+        "taskId": "52041813514"
+      },
+      {
+        "createdTime": 1775798667000,
+        "dueTime": 1776160800000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "claw训练进度提升至30%（本周目标）",
+        "taskId": "52041689919"
+      },
+      {
+        "createdTime": 1775798658000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "翻转屏铜套到货跟进（许敏采购）",
+        "taskId": "52041833486"
+      },
+      {
+        "createdTime": 1775798658000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "日本陈小姐来访行程确认（4月底/5月初）",
+        "taskId": "52012934659"
+      },
+      {
+        "createdTime": 1775798657000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "座椅骨架报价准备（等待客户提供尺寸）",
+        "taskId": "52013122285"
+      },
+      {
+        "createdTime": 1775798657000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "北京盛世汽车电镀挂档头需求对接",
+        "taskId": "52041709852"
+      },
+      {
+        "createdTime": 1775798657000,
+        "dueTime": 1776247200000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "路虎内饰件硅胶模技术评估（郭鹏程）",
+        "taskId": "52132108659"
+      },
+      {
+        "createdTime": 1775798648000,
+        "dueTime": 1775815200000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "claw报价公式验证（第一批历史报价倒推）",
+        "taskId": "52132388001"
+      },
+      {
+        "createdTime": 1775798648000,
+        "dueTime": 1775811600000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "菱形造型外观确认跟进（3版图纸评估）",
+        "taskId": "51922087143"
+      },
+      {
+        "createdTime": 1775798647000,
+        "dueTime": 1775811600000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "翻转屏测试数据复盘（广州测试结果确认）",
+        "taskId": "51921851750"
+      },
+      {
+        "createdTime": 1775798647000,
+        "dueTime": 1775808000000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "车灯后壳样品照片发送（标注工艺参数）",
+        "taskId": "52131992841"
+      },
+      {
+        "createdTime": 1775798647000,
+        "dueTime": 1775811600000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "成都盈卡样品物流跟进（宋总样品到货状态）",
+        "taskId": "52132264272"
+      },
+      {
+        "createdTime": 1775798638000,
+        "dueTime": 1775815200000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "翻转屏桃木硬度方案确认（替代材料评估）",
+        "taskId": "52131932959"
+      },
+      {
+        "createdTime": 1775791111000,
+        "dueTime": 1775988000000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "启动3D打印无缝原型方案-解决模具拼接缝问题",
+        "taskId": "51916995088"
+      },
+      {
+        "createdTime": 1775791111000,
+        "dueTime": 1776247200000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "曹改公司变更程序启动-更名+进出口权+股权调整",
+        "taskId": "52036505695"
+      },
+      {
+        "createdTime": 1775791111000,
+        "dueTime": 1775815200000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "添加微信并发送东莞公司位置给空调壳体客户",
+        "taskId": "52007690666"
+      },
+      {
+        "createdTime": 1775791111000,
+        "dueTime": 1775815200000,
+        "finalStatusStage": 0,
+        "priority": 30,
+        "subject": "跟进U型支架电泳处理进度",
+        "taskId": "52126756281"
+      },
+      {
+        "createdTime": 1775791111000,
+        "dueTime": 1776132000000,
+        "finalStatusStage": 0,
+        "priority": 40,
+        "subject": "4月14日东莞面谈准备-空调壳体小批量生产客户",
+        "taskId": "52036785097"
+      }
+    ]
+  }
+}
+=== STDERR ===

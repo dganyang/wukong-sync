@@ -1,0 +1,76 @@
+=== COMMAND ===
+cd "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace" && python3 -c "
+from docx import Document
+from docx.shared import Pt, RGBColor, Inches
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+
+def create_work_plan_doc(name, content_file):
+    doc = Document()
+    
+    # 标题
+    title = doc.add_heading(f'{name} - 2026年4月8日 工作计划', 0)
+    title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    
+    # 读取markdown内容并解析
+    with open(content_file, 'r', encoding='utf-8') as f:
+        lines = f.readlines()
+    
+    for line in lines[4:]:  # 跳过前4行标题
+        line = line.strip()
+        if not line:
+            continue
+        
+        # 处理标题
+        if line.startswith('##'):
+            text = line.replace('## ', '').replace('##', '').strip()
+            # 根据优先级设置颜色
+            if '🔴' in text:
+                p = doc.add_heading(text, level=2)
+                p.runs[0].font.color.rgb = RGBColor(255, 0, 0)
+            elif '🟠' in text:
+                p = doc.add_heading(text, level=2)
+                p.runs[0].font.color.rgb = RGBColor(255, 127, 0)
+            elif '🟡' in text:
+                p = doc.add_heading(text, level=2)
+                p.runs[0].font.color.rgb = RGBColor(255, 200, 0)
+            elif '🟢' in text:
+                p = doc.add_heading(text, level=2)
+                p.runs[0].font.color.rgb = RGBColor(0, 150, 0)
+            elif '✅' in text:
+                p = doc.add_heading(text, level=2)
+                p.runs[0].font.color.rgb = RGBColor(0, 128, 0)
+            else:
+                doc.add_heading(text, level=2)
+        
+        # 处理任务标题
+        elif line.startswith('###'):
+            text = line.replace('### ', '').replace('###', '').strip()
+            doc.add_heading(text, level=3)
+        
+        # 处理列表项
+        elif line.startswith('- **'):
+            text = line.replace('- **', '').replace('**', '').strip()
+            p = doc.add_paragraph(text, style='List Bullet')
+        
+        elif line.startswith('- [ ]') or line.startswith('- [x]'):
+            text = line.replace('- [ ]', '').replace('- [x]', '☑').strip()
+            p = doc.add_paragraph(text, style='List Bullet')
+        
+        # 处理普通文本
+        elif line and not line.startswith('---') and not line.startswith('>'):
+            doc.add_paragraph(line)
+    
+    output_file = f'2026-04-08_{name}工作计划.docx'
+    doc.save(output_file)
+    print(f'Created: {output_file}')
+
+# 创建三个文档
+create_work_plan_doc('郭鹏程', '2026-04-08_郭鹏程工作计划.md')
+create_work_plan_doc('林伟峰', '2026-04-08_林伟峰工作计划.md')
+create_work_plan_doc('丁亚婷', '2026-04-08_丁亚婷工作计划.md')
+"
+=== STDOUT ===
+Created: 2026-04-08_郭鹏程工作计划.docx
+Created: 2026-04-08_林伟峰工作计划.docx
+Created: 2026-04-08_丁亚婷工作计划.docx
+=== STDERR ===

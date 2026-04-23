@@ -1,0 +1,45 @@
+================================================================================
+乾润科技团队听记智能分析 v4 - 洋哥专享版
+================================================================================
+
+共发现 10 个听记
+
+[1/10] 03-31 客户会议: 行车记录仪出口与展会合作
+  ✓ 50段发言，8人参与
+
+[2/10] 03-31 语音备忘: 中餐选择讨论
+  ✓ 30段发言，5人参与
+
+[3/10] 03-31 内部会议: 模具修改与量产问题讨论
+  ✓ 50段发言，6人参与
+
+[4/10] 03-31 客户会议: 产品适配年份与价格讨论
+  ✓ 26段发言，4人参与
+
+[5/10] 03-31 课堂授课: 商业项目定位与升维方法
+  ✓ 23段发言，5人参与
+
+[6/10] 03-30 内部会议: AI视频自动化流程搭建
+  ✓ 50段发言，5人参与
+
+[7/10] 03-27 内部会议: 车型年份款数据管理与配件追溯
+  ✓ 50段发言，6人参与
+
+[8/10] 03-27 内部会议: 车型适配与翻转屏开发问题
+  ✓ 50段发言，8人参与
+
+[9/10] 03-27 内部会议: 仪表台装配问题分析
+  ✓ 50段发言，8人参与
+
+[10/10] 03-27 内部会议: 车型电路测试与全国市场推进
+  ✓ 50段发言，7人参与
+
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/update_speaker_mapping.py", line 311, in <module>
+    analyze_all_minutes()
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/update_speaker_mapping.py", line 166, in analyze_all_minutes
+    generate_report(all_speakers, meeting_participants, len(minutes_list))
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/update_speaker_mapping.py", line 249, in generate_report
+    todos, suggestions, collaborations = extract_todos_and_suggestions(data["texts"])
+                                                                       ~~~~^^^^^^^^^
+KeyError: 'texts'

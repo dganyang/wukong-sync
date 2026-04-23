@@ -1,0 +1,47 @@
+Using CPython 3.12.12 interpreter at: /Users/misszhang/.real/.bin/python-3.12-mac-arm64/bin/python3
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 25 packages in 803ms
+   Building openai-whisper==20250625
+Downloading numpy (5.0MiB)
+Downloading sympy (6.0MiB)
+Downloading torch (76.9MiB)
+Downloading llvmlite (35.5MiB)
+Downloading networkx (2.0MiB)
+Downloading numba (2.6MiB)
+Downloading setuptools (1.0MiB)
+ Downloading numpy
+ Downloading setuptools
+ Downloading networkx
+      Built openai-whisper==20250625
+ Downloading numba
+ Downloading sympy
+ Downloading llvmlite
+ Downloading torch
+Prepared 24 packages in 3.88s
+Installed 25 packages in 187ms
+ + certifi==2026.2.25
+ + charset-normalizer==3.4.7
+ + ffmpeg-python==0.2.0
+ + filelock==3.28.0
+ + fsspec==2026.3.0
+ + future==1.0.0
+ + idna==3.11
+ + jinja2==3.1.6
+ + llvmlite==0.47.0
+ + markupsafe==3.0.3
+ + more-itertools==11.0.2
+ + mpmath==1.3.0
+ + networkx==3.6.1
+ + numba==0.65.0
+ + numpy==2.4.4
+ + openai-whisper==20250625
+ + regex==2026.4.4
+ + requests==2.33.1
+ + setuptools==81.0.0
+ + sympy==1.14.0
+ + tiktoken==0.12.0
+ + torch==2.11.0
+ + tqdm==4.67.3
+ + typing-extensions==4.15.0
+ + urllib3==2.6.3

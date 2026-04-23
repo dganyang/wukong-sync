@@ -1,0 +1,8 @@
+{
+  "error": {
+    "cause": "ambiguous command \"search\" for \"dws contact\"\n  hint: use: dws contact user search\n  also available: dws contact dept search",
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "ambiguous command \"search\" for \"dws contact\"\n  hint: use: dws contact user search\n  also available: dws contact dept search"
+  }
+}

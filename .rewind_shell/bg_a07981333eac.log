@@ -1,0 +1,57 @@
+准备录入 3 条任务记录
+[
+  {
+    "fields": {
+      "4yk9yyC": "完成资料准备",
+      "X1vW3fU": "2026-04-07",
+      "pf3uvvg": "2026-W14",
+      "pUhRAgC": "进行中",
+      "WUZ0UGM": "客户对接",
+      "1oCq9Vd": "P0",
+      "w0JXBqR": 2,
+      "z7vDlFl": [
+        {
+          "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+          "userId": "manager7986"
+        }
+      ],
+      "KVMmGS9": "来源：04-07销售拜访听记，用于开通AI外呼系统账号，需发送至合作方微信群"
+    }
+  },
+  {
+    "fields": {
+      "4yk9yyC": "完成资料发送",
+      "X1vW3fU": "2026-04-07",
+      "pf3uvvg": "2026-W14",
+      "pUhRAgC": "待开始",
+      "WUZ0UGM": "客户对接",
+      "1oCq9Vd": "P0",
+      "w0JXBqR": 0.5,
+      "z7vDlFl": [
+        {
+          "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+          "userId": "manager7986"
+        }
+      ],
+      "KVMmGS9": "来源：04-07销售拜访听记，依赖任务：准备AI电话系统开通资料"
+    }
+  },
+  {
+    "fields": {
+      "4yk9yyC": "完成通讯录更新",
+      "X1vW3fU": "2026-04-07",
+      "pf3uvvg": "2026-W14",
+      "pUhRAgC": "已完成",
+      "WUZ0UGM": "客户对接",
+      "1oCq9Vd": "P1",
+      "w0JXBqR": 0.2,
+      "z7vDlFl": [
+        {
+          "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+          "userId": "manager7986"
+        }
+      ],
+      "KVMmGS9": "来源：04-07销售拜访听记，客户：来客麦汽（广州迅腾）"
+    }
+  }
+]

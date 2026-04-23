@@ -1,0 +1,48 @@
+=== COMMAND ===
+dws todo task create --title "翻转屏测试数据复盘（广州测试结果确认）" --executors manager7986 --priority 40 --due "2026-04-10T17:00:00+08:00" --format json && \
+dws todo task create --title "成都盈卡样品物流跟进（宋总样品到货状态）" --executors manager7986 --priority 40 --due "2026-04-10T17:00:00+08:00" --format json && \
+dws todo task create --title "车灯后壳样品照片发送（标注工艺参数）" --executors manager7986 --priority 40 --due "2026-04-10T16:00:00+08:00" --format json && \
+dws todo task create --title "claw报价公式验证（第一批历史报价倒推）" --executors manager7986 --priority 40 --due "2026-04-10T18:00:00+08:00" --format json && \
+dws todo task create --title "菱形造型外观确认跟进（3版图纸评估）" --executors manager7986 --priority 40 --due "2026-04-10T17:00:00+08:00" --format json
+=== STDOUT ===
+{
+  "arguments": [],
+  "result": {
+    "subject": "翻转屏测试数据复盘（广州测试结果确认）",
+    "taskId": "51921851750"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "成都盈卡样品物流跟进（宋总样品到货状态）",
+    "taskId": "52132264272"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "车灯后壳样品照片发送（标注工艺参数）",
+    "taskId": "52131992841"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "claw报价公式验证（第一批历史报价倒推）",
+    "taskId": "52132388001"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "菱形造型外观确认跟进（3版图纸评估）",
+    "taskId": "51922087143"
+  },
+  "success": true
+}
+=== STDERR ===

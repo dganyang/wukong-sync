@@ -1,0 +1,50 @@
+{
+  "data": {
+    "nextCursor": "cmdjXknF6v",
+    "records": [
+      {
+        "cells": {
+          "AcmRD0h": "公式测试",
+          "JfNfAjL": {
+            "linkedRecordIds": [
+              "KH5rRsDjU2"
+            ]
+          },
+          "gbx2ilg": {
+            "id": "zh98zFzxbn",
+            "name": "P0"
+          },
+          "ssolCtu": "2026-04-10T00:00:00+08:00"
+        },
+        "recordId": "4MTO4tomsT"
+      },
+      {
+        "cells": {
+          "8EqVpwE": "AI获客系统：输入公司名→获取负责人手机号→AI外呼→加微信→成交。目标：加优质潜在客户微信，成交优质客户。",
+          "AcmRD0h": "AI找客户",
+          "GxhLVjv": {
+            "id": "QU4bbrYXnV",
+            "name": "进行中"
+          },
+          "QBbwQ9x": "2026-04-07T00:00:00+08:00",
+          "T3zhICO": "1000000",
+          "W5Ym1Uv": "2026-04-30T00:00:00+08:00",
+          "XqUHuYD": "10",
+          "coc9uoX": {
+            "id": "ZtZdEo2hq6",
+            "name": "内部研发"
+          },
+          "gbx2ilg": {
+            "id": "zh98zFzxbn",
+            "name": "P0"
+          },
+          "ssolCtu": "2026-04-30T00:00:00+08:00"
+        },
+        "recordId": "ES7whdAu40"
+      },
+      {
+        "cells": {
+          "5nfRYFJ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"

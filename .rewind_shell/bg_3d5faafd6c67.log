@@ -1,0 +1,50 @@
+DWS CLI 动态发现和调用钉钉各业务模块能力。
+
+支持多维表、DING 消息、日历、群聊等 19 个业务模块及钉钉技能市场。多维表：表格/数据表/字段/记录增删改查；DING：发送/撤回应用内/短信/电话提醒。钉钉技能市场：查找/下载技能。
+设计为 AI Agent 和人类用户的统一入口。
+
+快速开始:
+  dws auth login                                          # 配置认证
+  dws aitable doc search                                   # 搜索有权限的表格
+  dws aitable record list --base <BASE_ID> --table <TABLE_ID>  # 查询记录
+  dws ding message send --robot-code <robot-code> --users uid1 --content "消息"   # 发送 DING
+  dws ding message recall --robot-code <robot-code> --id <open-ding-id>         # 撤回 DING
+  dws chat group create --name "项目群" --users uid1,uid2          # 创建内部群
+  dws bot group send --robot-code <robot-code> --chat <open-conversation-id> --title "日报" --text "## 今日完成"   # 机器人群聊消息
+  dws attendance record get --user <user-id> --date 2026-03-08                            # 查询考勤打卡
+	dws skill find --context <keyword>                            # 查询技能
+
+更多信息:
+  dws aitable --help                                       # 查看多维表命令
+  dws ding --help                                         # 查看 DING 消息命令
+  dws bot --help                                         # 查看机器人消息命令
+  dws chat --help                                        # 查看群聊命令
+  dws attendance --help                                  # 查看考勤命令
+  dws completion zsh                                      # 生成自动补全
+
+Usage:
+  dws [command]
+
+Available Commands:
+  aiapp       AI 应用创建 / 查询 / 修改
+  aidesign    AI 设计（文生图/图生图/编辑/超分/抠图）
+  aitable     AI 表格操作
+  attendance  考勤打卡 / 排班 / 统计
+  auth        认证管理
+  cache       缓存管理
+  calendar    日历日程 / 会议室 / 闲忙
+  chat        群聊 / 消息 / 机器人
+  completion  生成 Shell 自动补全脚本
+  conference  视频会议 / 预约
+  contact     通讯录 / 用户 / 部门
+  credit      企业信用查询 (芝麻企业信用)
+  devdoc      开放平台文档搜索
+  ding        DING 消息 / 发送 / 撤回
+  doc         钉钉文档管理
+  docparse    文档解析（PDF/图片转 Markdown）
+  drive       钉盘文件管理
+  finance     财务 / 发票 / 凭证 / 银行
+  help        Help about any command
+  law         法律咨询与检索
+  live        直播列表 / 信息
+  mail        邮箱 / 邮件收发

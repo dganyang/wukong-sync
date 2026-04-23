@@ -1,0 +1,74 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace && dws aitable table create --help
+=== STDOUT ===
+在指定 Base 中新建表格，并可在创建时附带初始化一批基础字段。
+建表时单次最多附带 15 个字段；如需更多字段，请先 table create 再分批调用 field create。
+如需添加更多字段，或在已有表中增加字段，请使用 field create。
+
+--fields 参数说明：
+建表时随附创建的初始字段列表，至少包含 1 个字段，单次最多 15 个。
+建议在此处定义结构清晰的基础字段（如文本、数字、日期、单选等）；
+复杂字段（关联、流转等）建议建表完成后通过 field create 单独添加。
+
+每个字段对象包含：
+  fieldName（必填）: 字段名称，最大 100 字，不支持换行
+  type（必填）: 字段类型，可选值与 config 结构详见下方字段参考
+  config（可选）: 字段配置，结构因 type 而异，详见下方参考
+
+字段类型参考（括号内为 config 键，* 表示必填，无括号表示无需 config）：
+  text: 文本 | number: 数字 (formatter) | singleSelect: 单选 (options*)
+  multipleSelect: 多选 (options*) | date: 日期 (formatter)
+  currency: 货币 (currencyType, formatter) | user: 人员 (multiple)
+  department: 部门 (multiple) | group: 群组 (multiple)
+  progress: 进度 (formatter, customizeRange, min, max) | rating: 评分 (min, max, icon)
+  checkbox: 勾选 | attachment: 附件 | url: 链接 | richText: 富文本
+  telephone: 电话 | email: 邮件 | idCard: 身份证 | barcode: 条码
+  geolocation: 地理位置 | primaryDoc: 文档 (仅限第一列) | formula: 公式
+  unidirectionalLink: 单向关联 (linkedTableId*, multiple)
+  bidirectionalLink: 双向关联 (linkedTableId*, multiple)
+  creator/lastModifier/createdTime/lastModifiedTime: 系统字段
+
+config 结构参考：
+  formatter（number）: INT|FLOAT_1|FLOAT_2|FLOAT_3|FLOAT_4|THOUSAND|THOUSAND_FLOAT|PERCENT|PERCENT_FLOAT
+  formatter（date）: YYYY-MM-DD | YYYY-MM-DD HH:mm | YYYY-MM-DD HH:mm:ss | YYYY/MM/DD | YYYY/MM/DD HH:mm
+  formatter（currency）: 可省略（默认 FLOAT_2）
+  formatter（progress）: 固定填 "PERCENT"
+  currencyType（currency）: CNY|HKD|USD|EUR|GBP|MOP|VND|JPY|KRW|AED|AUD|BRL|CAD|CHF|INR|IDR|MXN|MYR|PHP|PLN|RUB|SGD|THB|TRY|TWD
+  options（singleSelect/multipleSelect）: [{"name":"选项名"}, ...] — id 由系统生成，创建时只需传 name
+  multiple（user/department/group/unidirectionalLink/bidirectionalLink）: true（多选，默认）| false（单选）
+  progress: {"formatter":"PERCENT"} | 自定义范围: {"formatter":"PERCENT","min":0,"max":1,"customizeRange":true}
+  rating: {"min":1,"max":5,"icon":"star"} — max 范围 1~10
+  unidirectionalLink/bidirectionalLink: {"linkedTableId":"<tableId>","multiple":true} — 反向关联端由系统自动创建，MCP 对外协议无需额外参数
+
+已知边界：
+  formula 字段在当前服务实例上创建会返回 not supported yet，调用前不要假设可用。
+  关联字段创建对底层主键约束严格；即使已传 linkedTableId，也可能因下游返回"主键不存在不允许创建关联字段"而失败。
+
+示例：
+  [{"fieldName":"任务名称","type":"text"},
+   {"fieldName":"优先级","type":"singleSelect","config":{"options":[{"name":"高"},{"name":"中"},{"name":"低"}]}},
+   {"fieldName":"截止日期","type":"date","config":{"formatter":"YYYY-MM-DD"}},
+   {"fieldName":"负责人","type":"user","config":{"multiple":false}}]
+
+Usage:
+  dws aitable table create [flags]
+
+Examples:
+  dws aitable table create --base-id BASE_ID --name "任务表" \
+    --fields '[{"fieldName":"任务名称","type":"text"},{"fieldName":"优先级","type":"singleSelect","config":{"options":[{"name":"高"},{"name":"中"},{"name":"低"}]}}]'
+
+Flags:
+      --base-id string   目标 Base ID（通过 base list 获取）(必填)
+      --fields string    建表时随附创建的初始字段 JSON 数组，至少 1 个，单次最多 15 个 (必填)
+  -h, --help             help for create
+      --name string      表格名称，1~100 个字符；不能包含 / \ ? * [ ] : 等字符 (必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+=== STDERR ===

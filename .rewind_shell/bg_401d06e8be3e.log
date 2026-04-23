@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --name
+Run 'dws contact user search --help' to see available options

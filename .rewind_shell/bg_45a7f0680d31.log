@@ -1,0 +1,29 @@
+{
+  "data": {
+    "nextCursor": "GsUEI1Wzgo",
+    "records": [
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "W21kU8OrVV",
+            "name": "🔴紧急重要"
+          },
+          "4yk9yyC": "宾利飞驰钢模数据评审（测试）",
+          "HXeR2ae": "宾利飞驰13后款升级项目",
+          "X1vW3fU": "2026-04-10T18:00:00+08:00",
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "672660400436941641"
+            }
+          ]
+        },
+        "recordId": "GsUEI1Wzgo"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 1 record(s) from table 8cqzyyi in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}

@@ -1,0 +1,110 @@
+=== COMMAND ===
+dws doc search --format json
+=== STDOUT ===
+{
+  "documents": [
+    {
+      "contentType": "ALIDOC",
+      "docUrl": "https://alidocs.dingtalk.com/i/nodes/R1zknDm0WRnkpDoMsrGv5MRAWBQEx5rG?utm_scene=team_space",
+      "extension": "adoc",
+      "lastEditTime": null,
+      "name": "三角窗梦想用户\u0026场景\u0026竞争分析\u0026产品定义",
+      "nodeId": "R1zknDm0WRnkpDoMsrGv5MRAWBQEx5rG",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "ALIDOC",
+      "docUrl": "https://alidocs.dingtalk.com/i/nodes/ZX6GRezwJl5yvqbGTv2O9Yb98dqbropQ?utm_scene=team_space",
+      "extension": "axls",
+      "lastEditTime": null,
+      "name": "无标题表格",
+      "nodeId": "ZX6GRezwJl5yvqbGTv2O9Yb98dqbropQ",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "OTHER",
+      "docUrl": "dingtalk://dingtalkclient/page/yunpan?route=previewDentry\u0026spaceId=1773388333\u0026fileId=95513744377\u0026type=file",
+      "extension": "stp",
+      "lastEditTime": null,
+      "name": "储物盒-11.26",
+      "nodeId": "3QD5Ea7xAo4VEXnnOe4BWG1YBwgnNKb0",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "ALIDOC",
+      "docUrl": "https://alidocs.dingtalk.com/i/nodes/yZvMRzlLwOAWrwP70obvVnjY02pBqGox?utm_scene=team_space",
+      "extension": "adoc",
+      "lastEditTime": null,
+      "name": "LY内饰模具文档1115",
+      "nodeId": "yZvMRzlLwOAWrwP70obvVnjY02pBqGox",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "OTHER",
+      "docUrl": "https://alidocs.dingtalk.com/i/nodes/4Pko7gla1mAWRAeZRGwG8Bxz5qZY9Q6j?utm_scene=person_space",
+      "extension": "folder",
+      "lastEditTime": null,
+      "name": "执行文档",
+      "nodeId": "4Pko7gla1mAWRAeZRGwG8Bxz5qZY9Q6j",
+      "nodeType": "folder",
+      "updateTime": null
+    },
+    {
+      "contentType": "DOCUMENT",
+      "docUrl": "dingtalk://dingtalkclient/page/yunpan?route=previewDentry\u0026spaceId=22008127035\u0026fileId=111912983190\u0026type=file",
+      "extension": "pdf",
+      "lastEditTime": null,
+      "name": "供应高2021.11.27报价",
+      "nodeId": "od245kZmnOeW4aqm2KYPVYbzxL6R0wMQ",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "ALIDOC",
+      "docUrl": "https://alidocs.dingtalk.com/i/nodes/P7QG4Yx2Jp53MA1GT72kxZpw89dEq3XD?utm_scene=team_space",
+      "extension": "amind",
+      "lastEditTime": null,
+      "name": "目标拆",
+      "nodeId": "P7QG4Yx2Jp53MA1GT72kxZpw89dEq3XD",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "ALIDOC",
+      "docUrl": "https://alidocs.dingtalk.com/i/nodes/7NkDwLng8ZDKR29Zf64vDMlrVKMEvZBY?utm_scene=person_space",
+      "extension": "adoc",
+      "lastEditTime": null,
+      "name": "思维清晰",
+      "nodeId": "7NkDwLng8ZDKR29Zf64vDMlrVKMEvZBY",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "OTHER",
+      "docUrl": "dingtalk://dingtalkclient/page/yunpan?route=previewDentry\u0026spaceId=22008127035\u0026fileId=111912968353\u0026type=file",
+      "extension": "jpg",
+      "lastEditTime": null,
+      "name": "516f9c3a1fc95c8ea9807b04f38f69d",
+      "nodeId": "k2wz1jPpZ30WoyYgMarZJNnvrL4A6dxE",
+      "nodeType": "file",
+      "updateTime": null
+    },
+    {
+      "contentType": "OTHER",
+      "docUrl": "dingtalk://dingtalkclient/page/yunpan?route=previewDentry\u0026spaceId=22763246197\u0026fileId=120952052101\u0026type=file",
+      "extension": "jpg",
+      "lastEditTime": null,
+      "name": "mmexport1698386929028",
+      "nodeId": "mweZ92PV6MPODGpXIzg6OgZ1WxEKBD6p",
+      "nodeType": "file",
+      "updateTime": null
+    }
+  ],
+  "logId": "2104a64c17757911505391295e0a3b",
+  "success": true
+}
+=== STDERR ===

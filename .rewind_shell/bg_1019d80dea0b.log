@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "error": {
+    "code": "INVALID_CELLS",
+    "message": "records[0].cells must be an object mapping field ids or names to values",
+    "retryable": false,
+    "type": "INPUT_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to create records because cells must be an object",
+  "trace_id": "2106d98117755688983935657e0b34"
+}

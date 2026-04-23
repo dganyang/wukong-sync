@@ -1,0 +1,48 @@
+=== COMMAND ===
+dws chat message send-by-bot --robot-code dingdwqpkdvyay8zon6w --users manager7986 --title "任务跟进提醒" --text '## 任务跟进提醒 (14:25)
+
+### ⚠️ 逾期任务警告（紧急处理）
+
+发现 **40+ 个审批流程待办** 已超过截止时间，需立即处理：
+
+**物料采购单审批** - 约15个待办
+**外发加工单审批** - 约20个待办  
+**供应商对账审批** - 2个待办
+
+🔴 **风险提示**: 审批流程逾期可能影响采购进度、外发加工交付及供应商结算。
+
+---
+
+### 📋 P1 重要任务（未逾期）
+
+1. **钉盘空间优化** - 删除3个重复视频文件（可释放4.32GB）截止：4月8日
+2. **钉盘清理** - 删除空文件和审查备份文件 截止：4月13日
+
+---
+
+### 📊 进度反馈请求
+
+请回复以下信息：
+1. **已完成**: 今天完成了哪些任务？
+2. **进行中**: 当前正在处理什么？
+3. **阻塞点**: 有没有遇到困难或卡点？
+
+**回复格式示例**:
+- 已完成：XXX任务
+- 进行中：正在处理YYY
+- 阻塞：ZZZ需要等待对方确认
+
+---
+*原子目标引擎原则: 注意力聚焦 → 高杠杆产出*' --format json
+=== STDOUT ===
+{
+  "errorCode": 0,
+  "errorMessage": "ok",
+  "result": {
+    "flowControlledStaffIdList": [],
+    "invalidStaffIdList": [],
+    "processQueryKey": "AvIEc7qBW5+W+foGVB+L3nQTfEs+Bm5NMRyy9YOzdgw="
+  },
+  "success": true
+}
+=== STDERR ===

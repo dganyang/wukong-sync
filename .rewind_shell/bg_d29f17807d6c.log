@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --task_uuid
+  hint: available: get, list, update, run: dws minutes --help

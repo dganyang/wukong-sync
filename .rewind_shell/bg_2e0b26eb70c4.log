@@ -1,0 +1,162 @@
+{
+  "data": {
+    "nextCursor": "uOug2hknTk",
+    "records": [
+      {
+        "cells": {
+          "AcmRD0h": "公式测试",
+          "gbx2ilg": {
+            "id": "zh98zFzxbn",
+            "name": "P0"
+          },
+          "ssolCtu": "2026-04-10T00:00:00+08:00"
+        },
+        "recordId": "4MTO4tomsT"
+      },
+      {
+        "cells": {
+          "8EqVpwE": "AI获客系统：输入公司名→获取负责人手机号→AI外呼→加微信→成交。目标：加优质潜在客户微信，成交优质客户。",
+          "AcmRD0h": "AI电话找客户",
+          "GxhLVjv": {
+            "id": "QU4bbrYXnV",
+            "name": "进行中"
+          },
+          "T3zhICO": "1000000",
+          "XqUHuYD": "10",
+          "gbx2ilg": {
+            "id": "zh98zFzxbn",
+            "name": "P0"
+          },
+          "ssolCtu": "2026-04-30T00:00:00+08:00"
+        },
+        "recordId": "ES7whdAu40"
+      },
+      {
+        "cells": {
+          "5nfRYFJ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ],
+          "8EqVpwE": "核心基建项目，需结合Clawbot实现自然语言报价，替代现有Excel流程。",
+          "AcmRD0h": "自动报价系统 V1.0",
+          "GxhLVjv": {
+            "id": "0hMqoPncez",
+            "name": "开发中"
+          },
+          "gbx2ilg": {
+            "id": "zh98zFzxbn",
+            "name": "P0"
+          }
+        },
+        "recordId": "KH5rRsDjU2"
+      },
+      {
+        "cells": {
+          "8EqVpwE": "主营汽车改装配件、车灯、仪表台、路虎内饰件；4月底或5月初来访东莞洽谈",
+          "AcmRD0h": "日本陈小姐-车灯仪表台合作项目",
+          "GxhLVjv": {
+            "id": "H5ZfxWi05m",
+            "name": "需求沟通"
+          },
+          "gbx2ilg": {
+            "id": "UyRtWwVHY5",
+            "name": "高"
+          }
+        },
+        "recordId": "Ok2ZTMZqMP"
+      },
+      {
+        "cells": {
+          "5nfRYFJ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ],
+          "AcmRD0h": "飞驰欧陆老改新"
+        },
+        "recordId": "S2RSFE63VZ"
+      },
+      {
+        "cells": {
+          "AcmRD0h": "翻转屏"
+        },
+        "recordId": "TxMBaVlGhs"
+      },
+      {
+        "cells": {
+          "5nfRYFJ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ],
+          "8EqVpwE": "用于抖音引流及私域沉淀，需包含案例展示、在线询价入口。",
+          "AcmRD0h": "乾润科技 H5 官网",
+          "GxhLVjv": {
+            "id": "giAcIbyztw",
+            "name": "UI设计"
+          },
+          "gbx2ilg": {
+            "id": "XUfnl0SPGl",
+            "name": "P1"
+          }
+        },
+        "recordId": "cmdjXknF6v"
+      },
+      {
+        "cells": {
+          "8EqVpwE": "需要制作电镀挂档头",
+          "AcmRD0h": "北京盛世汽车-林肯电镀挂档头项目",
+          "GxhLVjv": {
+            "id": "ibe5zUBm51",
+            "name": "需求确认"
+          },
+          "gbx2ilg": {
+            "id": "H9hyqAauSP",
+            "name": "中"
+          }
+        },
+        "recordId": "dLahwGNlCw"
+      },
+      {
+        "cells": {
+          "8EqVpwE": "话术设计+系统训练+首批100客户测试",
+          "AcmRD0h": "AI电话客户加新",
+          "GxhLVjv": {
+            "id": "ibe5zUBm51",
+            "name": "需求确认"
+          },
+          "gbx2ilg": {
+            "id": "zh98zFzxbn",
+            "name": "P0"
+          },
+          "ssolCtu": "2026-04-30T00:00:00+08:00"
+        },
+        "recordId": "e5ULEfGEfs"
+      },
+      {
+        "cells": {
+          "8EqVpwE": "宋总今天联系要下单；开发大G老改新和新款原厂件复制；研究不锈钢拉丝工艺内饰板；周期三个月",
+          "AcmRD0h": "成都盈卡-大G老改新",
+          "GxhLVjv": {
+            "id": "ibe5zUBm51",
+            "name": "需求确认"
+          },
+          "gbx2ilg": {
+            "id": "UyRtWwVHY5",
+            "name": "高"
+          },
+          "ssolCtu": "2026-07-08T00:00:00+08:00"
+        },
+        "recordId": "uOug2hknTk"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 10 record(s) from table wsKdaJ0 in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}

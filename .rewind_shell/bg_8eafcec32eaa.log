@@ -1,0 +1,5 @@
+Error: error[validation]: unknown command "table" for "dws"
+
+Did you mean this?
+	aitable
+

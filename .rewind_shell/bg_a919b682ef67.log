@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "error": {
+    "code": "CREATE_RECORDS_ERROR",
+    "message": "user field value must be an array of user objects",
+    "retryable": true,
+    "type": "SYSTEM_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to create records",
+  "trace_id": "213ee25c17755689229426399e0acd"
+}

@@ -1,0 +1,4 @@
+  File "<string>", line 1
+    import sys, json; data=json.load(sys.stdin); records=data.get('data',{}).get('records',[]); print(f'Total records: {len(records)}'); dates=set(); statuses=set(); for r in records: cells=r.get('cells',{}); date=cells.get('X1vW3fU',''); status=cells.get('pUhRAgC',{}); if isinstance(status,dict): status=status.get('name',''); dates.add(date); statuses.add(status); print(f'Unique dates: {sorted(dates)[:20]}'); print(f'Unique statuses: {statuses}')
+                                                                                                                                                                      ^^^
+SyntaxError: invalid syntax

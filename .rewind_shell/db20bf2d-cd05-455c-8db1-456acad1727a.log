@@ -1,0 +1,17 @@
+=== COMMAND ===
+dws aitable record create --base-id "N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3" --table-id "wsKdaJ0" --records '[{"cells":{"AcmRD0h":"日本陈小姐-车灯仪表台合作项目","5nfRYFJ":[{"userId":"user-63be64ac827428b23a4391bd26807f93"}],"GxhLVjv":"需求沟通","gbx2ilg":"高","8EqVpwE":"主营汽车改装配件、车灯、仪表台；4月底或5月初来访东莞洽谈","coc9uoX":"客户项目","AsEYGZq":{"linkedRecordIds":["erELeYHHzw"]}}},{"cells":{"AcmRD0h":"北京盛世汽车-林肯电镀挂档头项目","5nfRYFJ":[{"userId":"user-63be64ac827428b23a4391bd26807f93"}],"GxhLVjv":"需求确认","gbx2ilg":"中","8EqVpwE":"需要制作电镀挂档头","coc9uoX":"客户项目","AsEYGZq":{"linkedRecordIds":["AI00cJyJ4z"]}}}]' --format json 2>&1
+=== STDOUT ===
+{
+  "data": {},
+  "error": {
+    "code": "CREATE_RECORDS_ERROR",
+    "message": "userId cannot be converted to uid",
+    "retryable": true,
+    "type": "SYSTEM_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to create records",
+  "trace_id": "2132f5ca17756499427307474e09f7"
+}
+=== STDERR ===

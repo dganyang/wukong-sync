@@ -1,0 +1,39 @@
+{
+  "data": {
+    "fields": [
+      {
+        "config": {
+          "options": [
+            {
+              "id": "i2yctPO7SL",
+              "name": "已完成"
+            },
+            {
+              "id": "LlK7NkV9Vu",
+              "name": "进行中"
+            },
+            {
+              "id": "VbPRHIDElI",
+              "name": "未开始"
+            },
+            {
+              "id": "xHDPek2ero",
+              "name": "已延期"
+            },
+            {
+              "id": "HkjtaFBloM",
+              "name": "待办"
+            }
+          ]
+        },
+        "fieldId": "pUhRAgC",
+        "fieldName": "完成状态",
+        "type": "singleSelect"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 1 fields from table 8cqzyyi"
+}

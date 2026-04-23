@@ -1,0 +1,288 @@
+{
+  "summary": {
+    "total_files": 20,
+    "total_size": 6206244453,
+    "large_files_count": 5,
+    "duplicate_groups": 0
+  },
+  "large_files": [
+    {
+      "name": "InShot_20210108_145521899(3).mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899(3).mp4",
+      "file_id": "Qnp9zOoBVBvy72yjf125Yp9lV1DK0g6l",
+      "dentry_id": "137279693350",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "InShot_20210108_145521899(2).mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899(2).mp4",
+      "file_id": "ZX6GRezwJlNYKxYBSp46YGl0WdqbropQ",
+      "dentry_id": "137279693349",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "InShot_20210108_145521899(1).mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899(1).mp4",
+      "file_id": "mExel2BLV5ogKOg1T3ALa6wm8gk9rpMq",
+      "dentry_id": "137279693348",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "InShot_20210108_145521899.mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899.mp4",
+      "file_id": "Obva6QBXJw0ZKeZySXxRAv0Q8n4qY5Pr",
+      "dentry_id": "137279693347",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "扶手箱-1011.zip",
+      "path": "/员工刘文彬的文件/扶手箱-1011.zip",
+      "file_id": "QOG9lyrgJP5jMjBbUYrPmR928zN67Mw4",
+      "dentry_id": "98320500308",
+      "size": 12114005,
+      "extension": "zip",
+      "create_time": 1678172696000,
+      "modify_time": 1678172696000,
+      "space_id": null
+    }
+  ],
+  "duplicates": {},
+  "all_files": [
+    {
+      "name": "InShot_20210108_145521899(3).mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899(3).mp4",
+      "file_id": "Qnp9zOoBVBvy72yjf125Yp9lV1DK0g6l",
+      "dentry_id": "137279693350",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "InShot_20210108_145521899(2).mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899(2).mp4",
+      "file_id": "ZX6GRezwJlNYKxYBSp46YGl0WdqbropQ",
+      "dentry_id": "137279693349",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "InShot_20210108_145521899(1).mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899(1).mp4",
+      "file_id": "mExel2BLV5ogKOg1T3ALa6wm8gk9rpMq",
+      "dentry_id": "137279693348",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "InShot_20210108_145521899.mp4",
+      "path": "/员工汪修超的文件/InShot_20210108_145521899.mp4",
+      "file_id": "Obva6QBXJw0ZKeZySXxRAv0Q8n4qY5Pr",
+      "dentry_id": "137279693347",
+      "size": 1548279014,
+      "extension": "mp4",
+      "create_time": 1713400461000,
+      "modify_time": 1713400461000,
+      "space_id": null
+    },
+    {
+      "name": "员工出勤记录表.xls",
+      "path": "/员工刘文彬的文件/员工出勤记录表.xls",
+      "file_id": "R1zknDm0WRKkNk5rc4xAwpB4VBQEx5rG",
+      "dentry_id": "98320500309",
+      "size": 23040,
+      "extension": "xls",
+      "create_time": 1678172696000,
+      "modify_time": 1678172696000,
+      "space_id": null
+    },
+    {
+      "name": "扶手箱-1011.zip",
+      "path": "/员工刘文彬的文件/扶手箱-1011.zip",
+      "file_id": "QOG9lyrgJP5jMjBbUYrPmR928zN67Mw4",
+      "dentry_id": "98320500308",
+      "size": 12114005,
+      "extension": "zip",
+      "create_time": 1678172696000,
+      "modify_time": 1678172696000,
+      "space_id": null
+    },
+    {
+      "name": "无标题文档.adoc",
+      "path": "/员工刘万春的文件/无标题文档.adoc",
+      "file_id": "3mzaPNMZ6jkJqNxL2Koz8YLDwXq4Ky1r",
+      "dentry_id": "96620047975",
+      "size": 0,
+      "extension": "adoc",
+      "create_time": 1676544360000,
+      "modify_time": 1676544360000,
+      "space_id": null
+    },
+    {
+      "name": "如何做好职业生涯规划.adoc",
+      "path": "/员工陈建明的文件/如何做好职业生涯规划.adoc",
+      "file_id": "e5vdDPq4wYa8a92EE1R48j7nbm10NkB9",
+      "dentry_id": "47737533059",
+      "size": 64067,
+      "extension": "adoc",
+      "create_time": 1638492451000,
+      "modify_time": 1667570156000,
+      "space_id": null
+    },
+    {
+      "name": "模具项目跟进表.axls",
+      "path": "/模具项目跟进表.axls",
+      "file_id": "MNDoBb60VLalpqPBhbM9ZoZbJlemrZQ3",
+      "dentry_id": "35820057596",
+      "size": 185207,
+      "extension": "axls",
+      "create_time": 1622274661000,
+      "modify_time": 1622708278000,
+      "space_id": null
+    },
+    {
+      "name": "待办工作清单.adoc",
+      "path": "/待办工作清单.adoc",
+      "file_id": "a9E05BDRVQ0lm4K9fRgK0EjBW63zgkYA",
+      "dentry_id": "35817361861",
+      "size": 159580,
+      "extension": "adoc",
+      "create_time": 1622270855000,
+      "modify_time": 1622707676000,
+      "space_id": null
+    },
+    {
+      "name": "OKR目标管理进度表-副本.axls",
+      "path": "/OKR目标管理进度表-副本.axls",
+      "file_id": "NZQYprEoWo3NAlqBFkOGd06LW1waOeDk",
+      "dentry_id": "35819840139",
+      "size": 57522,
+      "extension": "axls",
+      "create_time": 1622274328000,
+      "modify_time": 1622274445000,
+      "space_id": null
+    },
+    {
+      "name": "研发需求的进度管理.axls",
+      "path": "/研发需求的进度管理.axls",
+      "file_id": "kDnRL6jAJMmq2lwBIlvzqbARJyMoPYe1",
+      "dentry_id": "35819466912",
+      "size": 44301,
+      "extension": "axls",
+      "create_time": 1622273808000,
+      "modify_time": 1622273808000,
+      "space_id": null
+    },
+    {
+      "name": "工作计划表（研发）.axls",
+      "path": "/工作计划表（研发）.axls",
+      "file_id": "ZgpG2NdyVXK6vNjXS6k1GnNAWMwvDqPk",
+      "dentry_id": "35819382221",
+      "size": 49587,
+      "extension": "axls",
+      "create_time": 1622273780000,
+      "modify_time": 1622273780000,
+      "space_id": null
+    },
+    {
+      "name": "任务进度管理.axls",
+      "path": "/任务进度管理.axls",
+      "file_id": "ydxXB52LJqxX5EKqSkRepABYVqjMp697",
+      "dentry_id": "35819235198",
+      "size": 157530,
+      "extension": "axls",
+      "create_time": 1622273530000,
+      "modify_time": 1622273659000,
+      "space_id": null
+    },
+    {
+      "name": "项目管理(1).axls",
+      "path": "/项目管理(1).axls",
+      "file_id": "YQBnd5ExVENlD30BfovLAkzlJyeZqMmz",
+      "dentry_id": "35819240655",
+      "size": 56429,
+      "extension": "axls",
+      "create_time": 1622273554000,
+      "modify_time": 1622273554000,
+      "space_id": null
+    },
+    {
+      "name": "无标题表格(1).axls",
+      "path": "/无标题表格(1).axls",
+      "file_id": "AR4GpnMqJzjRrNkes34BD0wBJKe0xjE3",
+      "dentry_id": "35819225472",
+      "size": 0,
+      "extension": "axls",
+      "create_time": 1622273494000,
+      "modify_time": 1622273494000,
+      "space_id": null
+    },
+    {
+      "name": "敏捷开发迭代管理-副本.axls",
+      "path": "/敏捷开发迭代管理-副本.axls",
+      "file_id": "o14dA3GK8gaKn3YxhN1GrLNaV9ekBD76",
+      "dentry_id": "35819175223",
+      "size": 44631,
+      "extension": "axls",
+      "create_time": 1622273442000,
+      "modify_time": 1622273466000,
+      "space_id": null
+    },
+    {
+      "name": "项目管理.axls",
+      "path": "/项目管理.axls",
+      "file_id": "R1zknDm0WRbqnv4DsY3lRoo5WBQEx5rG",
+      "dentry_id": "35818928999",
+      "size": 112858,
+      "extension": "axls",
+      "create_time": 1622273213000,
+      "modify_time": 1622273362000,
+      "space_id": null
+    },
+    {
+      "name": "无标题表格.axls",
+      "path": "/无标题表格.axls",
+      "file_id": "YMyQA2dXW7blpkMBsBNglvvk8zlwrZgb",
+      "dentry_id": "35816846984",
+      "size": 0,
+      "extension": "axls",
+      "create_time": 1622271215000,
+      "modify_time": 1622271215000,
+      "space_id": null
+    },
+    {
+      "name": "会议纪要.adoc",
+      "path": "/会议纪要.adoc",
+      "file_id": "14lgGw3P8v9a5DgqfEXmy43RJ5daZ90D",
+      "dentry_id": "35816966091",
+      "size": 59640,
+      "extension": "adoc",
+      "create_time": 1622270384000,
+      "modify_time": 1622270632000,
+      "space_id": null
+    }
+  ]
+}

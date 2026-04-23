@@ -1,0 +1,15 @@
+=== COMMAND ===
+dws aitable table create --base-id G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn --name "项目主表" --fields '[{"fieldName":"项目编号","type":"text"},{"fieldName":"项目名称","type":"text"},{"fieldName":"客户名称","type":"text"},{"fieldName":"项目类型","type":"singleSelect","config":{"options":[{"name":"内饰改装"},{"name":"外观改装"},{"name":"性能升级"},{"name":"其他"}]}},{"fieldName":"合同金额","type":"number"},{"fieldName":"项目状态","type":"singleSelect","config":{"options":[{"name":"未启动"},{"name":"进行中"},{"name":"已完成"},{"name":"已暂停"}]}},{"fieldName":"开始日期","type":"date"},{"fieldName":"预计交付","type":"date"},{"fieldName":"实际交付","type":"date"},{"fieldName":"项目负责人","type":"text"},{"fieldName":"进度百分比","type":"number"},{"fieldName":"备注","type":"text"}]' --format json
+=== STDOUT ===
+{
+  "data": {
+    "baseId": "G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn",
+    "tableId": "UsWcfoe",
+    "tableName": "项目主表"
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "create_table succeeded.\ntable_name: requested=项目主表, actual=项目主表, auto_renamed=false\nfields: requested_total=12, created_now=12, deferred_for_create_fields=0, default_primary_injected=false\ncreate_fields_follow_up: required=false, deferred_fields=(none), fallback_append_used=false\ncurrent_tables: 项目主表\ncurrent_fields: (not included for this request). URL rules: AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}
+=== STDERR ===

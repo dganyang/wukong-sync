@@ -1,0 +1,336 @@
+{
+  "exportTime": "2026-04-01 17:30:24",
+  "groupId": "cidAAVKIa8/NWWcgKVNx+WGDg==",
+  "groupName": "cidAAVKIa8/NWWcgKVNx+WGDg==",
+  "timeRange": "2021-01-01 00:00:00",
+  "totalMessages": 20,
+  "mediaStats": {
+    "images": 0,
+    "videos": 0,
+    "links": 0,
+    "files": 0,
+    "text": 20
+  },
+  "messages": [
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:22:56",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJxf-xLBXS_Q\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:21:59",
+      "messageType": "text",
+      "content": "注塑件 孔宽4.7mm",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:21:47",
+      "messageType": "text",
+      "content": "![图片](@lADPJxRxRguJH93NBQDNA8A)",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:14:30",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJxDjx2aff3s\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "李超",
+      "createTime": "2022-05-10 11:13:49",
+      "messageType": "text",
+      "content": "好",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:12:24",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJx8Zwfm2KHM\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:10:57",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJx8ZwfmvDCw\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:07:23",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJwnIyhzysV0\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:02:38",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJxRxRgsswrc\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:02:09",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJxDjx2ZmQS4\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-10 11:00:09",
+      "messageType": "text",
+      "content": "```video\n[{\"url\":\"@kgbPJwY7S3gES0w\"}]\n```",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-06 11:38:23",
+      "messageType": "text",
+      "content": "@左宏吴(左宏吴) ",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-06 11:38:18",
+      "messageType": "text",
+      "content": "仪表桃木材料用黑色 要注意背面细节和溶接柱的标准",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "左宏吴",
+      "createTime": "2022-05-04 11:02:26",
+      "messageType": "text",
+      "content": "好的",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-04 11:01:58",
+      "messageType": "text",
+      "content": "还有最大电镀件变形",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "许洋",
+      "createTime": "2022-05-04 11:01:32",
+      "messageType": "text",
+      "content": "安全带拉口 电镀件 检查一下外观面的毛边问题@左宏吴(左宏吴) ",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "左宏吴",
+      "createTime": "2022-04-11 15:49:26",
+      "messageType": "text",
+      "content": "门边长件修改位置@刘文彬(刘文彬) ",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "左宏吴",
+      "createTime": "2022-04-11 15:49:01",
+      "messageType": "text",
+      "content": "[图片][图片]",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "左宏吴",
+      "createTime": "2022-04-09 08:41:07",
+      "messageType": "text",
+      "content": "好的",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    },
+    {
+      "sender": "李超",
+      "createTime": "2022-04-08 20:06:50",
+      "messageType": "text",
+      "content": "![图片](@lQLPDhtQFfLJbCTNAYLNA2qwCwWbDBpEHzMCU-K68wD7AA)",
+      "media": {
+        "has_image": false,
+        "has_video": false,
+        "has_file": false,
+        "has_link": false,
+        "images": [],
+        "videos": [],
+        "files": [],
+        "links": []
+      }
+    }
+  ]
+}

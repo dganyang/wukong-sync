@@ -1,0 +1,42 @@
+在指定表格中批量新增记录。
+
+records 为待创建的记录列表 JSON 数组，单次最多 100 条。
+每条记录包含 cells 字段，key 为 fieldId（通过 table get 获取），value 为写入值。
+
+各类型写入格式：
+  text → "文本内容"
+  number → 123 或 123.45（也接受字符串 "123"）
+  singleSelect → "选项名称"，或 {"id":"opt_xxx","name":"进行中"}；id 为准
+  multipleSelect → ["选项名1","选项名2"]，或 [{"id":"opt_a","name":"标签A"},...]
+  date → "2026-03-15" 或 "2026-03-15T09:00+08:00"（RFC3339）；亦支持毫秒时间戳
+  checkbox → true | false
+  user → [{"userId":"staff_001","corpId":"dingxxxxxxxx"}]
+  department → [{"deptId":"52528700"}]
+  group → [{"cid":"74577067501"}] — 注意 key 是 cid，不是 openConversationId
+  url → {"text":"显示文字","link":"https://..."}；不能直接传 URL 字符串
+  richText → {"markdown":"**加粗**\n普通文字\n"}
+  telephone/email/barcode/idCard → 字符串
+  attachment → 推荐通过 prepare_attachment_upload + append_uploaded_file_to_record 写入
+  unidirectionalLink/bidirectionalLink → {"linkedRecordIds":["recXXX","recYYY"]}
+  creator/lastModifier/createdTime/lastModifiedTime → 系统自动回填，不建议手动写入
+
+Usage:
+  dws aitable record create [flags]
+
+Examples:
+  dws aitable record create --base-id BASE_ID --table-id TABLE_ID --records '[{"cells":{"fldTextId":"文本内容","fldNumId":123}}]'
+
+Flags:
+      --base-id string    Base ID，可通过 base list 或 base search 获取 (必填)
+  -h, --help              help for create
+      --records string    待创建的记录列表 JSON 数组，单次最多 100 条 (必填)
+      --table-id string   Table ID，可通过 base get 获取 (必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

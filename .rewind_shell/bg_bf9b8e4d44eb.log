@@ -1,0 +1,23 @@
+查询钉钉通讯录：用户搜索、手机号查找、部门搜索、子部门 / 成员列表。
+
+Usage:
+  dws contact [flags]
+  dws contact [command]
+
+Available Commands:
+  dept        部门查询
+  user        人员查询
+
+Flags:
+  -h, --help   help for contact
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws contact [command] --help" for more information about a command.

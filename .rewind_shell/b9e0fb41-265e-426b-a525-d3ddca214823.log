@@ -1,0 +1,141 @@
+=== COMMAND ===
+sleep 8 && cat /tmp/chat_project.json
+=== STDOUT ===
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "46f2c964c708c2c12b1ea49d410668c993aa15c23896fe9362a3e1e0186f3839",
+    "offset": 0,
+    "total": 18,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2026-04-01 17:24:13",
+        "memberCount": 4,
+        "openConversationId": "cidT3HsFhAoZe4J2Lcjgj4m1A==",
+        "title": "保时捷911 内饰升级项目群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2023-08-17 16:38:41",
+        "memberCount": 3,
+        "openConversationId": "cidnihhHy43K9x9g4vHa1nDhw==",
+        "title": "大G仪表项目沟通"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2023-06-20 08:55:20",
+        "memberCount": 4,
+        "openConversationId": "cidEhOGiVQjFQqFsuJv7bmKpg==",
+        "title": "项目核价群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-08-18 10:30:43",
+        "memberCount": 1,
+        "openConversationId": "cidMOx/S1E/q4BxqkLwJ/LfMQ==",
+        "title": "项目文件"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-30 11:01:02",
+        "memberCount": 3,
+        "openConversationId": "cideDHXr/zfWiN6VurPJRv0PQ==",
+        "title": "幻影内饰改装项目群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-28 00:51:08",
+        "memberCount": 4,
+        "openConversationId": "cid7rRmf7iE9nLyawHjhVKwIw==",
+        "title": "广东乾润科技有限公司|Teambition 项目助手服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-12-21 17:15:31",
+        "memberCount": 913,
+        "openConversationId": "cidv5xpeH9+Rirwv9IkBJOzTQ==",
+        "title": "项目经营管理那点事儿"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-11-04 11:02:38",
+        "memberCount": 4,
+        "openConversationId": "cidAAVKIa8/NWWcgKVNx+WGDg==",
+        "title": "项目事项沟通"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-01-06 08:47:41",
+        "memberCount": 1,
+        "openConversationId": "cidiZrWdRp6KU5nh9iop1bRXg==",
+        "title": "复模生产项目【许洋流程模板】_副本"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-11-14 18:02:11",
+        "memberCount": 4,
+        "openConversationId": "cid8bJ+0Mfjzh6OIZQbi1DHIQ==",
+        "title": "埃尔法项目设计生产沟通"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-11-03 22:18:10",
+        "memberCount": 1,
+        "openConversationId": "cidUEU9QWWbJ0n7esIz0vXXdg==",
+        "title": "模具生产项目模板1103"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-10-15 22:50:23",
+        "memberCount": 1,
+        "openConversationId": "cidMpsC1qO145OusHQYGHyPTA==",
+        "title": "中控手盖板开模具项目"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-09-27 13:29:54",
+        "memberCount": 5,
+        "openConversationId": "cidHYUqYkvMzbvKL1hGUEtjyg==",
+        "title": "乾润项目进度沟通"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-03-14 16:21:14",
+        "memberCount": 2,
+        "openConversationId": "cidO2FXMgVJKfcQbfc65BGjUQ==",
+        "title": "骰子项目沟通群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-01-21 23:13:28",
+        "memberCount": 2,
+        "openConversationId": "cidJJJTOqQdDB2UkqsRiIudKg==",
+        "title": "项目流程管理"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-01-21 12:08:25",
+        "memberCount": 1,
+        "openConversationId": "cid90fSEOVZZ2+PdOSPGF+ffQ==",
+        "title": "小批量生产项目"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2019-09-27 09:32:29",
+        "memberCount": 651,
+        "openConversationId": "cidV125M+hL0wjsicNIyN8aCQ==",
+        "title": "钉钉项目（Teambition）服务5群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2019-08-14 15:25:56",
+        "memberCount": 725,
+        "openConversationId": "cidiGaDsSQoM1Gl66IRGLEqBg==",
+        "title": "钉钉项目服务3群"
+      }
+    ]
+  },
+  "success": true
+}
+=== STDERR ===

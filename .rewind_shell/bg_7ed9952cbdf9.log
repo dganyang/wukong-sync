@@ -1,0 +1,65 @@
+{
+  "data": {
+    "nextCursor": "cmdjXknF6v",
+    "records": [
+      {
+        "cells": {
+          "5nfRYFJ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ],
+          "8EqVpwE": "核心基建项目，需结合Clawbot实现自然语言报价，替代现有Excel流程。",
+          "AcmRD0h": "自动报价系统 V1.0",
+          "GxhLVjv": {
+            "id": "0hMqoPncez",
+            "name": "开发中"
+          },
+          "QBbwQ9x": "2026-04-01T00:00:00+08:00",
+          "W5Ym1Uv": "2026-06-30T00:00:00+08:00",
+          "coc9uoX": {
+            "id": "ZtZdEo2hq6",
+            "name": "内部研发"
+          },
+          "gbx2ilg": {
+            "id": "zh98zFzxbn",
+            "name": "P0"
+          }
+        },
+        "recordId": "KH5rRsDjU2"
+      },
+      {
+        "cells": {
+          "5nfRYFJ": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ],
+          "8EqVpwE": "用于抖音引流及私域沉淀，需包含案例展示、在线询价入口。",
+          "AcmRD0h": "乾润科技 H5 官网",
+          "GxhLVjv": {
+            "id": "giAcIbyztw",
+            "name": "UI设计"
+          },
+          "QBbwQ9x": "2026-04-01T00:00:00+08:00",
+          "W5Ym1Uv": "2026-05-31T00:00:00+08:00",
+          "coc9uoX": {
+            "id": "ZtZdEo2hq6",
+            "name": "内部研发"
+          },
+          "gbx2ilg": {
+            "id": "XUfnl0SPGl",
+            "name": "P1"
+          }
+        },
+        "recordId": "cmdjXknF6v"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 2 record(s) from table wsKdaJ0 in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}

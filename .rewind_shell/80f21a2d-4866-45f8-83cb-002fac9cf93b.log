@@ -1,0 +1,204 @@
+=== COMMAND ===
+dws minutes get transcription --id 7632756964323532333730323935303330355f32343636323332315f35 --format json 2>&1 | head -200
+=== STDOUT ===
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "hasNext": true,
+    "nextToken": "1775391915245000_1058640",
+    "paragraphList": [
+      {
+        "endTime": 28160,
+        "gmtCreate": 1775390841825,
+        "gmtModified": 1775390875758,
+        "nickName": "许洋",
+        "paragraph": "追求的请打一个字，认同请打个字，认同。各位，这是我的第一个第一个标签，你们如果听完我的故事觉得哇，以后创业是要追求人效而非规模，请打一个认同，请打一个认同。要开店的话，那。感谢感谢。好，你们可能会好奇，刚有人问你公司干啥的，卖啥的啊，怎么做起来的啊。",
+        "paragraphId": 1775390841828000,
+        "recordId": 516209992465,
+        "sentenceList": [
+          {
+            "endTime": 5460,
+            "sentence": "追求的请打一个字，认同请打个字，认同。",
+            "startTime": 2260,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 16640,
+            "sentence": "各位，这是我的第一个第一个标签，你们如果听完我的故事觉得哇，以后创业是要追求人效而非规模，请打一个认同，请打一个认同。",
+            "startTime": 6880,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 18760,
+            "sentence": "要开店的话，那。",
+            "startTime": 17900,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 21920,
+            "sentence": "感谢感谢。",
+            "startTime": 20640,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 28160,
+            "sentence": "好，你们可能会好奇，刚有人问你公司干啥的，卖啥的啊，怎么做起来的啊。",
+            "startTime": 23600,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 2260,
+        "subSpeakerId": "",
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 37240,
+        "gmtCreate": 1775390875777,
+        "gmtModified": 1775390888008,
+        "nickName": "许洋",
+        "paragraph": "各位，我之前是顶级名士I P的背后掌舵人，我七年合作了一百多个英语K十二的I P，对，还有兴趣的大I P。",
+        "paragraphId": 1775390875780000,
+        "recordId": 516209992465,
+        "sentenceList": [
+          {
+            "endTime": 37240,
+            "sentence": "各位，我之前是顶级名士I P的背后掌舵人，我七年合作了一百多个英语K十二的I P，对，还有兴趣的大I P。",
+            "startTime": 28320,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 28320,
+        "subSpeakerId": "",
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 63460,
+        "gmtCreate": 1775390888025,
+        "gmtModified": 1775390904380,
+        "nickName": "许洋",
+        "paragraph": "比如说疯狂英语的李阳，奇葩说的黄志忠，小麦老师、侃侃老师、丹尼斯老师，这些很多人啊可能听过的一些英语老师，兴趣的老师，他们都曾经是我的合作伙伴。在操盘手这个词还不流行的时候，我干的就是现在最火的MCN干的活，就是签约和孵化顶级IP。拿过的课是吗？",
+        "paragraphId": 1775390888028000,
+        "recordId": 516209992465,
+        "sentenceList": [
+          {
+            "endTime": 51880,
+            "sentence": "比如说疯狂英语的李阳，奇葩说的黄志忠，小麦老师、侃侃老师、丹尼斯老师，这些很多人啊可能听过的一些英语老师，兴趣的老师，他们都曾经是我的合作伙伴。",
+            "startTime": 38040,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 61060,
+            "sentence": "在操盘手这个词还不流行的时候，我干的就是现在最火的MCN干的活，就是签约和孵化顶级IP。",
+            "startTime": 53340,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 63460,
+            "sentence": "拿过的课是吗？",
+            "startTime": 62180,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 38040,
+        "subSpeakerId": "",
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 88660,
+        "gmtCreate": 1775390904400,
+        "gmtModified": 1775390930212,
+        "nickName": "许洋",
+        "paragraph": "哈哈哈啊，各位我怎么做的？我当时的打法就是八个字，叫私域消转加公域投放啊，私域裂变。加公益投放，然后再做私域的消转，私域裂变，加公益投放，加私域消转。因为那个时候是裂变的黄金期，公益是投放的黄金期，是红利期。",
+        "paragraphId": 1775390904403000,
+        "recordId": 516209992465,
+        "sentenceList": [
+          {
+            "endTime": 65700,
+            "sentence": "哈哈哈啊，各位我怎么做的？",
+            "startTime": 63580,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 74660,
+            "sentence": "我当时的打法就是八个字，叫私域消转加公域投放啊，私域裂变。",
+            "startTime": 65980,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 82580,
+            "sentence": "加公益投放，然后再做私域的消转，私域裂变，加公益投放，加私域消转。",
+            "startTime": 75940,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 88660,
+            "sentence": "因为那个时候是裂变的黄金期，公益是投放的黄金期，是红利期。",
+            "startTime": 83020,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 63580,
+        "subSpeakerId": "",
+        "unionId": "fDGeW6714q5CRmeMh4TiiWwiEiE"
+      },
+      {
+        "endTime": 105520,
+        "gmtCreate": 1775390930230,
+        "gmtModified": 1775390955733,
+        "nickName": "许洋",
+        "paragraph": "各位拿私域裂变来说，好，我给大家讲一个当年爆火的案例。各位，你还你们还记不记得，还记不记得大概在一八年、一九年的时候，你们的朋友圈是不是被各种学英语的打卡链接给刷屏了？来，各位对这个画面有印象，有印象的。一八年。",
+        "paragraphId": 1775390930233000,
+        "recordId": 516209992465,
+        "sentenceList": [
+          {
+            "endTime": 92500,
+            "sentence": "各位拿私域裂变来说，好，我给大家讲一个当年爆火的案例。",
+            "startTime": 88700,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          },
+          {
+            "endTime": 105520,
+            "sentence": "各位，你还你们还记不记得，还记不记得大概在一八年、一九年的时候，你们的朋友圈是不是被各种学英语的打卡链接给刷屏了？来，各���对这个画面有印象，有印象的。一八年。",
+            "startTime": 92820,
+            "unionId": "tMoyMPDRb4MiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "avatarUrl": "https://static.dingtalk.com/media/lADPD4Bh2USpOP7NAozNA3Y_886_652.jpg",
+          "nickName": "许洋"
+        },
+        "startTime": 88700,
+        "subSpeakerId": "",
+=== STDERR ===

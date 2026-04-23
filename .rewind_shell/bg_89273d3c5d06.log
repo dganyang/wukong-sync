@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --uuids
+Did you mean --ids?

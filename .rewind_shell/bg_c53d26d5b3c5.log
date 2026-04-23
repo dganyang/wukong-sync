@@ -1,0 +1,3 @@
+Error: error[validation]: unknown flag: --base-id
+Run 'dws aitable table --help' to see available options
+  hint: available: create, delete, get, update, run: dws aitable table --help

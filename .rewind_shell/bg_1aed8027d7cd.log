@@ -1,0 +1,37 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "todoDetailModel": {
+      "bizTag": "certify_todo",
+      "createdTime": 1775798647208,
+      "creatorId": "256371893",
+      "detailUrl": {
+        "appUrl": "https://aflow.dingtalk.com/dingtalk/mobile/homepage.htm?corpid=dingc82516c97b49d080acaaa37764f94726\u0026dd_share=false\u0026showmenu=false\u0026dd_progress=false\u0026back=native\u0026procInstId=eLX-9txFSwycvuzj38hsmw04651775798646\u0026taskId=100438404811\u0026swfrom=onebox\u0026dinghash=approval\u0026dtaction=os\u0026dd_from=onebox#approval",
+        "pcUrl": "https://aflow.dingtalk.com/dingtalk/pc/query/pchomepage.htm?corpid=dingc82516c97b49d080acaaa37764f94726\u0026dd_share=false\u0026showmenu=false\u0026dd_progress=false\u0026back=native\u0026procInstId=eLX-9txFSwycvuzj38hsmw04651775798646\u0026taskId=100438404811\u0026swfrom=onebox\u0026dinghash=approval\u0026dtaction=os\u0026dd_from=onebox#/approval"
+      },
+      "dueTime": 1775805847208,
+      "executorIds": [
+        "256484497"
+      ],
+      "finishTime": 0,
+      "isDone": true,
+      "modifiedTime": 1775798669313,
+      "modifierId": "256371893",
+      "orgId": 243404458,
+      "participantIds": [
+        "256484497",
+        "256371893"
+      ],
+      "source": "certify",
+      "sourceId": "100438404811#openid#256484497",
+      "sourceTitle": "OA审批",
+      "subject": "燃烧器销售提交的销售申请表（燃烧器内部）",
+      "taskId": "52132264271",
+      "tenantId": "243404458",
+      "tenantType": "org"
+    }
+  },
+  "success": true
+}

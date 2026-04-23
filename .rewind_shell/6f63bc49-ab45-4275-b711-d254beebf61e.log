@@ -1,0 +1,48 @@
+=== COMMAND ===
+dws todo task create --title "客户来访接待准备（4月底/5月初车灯客户）" --executors manager7986 --priority 20 --due "2026-04-25T18:00:00+08:00" --format json && \
+dws todo task create --title "发言人3路虎需求跟进（硅胶模方案）" --executors manager7986 --priority 20 --due "2026-04-19T18:00:00+08:00" --format json && \
+dws todo task create --title "抖音/视频号内容规划（玲姐账号运营）" --executors manager7986 --priority 20 --due "2026-04-15T18:00:00+08:00" --format json && \
+dws todo task create --title "钉钉审批流程清理（42个逾期审批处理）" --executors manager7986 --priority 20 --due "2026-04-15T18:00:00+08:00" --format json && \
+dws todo task create --title "保时捷911项目甘特图维护" --executors manager7986 --priority 20 --due "2026-04-20T18:00:00+08:00" --format json
+=== STDOUT ===
+{
+  "arguments": [],
+  "result": {
+    "subject": "客户来访接待准备（4月底/5月初车灯客户）",
+    "taskId": "52013054503"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "发言人3路虎需求跟进（硅胶模方案）",
+    "taskId": "51922095154"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "抖音/视频号内容规划（玲姐账号运营）",
+    "taskId": "52012850958"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "钉钉审批流程清理（42个逾期审批处理）",
+    "taskId": "52013226015"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "保时捷911项目甘特图维护",
+    "taskId": "52041897243"
+  },
+  "success": true
+}
+=== STDERR ===

@@ -1,0 +1,38 @@
+=== COMMAND ===
+dws minutes list all --format json 2>&1 | python3 -c "
+import json, sys
+data = json.load(sys.stdin)
+items = data.get('result', {}).get('itemList', [])
+print(f'Total items: {len(items)}')
+for item in items:
+    url = item.get('shareUrl', '')
+    if '3638373933' in url or '36383739335f32343636323332315f32' in url or '36383739335f32343636323332315f' in url:
+        print('Found:', item.get('title', ''))
+        print('TranscriptId:', item.get('transcriptId', ''))
+        print('URL:', url)
+        break
+else:
+    print('Target URL not found in list')
+    print('Looking for:', '36383739335f32343636323332315f32')
+    print('\\nAll transcriptIds:')
+    for item in items:
+        tid = item.get('transcriptId', '')
+        print(' -', tid)
+"
+=== STDOUT ===
+Total items: 10
+Target URL not found in list
+Looking for: 36383739335f32343636323332315f32
+
+All transcriptIds:
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+=== STDERR ===

@@ -1,0 +1,35 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"完善底层逻辑以便让AI开始剪辑视频，负责人在两周内完成\"}",
+      "{\"mark\":[],\"value\":\"本周开始尝试让AI剪辑一个视频以测试效果\"}",
+      "{\"mark\":[],\"value\":\"本周调整并发布用于私域营销的H5官网页面\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 1469750,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774837534039000",
+        "title": "本周调整并发布用于私域营销的H5官网页面"
+      },
+      {
+        "createdTime": 485430,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774837534038999",
+        "title": "本周开始尝试让AI剪辑一个视频以测试效果"
+      },
+      {
+        "createdTime": 271370,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774837534038998",
+        "title": "完善底层逻辑以便让AI开始剪辑视频，负责人在两周内完成"
+      }
+    ]
+  },
+  "success": true
+}

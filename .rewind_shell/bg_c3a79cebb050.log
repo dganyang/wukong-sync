@@ -1,0 +1,5 @@
+Resolved 3 packages in 448ms
+Installed 3 packages in 7ms
+ + lxml==6.0.2
+ + python-docx==1.2.0
+ + typing-extensions==4.15.0

@@ -1,0 +1,11 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "hasMore": false,
+    "messages": [],
+    "nextCursor": 0
+  },
+  "success": true
+}

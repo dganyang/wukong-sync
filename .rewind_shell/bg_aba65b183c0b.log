@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --table-id
+Did you mean --table-ids?

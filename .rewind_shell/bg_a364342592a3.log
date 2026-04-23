@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --max
+  hint: available: all, mine, shared, run: dws minutes list --help

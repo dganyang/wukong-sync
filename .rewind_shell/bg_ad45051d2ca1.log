@@ -1,0 +1,8 @@
+time=2026-04-04T00:00:04.618+08:00 level=INFO msg="calling tool (direct)" tool=create_fields server=aitable endpoint=https://mcp-gw.dingtalk.com/server/5f0d121611f14e878f7d42c3e32bf6c4a790d433066adae38c062a657c397047
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"success\": false, \"error\": \"请求超时\", \"message\": \"请求超时。服务响应较慢，请稍后重试\", \"code\": \"TIMEOUT_ERROR\", \"retryable\": true, \"trace_id\": \"213ee25c17752320047941289e0b11\"}"
+  }
+}

@@ -1,0 +1,18 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/athena-bot && python3 -c "
+import dingtalk_stream
+
+# 检查 Credential 类
+print('Credential 模块:', dir(dingtalk_stream.credential) if hasattr(dingtalk_stream, 'credential') else '不可用')
+
+# 检查 chatbot 模块
+print('Chatbot 模块:', dir(dingtalk_stream.chatbot) if hasattr(dingtalk_stream, 'chatbot') else '不可用')
+
+# 检查 handlers 模块
+print('Handlers 模块:', dir(dingtalk_stream.handlers) if hasattr(dingtalk_stream, 'handlers') else '不可用')
+"
+=== STDOUT ===
+Credential 模块: ['Credential', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__']
+Chatbot 模块: ['AIMarkdownCardInstance', 'AckMessage', 'AsyncChatbotHandler', 'AtUser', 'CallbackHandler', 'CallbackMessage', 'CarouselCardInstance', 'ChatbotHandler', 'ChatbotMessage', 'ConversationMessage', 'DINGTALK_OPENAPI_ENDPOINT', 'Headers', 'HostingContext', 'ImageContent', 'MarkdownButtonCardInstance', 'MarkdownCardInstance', 'RPAPluginCardInstance', 'RichTextContent', 'TextContent', 'ThreadPoolExecutor', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__', 'generate_multi_text_line_card_data', 'hashlib', 'json', 'platform', 'reply_specified_group_chat', 'reply_specified_single_chat', 'requests', 'traceback', 'uuid']
+Handlers 模块: ['AckMessage', 'CallbackHandler', 'CallbackMessage', 'EventHandler', 'EventMessage', 'Headers', 'SystemHandler', 'SystemMessage', 'TYPE_CHECKING', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__', 'setup_default_logger']
+=== STDERR ===

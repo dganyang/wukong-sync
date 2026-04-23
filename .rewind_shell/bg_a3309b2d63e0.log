@@ -1,0 +1,18 @@
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "0289f09094338c8bba4cd3de8ea4768f84e9ac6a81a8ac871bdbe581ad7b1fad",
+    "offset": 0,
+    "total": 1,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-25 10:39:37",
+        "memberCount": 2,
+        "openConversationId": "cid83VK9A6fStxadt2LbEv2eg==",
+        "title": "广东乾润科技有限公司|智能绩效服务群"
+      }
+    ]
+  },
+  "success": true
+}

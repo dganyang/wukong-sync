@@ -1,0 +1,27 @@
+会话消息管理
+
+Usage:
+  dws chat message [flags]
+  dws chat message [command]
+
+Available Commands:
+  list               拉取会话消息内容
+  list-topic-replies 拉取群话题回复消息列表
+  recall-by-bot      机器人撤回消息（--group 群聊 / 不传为单聊）
+  send               以当前用户身份发送消息（--group 群聊 / --user 单聊）
+  send-by-bot        机器人发送消息（--group 群聊 / --users 单聊）
+  send-by-webhook    自定义机器人 Webhook 发送群消息
+
+Flags:
+  -h, --help   help for message
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws chat message [command] --help" for more information about a command.

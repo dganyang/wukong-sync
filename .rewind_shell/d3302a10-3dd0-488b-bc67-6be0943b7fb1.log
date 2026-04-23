@@ -1,0 +1,19 @@
+=== COMMAND ===
+dws aitable record create --base-id N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3 --table-id yCCSYWY --records '[{"cells":{"8h98RpE":"2026年度总目标","DocWWkh":"年度目标","Dj7LpjH":10000000,"pUdO7hJ":0,"ovKWnDp":0,"looYC9s":"2026-01-01","hvgvvvM":"2026-12-31","rZsux9Q":"进行中","P6Tu1ol":"🔴最高","TtjD82N":"全年营收目标1000万，Q2重点实现Clawbot自动化"}},{"cells":{"8h98RpE":"Q1目标","DocWWkh":"季度目标","Dj7LpjH":2500000,"pUdO7hJ":2500000,"ovKWnDp":100,"looYC9s":"2026-01-01","hvgvvvM":"2026-03-31","rZsux9Q":"已完成","P6Tu1ol":"🟢正常","KOJiOZ7":"2026年度总目标","TtjD82N":"Q1已完成250万，达标"}},{"cells":{"8h98RpE":"Q2目标","DocWWkh":"季度目标","Dj7LpjH":3000000,"pUdO7hJ":0,"ovKWnDp":0,"looYC9s":"2026-04-01","hvgvvvM":"2026-06-30","rZsux9Q":"进行中","P6Tu1ol":"🔴最高","KOJiOZ7":"2026年度总目标","TtjD82N":"Q2核心：Clawbot跑顺，营销/管理/私域系统自动化"}},{"cells":{"8h98RpE":"Q3目标","DocWWkh":"季度目标","Dj7LpjH":2500000,"pUdO7hJ":0,"ovKWnDp":0,"looYC9s":"2026-07-01","hvgvvvM":"2026-09-30","rZsux9Q":"未开始","P6Tu1ol":"🟢正常","KOJiOZ7":"2026年度总目标"}},{"cells":{"8h98RpE":"Q4目标","DocWWkh":"季度目标","Dj7LpjH":2000000,"pUdO7hJ":0,"ovKWnDp":0,"looYC9s":"2026-10-01","hvgvvvM":"2026-12-31","rZsux9Q":"未开始","P6Tu1ol":"🟢正常","KOJiOZ7":"2026年度总目标"}}]' --format json
+=== STDOUT ===
+{
+  "data": {
+    "newRecordIds": [
+      "QDVpdC7SIb",
+      "WvzwCQau1e",
+      "wCh7U8hpvC",
+      "CYTFZ7CScp",
+      "m7V5obhESo"
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully created 5 record(s) in table yCCSYWY of base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}
+=== STDERR ===

@@ -1,0 +1,83 @@
+{
+  "data": {
+    "tables": [
+      {
+        "fields": [
+          {
+            "fieldId": "m5KxBEU",
+            "fieldName": "任务 ID",
+            "type": "text"
+          },
+          {
+            "fieldId": "xFB74Vf",
+            "fieldName": "任务名称",
+            "type": "text"
+          },
+          {
+            "fieldId": "jj8lceC",
+            "fieldName": "关联项目",
+            "type": "text"
+          },
+          {
+            "fieldId": "q4HdfhL",
+            "fieldName": "任务描述",
+            "type": "text"
+          },
+          {
+            "fieldId": "pbzbwqx",
+            "fieldName": "负责人",
+            "type": "text"
+          },
+          {
+            "fieldId": "HlVA76B",
+            "fieldName": "优先级",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "AZIfUku",
+            "fieldName": "状态",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "XXVii6I",
+            "fieldName": "截止日期",
+            "type": "date"
+          },
+          {
+            "fieldId": "cxdRjhQ",
+            "fieldName": "实际完成日期",
+            "type": "date"
+          },
+          {
+            "fieldId": "wwKuQr5",
+            "fieldName": "进度%",
+            "type": "number"
+          },
+          {
+            "fieldId": "9eeWTeA",
+            "fieldName": "附件",
+            "type": "attachment"
+          },
+          {
+            "fieldId": "pNSzdbf",
+            "fieldName": "备注",
+            "type": "text"
+          }
+        ],
+        "tableId": "2tonobq",
+        "tableName": "任务跟进表",
+        "views": [
+          {
+            "type": "Grid",
+            "viewId": "I42KAPZ",
+            "viewName": "表格视图"
+          }
+        ]
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 1 tables from base G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn. URL rules: AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}; AI 表格视图访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}%26viewId%3D{viewId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

@@ -1,0 +1,39 @@
+{
+  "data": {
+    "fields": [
+      {
+        "config": {
+          "options": [
+            {
+              "id": "YUJEk5RocO",
+              "name": "生产工艺优化"
+            },
+            {
+              "id": "sxATvsXKnf",
+              "name": "营销工作"
+            },
+            {
+              "id": "l91TskDuhE",
+              "name": "流程管理优化"
+            },
+            {
+              "id": "bAJAt8MmSa",
+              "name": "人事"
+            },
+            {
+              "id": "5ecEOI055r",
+              "name": "管理杂事"
+            }
+          ]
+        },
+        "fieldId": "jlo6nrg",
+        "fieldName": "大类",
+        "type": "singleSelect"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 1 fields from table JcmCLyS"
+}

@@ -1,0 +1,16 @@
+DingTalkStreamClient 方法:
+  - OPEN_CONNECTION_API
+  - TAG_DISCONNECT
+  - background_task
+  - get_access_token
+  - get_host_ip
+  - keepalive
+  - open_connection
+  - pre_start
+  - register_all_event_handler
+  - register_callback_handler
+  - reset_access_token
+  - route_message
+  - start
+  - start_forever
+  - upload_to_dingtalk

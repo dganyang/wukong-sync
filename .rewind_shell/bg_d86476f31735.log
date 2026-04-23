@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --task-id
+Run 'dws minutes get info --help' to see available options

@@ -1,0 +1,44 @@
+=== COMMAND ===
+dws todo task create --title "成都盈卡商务方案完善（周六收到货要抓紧评估）" --executors manager7986 --priority 30 --due "2026-04-11T18:00:00+08:00" --format json && dws todo task create --title "座椅骨架报价准备（日本客户已报价模具费11000产品一套900）" --executors manager7986 --priority 30 --due "2026-04-12T18:00:00+08:00" --format json && dws todo task create --title "北京盛世汽车电镀挂档头对接" --executors manager7986 --priority 30 --due "2026-04-12T18:00:00+08:00" --format json && dws todo task create --title "claw训练进度提升至30%" --executors manager7986 --priority 30 --due "2026-04-14T18:00:00+08:00" --format json && dws todo task create --title "路虎内饰件硅胶模评估（郭工只评估画图时长不参与报价）" --executors manager7986 --priority 30 --due "2026-04-15T18:00:00+08:00" --format json
+=== STDOUT ===
+{
+  "arguments": [],
+  "result": {
+    "subject": "成都盈卡商务方案完善（周六收到货要抓紧评估）",
+    "taskId": "52150848732"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "座椅骨架报价准备（日本客户已报价模具费11000产品一套900）",
+    "taskId": "52060321078"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "北京盛世汽车电镀挂档头对接",
+    "taskId": "52151148039"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "claw训练进度提升至30%",
+    "taskId": "52032090009"
+  },
+  "success": true
+}
+{
+  "arguments": [],
+  "result": {
+    "subject": "路虎内饰件硅胶模评估（郭工只评估画图时长不参与报价）",
+    "taskId": "52150704952"
+  },
+  "success": true
+}
+=== STDERR ===

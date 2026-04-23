@@ -1,0 +1,47 @@
+查询指定表格中的记录，支持两种模式：
+- 按 ID 取：传入 --record-ids（单次最多 100 个），直接获取指定记录。忽略 filters 和 sort。
+- 条件查：通过 --filters 过滤、--sort 排序、--cursor 分页遍历全表。
+两种模式均可通过 --field-ids（单次最多 100 个）限制返回字段以节省 token。
+
+--filters 结构（⚠️最外层必须是并列关系 and 或 or）：
+{"operator":"and","operands":[{"operator":"<op>","operands":["<fieldId>","<value>"]}]}
+  操作符：eq(等于) ne(不等于) exist(有值) un_exist(为空)
+          lt gt lte gte(数值比较) contain exclusive(文本)
+          all_of any_of none_of(多选)
+          date_eq before after not_before not_after from_now date_between(日期)
+  注意：singleSelect/multipleSelect 字段过滤值 必须 传选项名称的字面量（比如 "本科"），不要传 option ID！
+
+--sort 结构：[{"fieldId":"<fieldId>","direction":"asc|desc"}]
+  示例：[{"fieldId":"fldPriorityId","direction":"asc"},{"fieldId":"fldDueDateId","direction":"desc"}]
+
+Usage:
+  dws aitable record query [flags]
+
+Examples:
+  dws aitable record query --base-id BASE_ID --table-id TABLE_ID
+  dws aitable record query --base-id BASE_ID --table-id TABLE_ID --record-ids rec1,rec2
+  dws aitable record query --base-id BASE_ID --table-id TABLE_ID --filters '{"operator":"and","operands":[{"operator":"eq","operands":["fld_xxx","本科"]}]}'
+  dws aitable record query --base-id BASE_ID --table-id TABLE_ID --query "关键词" --limit 50
+  # 查询 baseId: dws aitable base list
+  # 查询 tableId: dws aitable table get --base-id <baseId>
+
+Flags:
+      --base-id string      Base ID（通过 base list / base search 获取）(必填)
+      --cursor string       分页游标，首次查询不传；cursor 为空表示已取完全部记录
+      --field-ids string    指定要返回的字段 ID 列表，逗号分隔。省略则返回所有字段。建议在字段较多时按需传入，可显著减少响应体积；单次最多 100 个
+      --filters string      结构化过滤条件 JSON，不传则返回全部记录（受 limit 限制）
+  -h, --help                help for query
+      --limit int           单次返回的最大记录数，默认 100，最大 100
+      --query string        全文关键词。将对整表内容做文本匹配搜索，并返回符合条件的记录
+      --record-ids string   指定要获取的记录 ID 列表，逗号分隔，单次最多 100 个。传入时按 ID 返回，忽略 filters 和 sort。适用于已知 recordId（如关联字段中的 linkedRecordIds）时的精准取数
+      --sort string         排序条件 JSON 数组，按数组顺序依次生效
+      --table-id string     Table ID（通过 base get 获取）(必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

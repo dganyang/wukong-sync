@@ -1,0 +1,75 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"阿阳负责将修改后的两张表分别交给李总和黄工\"}",
+      "{\"mark\":[],\"value\":\"记录测试车辆的车架号，特别是8016及其他未明确车架号的车辆\"}",
+      "{\"mark\":[],\"value\":\"潘振平负责跟进福建夏总的两台车的优化问题\"}",
+      "{\"mark\":[],\"value\":\"加大电机扭力以解决反转屏卡住的问题\"}",
+      "{\"mark\":[],\"value\":\"阿荣负责将所有卡扣做长一点点以改善拆卸困难的问题\"}",
+      "{\"mark\":[],\"value\":\"确认飞驰左舵前期款11043的测试问题并进行修复\"}",
+      "{\"mark\":[],\"value\":\"更新马鞍面板开发进度，并记录原厂与自研状态差异\"}",
+      "{\"mark\":[],\"value\":\"整理并填写已完成测试的车型年份款信息到总表中\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 897210,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212374999",
+        "title": "更新马鞍面板开发进度，并记录原厂与自研状态差异"
+      },
+      {
+        "createdTime": 870470,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212374998",
+        "title": "确认飞驰左舵前期款11043的测试问题并进行修复"
+      },
+      {
+        "createdTime": 758890,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212374997",
+        "title": "阿荣负责将所有卡扣做长一点点以改善拆卸困难的问题"
+      },
+      {
+        "createdTime": 625990,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212375000",
+        "title": "整理并填写已完成测试的车型年份款信息到总表中"
+      },
+      {
+        "createdTime": 285650,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212374996",
+        "title": "加大电机扭力以解决反转屏卡住的问题"
+      },
+      {
+        "createdTime": 234670,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212374995",
+        "title": "潘振平负责跟进福建夏总的两台车的优化问题"
+      },
+      {
+        "createdTime": 200810,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212374994",
+        "title": "记录测试车辆的车架号，特别是8016及其他未明确车架号的车辆"
+      },
+      {
+        "createdTime": 186610,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774617212374993",
+        "title": "阿阳负责将修改后的两张表分别交给李总和黄工"
+      }
+    ]
+  },
+  "success": true
+}

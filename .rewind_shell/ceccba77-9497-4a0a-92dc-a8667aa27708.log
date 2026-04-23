@@ -1,0 +1,53 @@
+=== COMMAND ===
+cat /tmp/minutes_0418_1.md /tmp/minutes_0418_2.md /tmp/minutes_0418_3.md /tmp/minutes_0418_4.md /tmp/minutes_0418_5.md /tmp/minutes_0418_6.md /tmp/minutes_0417_1.md | python3 -c "
+import sys, re
+
+content = sys.stdin.read()
+
+# Extract Action Items with better regex
+actions = []
+for match in re.finditer(r'\| (.*?) \| (.*?) \| (.*?) \|', content):
+    item, owner, time = match.groups()
+    if '行动项' not in item and ':---' not in item:
+        actions.append((item.strip(), owner.strip(), time.strip()))
+
+# Extract Decisions
+decisions = []
+for match in re.finditer(r'\d+\.\s+\*\*(.*?)\*\*：?\*\*(.*?)\*\*', content):
+    title, status = match.groups()
+    decisions.append((title.strip(), status.strip()))
+
+print('### 📋 本周关键待办 (Action Items)')
+for item, owner, time in actions:
+    print(f'- [ ] **{item}** — 负责人: {owner} — 节点: {time}')
+
+print('\n### 💡 核心决策 (Key Decisions)')
+for title, status in decisions:
+    print(f'- **{title}**: {status}')
+"
+=== STDOUT ===
+### 📋 本周关键待办 (Action Items)
+- [ ] **完成3D打印件数据最终检查** — 负责人: 发言人 — 节点: 待定
+- [ ] **制作一套完整样品用于英国市场推广** — 负责人: 发言人 — 节点: 待定
+- [ ] **修改合伙协议中的责任与竞业条款** — 负责人: 发言人 — 节点: 待定
+- [ ] **推进门板加强尼龙内衬设计方案落地** — 负责人: 发言人 — 节点: 待定
+- [ ] **拜访广东当地优秀改装服务商并洽谈合作** — 负责人: 发言人 — 节点: 待定
+- [ ] **发送项目投入清单及选配报价** — 负责人: 发言人 — 节点: 已安排立即发送
+- [ ] **核对账上余额与库存价值，完成冲抵测算** — 负责人: 相关方 — 节点: 待进一步沟通
+- [ ] **联系五金厂寻找拉丝板材样品** — 负责人: 发言人 — 节点: 已启动
+- [ ] **参考东莞工艺解决表盘电镀与印刷问题** — 负责人: 发言人 — 节点: 进行中
+- [ ] **完善合作协议文本，加入退出机制与失联条款** — 负责人: 发言人 2 — 节点: 立即修订并群发
+- [ ] **与陈龙进一步沟通，确认协议补充内容** — 负责人: 发言人 1 — 节点: 尽快完成
+- [ ] **检查并清理录屏中的敏感信息（如弹窗、软件标识）** — 负责人: 发言人 4 — 节点: 下次提交前完成
+- [ ] **准备打印合同文件，用于线下签署** — 负责人: 发言人 2 / 发言人 3 — 节点: 饭后执行
+- [ ] **完成《兵力劳改新项目合作协议》文本修订并发送** — 负责人: 未知发言人 — 节点: 次日九点前
+- [ ] **签署正式合作协议** — 负责人: 黄克伟、李总、徐总、朱总、江总 — 节点: 待定
+- [ ] **启动全国城市合伙人招商** — 负责人: 朱总 — 节点: 已开始
+- [ ] **建立统一出货管理机制** — 负责人: 全体股东 — 节点: 立即执行
+- [ ] **制作标准化售后教学视频** — 负责人: 相关技术人员 — 节点: 待定
+
+### 💡 核心决策 (Key Decisions)
+- **数据验证优先级**: 已确认
+- **样板策略**: 已确认
+- **生产工艺改进**: 已确认
+- **法律条款调整**: 已确认

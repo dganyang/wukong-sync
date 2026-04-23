@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --max
+  hint: available: attachment, base, field, record, table, template, run: dws aitable --help

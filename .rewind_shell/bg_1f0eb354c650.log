@@ -1,0 +1,19 @@
+{
+  "data": {
+    "failedCount": 1,
+    "results": [
+      {
+        "errorCode": "InvalidRequest.Forbidden",
+        "errorMessage": "You may not use the name '小类' because an existing field already taken it.",
+        "fieldName": "小类",
+        "reason": "You may not use the name '小类' because an existing field already taken it.",
+        "success": false
+      }
+    ],
+    "successCount": 0
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Processed 1 fields for table JcmCLyS: 0 succeeded, 1 failed"
+}

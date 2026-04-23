@@ -1,0 +1,27 @@
+创建 / 查询 / 更新 / 删除待办
+
+Usage:
+  dws todo task [flags]
+  dws todo task [command]
+
+Available Commands:
+  create      创建待办
+  delete      删除待办
+  done        修改执行者的待办完成状态
+  get         待办详情
+  list        查询待办列表
+  update      修改待办任务
+
+Flags:
+  -h, --help   help for task
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws todo task [command] --help" for more information about a command.

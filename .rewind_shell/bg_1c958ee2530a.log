@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --user
+Run 'dws chat send --help' to see available options

@@ -1,0 +1,28 @@
+=== COMMAND ===
+[308 chars: cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace && python3 -c "
+import json
+
+# 构建钉钉消息卡片
+message = {
+    'msgtype': 'actionCard',
+    'actionCard': {
+        'title': '📊 保时捷911项目管理系统',
+        'text': '### 🎯 保时捷911 内饰升级项目管理系统\n\n**包含三张核心表：**\n- 📋 项目主表：整体进度跟踪\n- ✅ 任务跟进表：每日任务管理  \n- 💬 需求反馈表：客户需求记录\n\n**5个智能视图：**\n- 任务看板 | 本周截止 | 逾期任务 | 我的任务 | 优先级筛选\n\n👉 点击下方按钮打开表格',
+        'btnOrientation': '0',
+        'btns': [
+            {
+                'title': '🔗 打开项目主表',
+                'actionURL': 'https://docs.dingtalk.com/i/nodes/G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn'
+            }
+        ]
+    },
+    'at': {
+        'isAtAll': True
+    }
+}
+
+print(json.dumps(message, ensure_ascii=False))
+"]
+=== STDOUT ===
+=== STDERR ===
+bash: [308: command not found

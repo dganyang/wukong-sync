@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/qianrun-weekly-review-skill/scripts/package_skill.py", line 17, in <module>
+    from scripts.quick_validate import validate_skill
+ModuleNotFoundError: No module named 'scripts'

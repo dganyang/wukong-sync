@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"success\": false, \"errorCode\": \"invalidRequest.inputArgs.invalid\", \"arguments\": [], \"errorMsg\": \"参数 maxResults 超出允许范围，必须在 1 和 50 之间。如果不定，默认值为 20。\", \"result\": {}, \"trace_id\": \"2132f5ca17751711355242664e0a4e\"}"
+  }
+}

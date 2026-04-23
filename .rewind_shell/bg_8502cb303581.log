@@ -1,0 +1,8 @@
+{
+  "error": {
+    "cause": "ambiguous command \"send\" for \"dws chat\"\n  hint: use: dws chat message send",
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "ambiguous command \"send\" for \"dws chat\"\n  hint: use: dws chat message send"
+  }
+}

@@ -1,0 +1,26 @@
+============================================================
+🤖 雅典娜机器人 - Stream 消息接收服务
+============================================================
+应用 AppKey: dingmwysj4wshvmk9y8n
+机器人编码: dingpkfbc5jr1txg4ql5
+============================================================
+启动后，用户可以：
+  • 在群聊中 @雅典娜 进行对话
+  • 私聊雅典娜 发送指令
+============================================================
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/athena-bot/athena_bot_v2.py", line 229, in <module>
+    asyncio.run(main())
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/athena-bot/athena_bot_v2.py", line 217, in main
+    client.register_chatbot_handler(chatbot_handler)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DingTalkStreamClient' object has no attribute 'register_chatbot_handler'. Did you mean: 'register_callback_handler'?

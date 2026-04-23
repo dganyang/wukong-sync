@@ -1,0 +1,20 @@
+stdout: {
+  "data": {
+    "failedCount": 0,
+    "results": [
+      {
+        "fieldId": "AsEYGZq",
+        "fieldName": "关联客户",
+        "success": true
+      }
+    ],
+    "successCount": 1
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Processed 1 fields for table wsKdaJ0: 1 succeeded, 0 failed"
+}
+
+stderr: 
+exit_code: 0

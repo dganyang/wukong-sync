@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --base-id
+  hint: available: attachment, base, field, record, table, template, run: dws aitable --help

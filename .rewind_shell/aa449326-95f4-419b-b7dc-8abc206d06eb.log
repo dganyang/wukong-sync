@@ -1,0 +1,57 @@
+=== COMMAND ===
+python3 <<'EOF'
+import json
+import subprocess
+
+result = subprocess.run(
+    ['dws', 'todo', 'task', 'list', '--page', '1', '--size', '50', '--status', 'false', '--format', 'json'],
+    capture_output=True, text=True, timeout=60
+)
+
+if result.returncode == 0:
+    data = json.loads(result.stdout)
+    items = data if isinstance(data, list) else data.get('result', data.get('todoCards', []))
+    
+    # 按优先级分组
+    urgent = [t for t in items if t.get('priority') == 40]
+    high = [t for t in items if t.get('priority') == 30]
+    normal = [t for t in items if t.get('priority') == 20]
+    low = [t for t in items if t.get('priority') == 10]
+    
+    print(f"\n📊 钉钉待办状态概览")
+    print("=" * 60)
+    print(f"总计: {len(items)} 条未完成待办")
+    
+    if urgent:
+        print(f"\n🔴 P0紧急 ({len(urgent)} 条):")
+        for t in urgent[:5]:  # 只显示前5条
+            title = t.get('subject') or t.get('title', '无标题')
+            source = t.get('source', '')
+            print(f"  • {title}")
+            if source == 'teambition':
+                print(f"    来源: 乾润原子目标引擎")
+    
+    if high:
+        print(f"\n🟡 P1较高 ({len(high)} 条)")
+    
+    if normal:
+        print(f"\n🟢 P2普通 ({len(normal)} 条)")
+    
+    # 统计来源
+    sources = {}
+    for t in items:
+        s = t.get('source', 'unknown')
+        sources[s] = sources.get(s, 0) + 1
+    
+    print(f"\n来源分布:")
+    for s, count in sources.items():
+        print(f"  {s}: {count} 条")
+    
+else:
+    print(f"错误: {result.stderr}")
+EOF
+=== STDOUT ===
+=== STDERR ===
+Traceback (most recent call last):
+  File "<stdin>", line 14, in <module>
+AttributeError: 'str' object has no attribute 'get'

@@ -1,0 +1,53 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace && python3 << 'PYEOF'
+import json
+from datetime import datetime
+from pathlib import Path
+
+# 部件数据
+parts_data = [
+    {"id": "01", "name": "part_01", "type": "结构件", "complexity": "medium"},
+    {"id": "02", "name": "part_02", "type": "结构件", "complexity": "medium"},
+    {"id": "03", "name": "part_03", "type": "主体外壳", "complexity": "high"},
+    {"id": "04", "name": "part_04", "type": "小型配件", "complexity": "low"},
+    {"id": "05", "name": "part_05", "type": "主体外壳", "complexity": "high"},
+    {"id": "06", "name": "part_06", "type": "小型配件", "complexity": "low"},
+    {"id": "07", "name": "part_07", "type": "结构件", "complexity": "medium"},
+    {"id": "08", "name": "part_08", "type": "小型配件", "complexity": "low"},
+    {"id": "09", "name": "part_09", "type": "结构件", "complexity": "medium"},
+    {"id": "10", "name": "part_10", "type": "结构件", "complexity": "medium"},
+    {"id": "11", "name": "part_11", "type": "结构件", "complexity": "medium"},
+    {"id": "12", "name": "part_12", "type": "结构件", "complexity": "medium"},
+    {"id": "13", "name": "part_13", "type": "小型配件", "complexity": "low"},
+    {"id": "14", "name": "part_14", "type": "小型配件", "complexity": "low"},
+]
+
+# 成本计算
+mold_cost_high = 2500  # 高复杂度模具单价
+mold_cost_medium = 1500  # 中等复杂度模具单价
+mold_cost_low = 800  # 低复杂度模具单价
+
+part_cost_high = 800  # 高复杂度部件加工费
+part_cost_medium = 400  # 中等复杂度部件加工费
+part_cost_low = 150  # 低复杂度部件加工费
+
+high_count = sum(1 for p in parts_data if p['complexity'] == 'high')
+medium_count = sum(1 for p in parts_data if p['complexity'] == 'medium')
+low_count = sum(1 for p in parts_data if p['complexity'] == 'low')
+
+mold_cost_total = (high_count * mold_cost_high) + (medium_count * mold_cost_medium) + (low_count * mold_cost_low)
+parts_cost_total = (high_count * part_cost_high) + (medium_count * part_cost_medium) + (low_count * part_cost_low)
+post_processing = 500
+total_cost = mold_cost_total + parts_cost_total + post_processing
+
+print(f"高复杂度：{high_count}个，中复杂度：{medium_count}个，低复杂度：{low_count}个")
+print(f"模具费用：¥{mold_cost_total:,}")
+print(f"部件加工：¥{parts_cost_total:,}")
+print(f"总成本：¥{total_cost:,}")
+PYEOF
+=== STDOUT ===
+高复杂度：2个，中复杂度：7个，低复杂度：5个
+模具费用：¥19,500
+部件加工：¥5,150
+总成本：¥25,150
+=== STDERR ===

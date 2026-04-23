@@ -1,0 +1,33 @@
+{
+  "errcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "allowAddReceivers": 0,
+    "lastModifiedTime": 1564884992000,
+    "report_template_fields": [
+      {
+        "field_name": "本周完成工作",
+        "field_sort": 0,
+        "field_type": 1
+      },
+      {
+        "field_name": "本周工作总结",
+        "field_sort": 1,
+        "field_type": 1
+      },
+      {
+        "field_name": "下周工作计划",
+        "field_sort": 2,
+        "field_type": 1
+      },
+      {
+        "field_name": "需协调与帮助",
+        "field_sort": 3,
+        "field_type": 1
+      }
+    ],
+    "report_template_id": "16c5a6a00ab16e578702c1a4d31997cd",
+    "report_template_name": "周报"
+  },
+  "success": true
+}

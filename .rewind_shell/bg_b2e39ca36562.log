@@ -1,0 +1,2 @@
+Error: error[validation]: unknown flag: --name
+Did you mean --base?

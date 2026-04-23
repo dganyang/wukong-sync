@@ -1,0 +1,8 @@
+{
+  "error": {
+    "cause": "flag --task-id is required\n  hint: dws aiapp query --task-id \u003ctaskId\u003e",
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "flag --task-id is required\n  hint: dws aiapp query --task-id \u003ctaskId\u003e"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "businessOrder": "24662321",
+  "businessType": 5,
+  "clientType": 5,
+  "coverStyle": 1,
+  "deviceId": "aAevoofRTLsDAAaR+JzLqcaD_pzBvIJv",
+  "duration": 907130,
+  "durationMicros": 907130000,
+  "flashMinutesProtocolVersion": 2,
+  "flashUserInfo": {
+    "mediaId": "@lADPD4Bh2USpOP7NAozNA3Y",
+    "name": "许洋",
+    "uid": 24662321
+  },
+  "fullTextSummary": "",
+  "id": 2469733990305,
+  "isPunished": false,
+  "keywordsInfo": {
+    "genKeywordsStatus": 1,
+    "keywords": [
+      "行车记录仪",
+      "海外市场",
+      "品牌代工",
+      "消费电子展",
+      "出厂报价",
+      "视频沟通",
+      "中东客户",
+      "AI翻译",
+      "工业设备",
+      "外贸洽谈"
+    ],
+    "statusCode": 200
+  },
+  "liveType": 0,
+  "mediaType": "audio",
+  "orgId": 90488011,
+  "orgName": "广东乾润科技有限公司",
+  "originalText": "",
+  "recordType": 0,
+  "remainDays": 4,
+  "shareUrl": "https://shanji.dingtalk.com/app/transcribes/7632756964323436393733333939303330355f32343636323332315f35",
+  "size": 14527917,
+  "startTime": 1774927757000,
+  "status": 4,
+  "summaryKey": "qwen-plus_visual-summary",
+  "taskId": 2469733990305,
+  "title": "03-31 客户会议: 行车记录仪出口与展会合作",
+  "uuid": "7632756964323436393733333939303330355f32343636323332315f35"
+}

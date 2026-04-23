@@ -1,0 +1,13 @@
+{
+  "error": {
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "TodoServiceImpl#createTask: Unrecognized priority type: 50",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "500",
+    "server_key": "todo",
+    "trace_id": "2127d89817767008353716423e08ce"
+  }
+}

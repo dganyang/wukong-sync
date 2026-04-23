@@ -1,0 +1,4 @@
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/generate_strategy_pdf.py", line 214
+    "<b>问题 3：执行细节</b><br/>• "每日主动加人"——加多少人？通过什么渠道？话术是什么？<br/>• 抖音/视频号发什么内容？（技术科普？案例展示？工厂日常？）<br/>• 线索来了之后，谁跟进？多久响应？转化率目标是多少？"
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

@@ -1,0 +1,16 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "createTime": 1740749145000,
+    "dentryId": "171100580606",
+    "fileId": "YQBnd5ExVENlD30BfEkymmQwJyeZqMmz",
+    "modifyTime": 1740749145000,
+    "name": "员工左宏吴的文件",
+    "path": "/员工左宏吴的文件",
+    "status": "NORMAL",
+    "type": "FOLDER"
+  },
+  "success": true
+}

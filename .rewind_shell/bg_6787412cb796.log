@@ -1,0 +1,37 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "todoDetailModel": {
+      "bizTag": "certify_todo",
+      "createdTime": 1775798646751,
+      "creatorId": "2026396414",
+      "detailUrl": {
+        "appUrl": "https://aflow.dingtalk.com/dingtalk/mobile/homepage.htm?corpid=ding13867f0d2bac227635c2f4657eb6378f\u0026dd_share=false\u0026showmenu=false\u0026dd_progress=false\u0026back=native\u0026procInstId=uOPjab9mSOqdT-ch65uGng03561775797772\u0026taskId=100438560174\u0026swfrom=onebox\u0026dinghash=approval\u0026dtaction=os\u0026dd_from=onebox#approval",
+        "pcUrl": "https://aflow.dingtalk.com/dingtalk/pc/query/pchomepage.htm?corpid=ding13867f0d2bac227635c2f4657eb6378f\u0026dd_share=false\u0026showmenu=false\u0026dd_progress=false\u0026back=native\u0026procInstId=uOPjab9mSOqdT-ch65uGng03561775797772\u0026taskId=100438560174\u0026swfrom=onebox\u0026dinghash=approval\u0026dtaction=os\u0026dd_from=onebox#/approval"
+      },
+      "dueTime": 1775805846752,
+      "executorIds": [
+        "598845963"
+      ],
+      "finishTime": 0,
+      "isDone": true,
+      "modifiedTime": 1775798785926,
+      "modifierId": "2026396414",
+      "orgId": 65529037,
+      "participantIds": [
+        "598845963",
+        "2026396414"
+      ],
+      "source": "certify",
+      "sourceId": "100438560174#openid#598845963",
+      "sourceTitle": "OA审批",
+      "subject": "邱建华提交的物资采购申请",
+      "taskId": "52131992840",
+      "tenantId": "65529037",
+      "tenantType": "org"
+    }
+  },
+  "success": true
+}

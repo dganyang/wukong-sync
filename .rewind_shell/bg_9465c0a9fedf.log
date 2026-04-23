@@ -1,0 +1,18 @@
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "438e7c5958aa2a0a30fe380145f4f79598fc69c6aa83277feea92c9526c703bc",
+    "offset": 0,
+    "total": 1,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2023-03-08 15:39:51",
+        "memberCount": 3,
+        "openConversationId": "cidQ6wuPyOTjoGEibFpzLSjig==",
+        "title": "潮潮车工作沟通"
+      }
+    ]
+  },
+  "success": true
+}

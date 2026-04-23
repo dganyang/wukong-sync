@@ -1,0 +1,6 @@
+服务启动中，PID: 9746
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/athena-bot/athena_bot_final.py", line 132
+    return f"你好，{sender}！我是雅典娜，你的智能提醒助手。我可以帮你调整任务、查看计划、启动复盘。回复"帮助"查看详细用法。"
+                                                               ^^
+SyntaxError: invalid syntax
+bash: line 3: /bin/ps: Operation not permitted

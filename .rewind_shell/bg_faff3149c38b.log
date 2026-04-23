@@ -1,0 +1,34 @@
+{
+  "data": {
+    "baseId": "N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3",
+    "baseName": "乾润科技-目标管理系统",
+    "dashboards": [],
+    "documents": [],
+    "tables": [
+      {
+        "fieldCount": 13,
+        "tableId": "wsKdaJ0",
+        "tableName": "项目表"
+      },
+      {
+        "fieldCount": 14,
+        "tableId": "q7gvb0M",
+        "tableName": "周计划表"
+      },
+      {
+        "fieldCount": 14,
+        "tableId": "8cqzyyi",
+        "tableName": "每日任务表"
+      },
+      {
+        "fieldCount": 7,
+        "tableId": "8BwE5FZ",
+        "tableName": "客户表"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got base '乾润科技-目标管理系统' with 4 table(s). URL rules: AI 表格访问地址: https://docs.dingtalk.com/i/nodes/{baseId}; AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}; AI 表格仪表盘访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=applicationId%3D{dashboardId}; AI 表格说明文档地址: https://pre-alidocs.dingtalk.com/i/nodes/{baseId}?iframeQuery=applicationId%3D{documentId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

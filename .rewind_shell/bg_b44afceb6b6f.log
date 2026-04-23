@@ -1,0 +1,9 @@
+Using CPython 3.12.12 interpreter at: /Users/misszhang/.real/.bin/python-3.12-mac-arm64/bin/python3
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 3 packages in 960ms
+Installed 3 packages in 9ms
+ + lxml==6.0.2
+ + python-docx==1.2.0
+ + typing-extensions==4.15.0
+文档已生成：/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/乾润科技AI电话话术手册.docx

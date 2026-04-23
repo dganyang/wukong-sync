@@ -1,0 +1,4 @@
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/create_ai_customer_project.py", line 1
+    [1684 chars]
+     ^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

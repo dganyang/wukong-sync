@@ -1,0 +1,25 @@
+批量获取指定 Tables（数据表）的表级信息、字段目录与视图目录。
+会返回 tables 列表；每个 table 直接包含 tableId、tableName、description、fields、views；
+字段列表仅包含 fieldId、fieldName、type、description；views 仅包含 viewId、viewName、type。
+若需读取字段的完整配置，请再调用 field get。
+
+Usage:
+  dws aitable table get [flags]
+
+Examples:
+  dws aitable table get --base-id BASE_ID
+  dws aitable table get --base-id BASE_ID --table-ids tbl1,tbl2
+
+Flags:
+      --base-id string     所属 Base ID（通过 base list / base search 获取）(必填)
+  -h, --help               help for get
+      --table-ids string   待获取详情的 Table ID 列表（通过 base get 获取），逗号分隔，单次最多 10 个；不传则默认返回当前 Base 下全部表。建议优先显式传入，以控制返回体大小，避免上下文突增
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

@@ -1,0 +1,45 @@
+=== COMMAND ===
+cd "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace" && dws chat message send-by-bot --robot-code dingpkfbc5jr1txg4ql5 --users manager7986 --title "每日任务提醒" --text "## 📋 许洋的待办任务提醒 (14:29)
+
+### ⚠️ 逾期任务紧急处理
+
+发现 **40+ 个审批流程待办**，全部已逾期：
+
+| 类型 | 数量 | 状态 |
+|------|------|------|
+| 物料采购单 | ~15个 | 🔴 逾期 |
+| 外发加工单 | ~20个 | 🔴 逾期 |
+| 供应商对账 | 2个 | 🔴 逾期 |
+
+**建议优先处理**：
+1. 物料采购单审批（影响生产进度）
+2. 外发加工单审批（影响交付周期）
+3. 供应商对账审批（影响账期合作）
+
+---
+
+### 📊 任务分类统计
+
+| 优先级 | 数量 |
+|--------|------|
+| P0 紧急（逾期） | 40+ |
+| P1 重要 | 0 |
+| P2 普通 | 0 |
+
+---
+
+💡 **今日建议**：集中处理逾期审批，避免影响生产交付节奏。
+
+请回复完成情况，我将同步更新任务状态。" --format json
+=== STDOUT ===
+{
+  "errorCode": 0,
+  "errorMessage": "ok",
+  "result": {
+    "flowControlledStaffIdList": [],
+    "invalidStaffIdList": [],
+    "processQueryKey": "dTXy2sciIyeUdyG/DXVFqGg9S4UMEIYmJlZvlZN94oU="
+  },
+  "success": true
+}
+=== STDERR ===

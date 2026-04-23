@@ -1,0 +1,12 @@
+=== COMMAND ===
+dws todo batch create --format json --tasks '[{"subject":"菱形造型图纸完成（同利订单）","dueTime":"2026-04-15T18:00:00+08:00","priority":"P0","description":"外观已确认，郭鹏程回复最迟下周二可以图纸完成，对齐年度营收目标"},{"subject":"911仪表外观完工（手套箱方案+仪表附件+马鞍共5个件）","dueTime":"2026-04-18T18:00:00+08:00","priority":"P0","description":"门板外观效果图已跟客户确认，门板+仪表整体效果图未出，计划下周五一起安排打印"},{"subject":"门板+仪表整体效果图制作","dueTime":"2026-04-18T18:00:00+08:00","priority":"P0","description":"911项目关键阻塞点，需加快效果图制作"},{"subject":"飞驰门板开模数据设计（曹一彪协助）","dueTime":"2026-04-18T18:00:00+08:00","priority":"P0","description":"设计进行中，对齐年度营收目标"},{"subject":"宾利欧陆马鞍钣金新数据设计","dueTime":"2026-04-18T18:00:00+08:00","priority":"P1","description":"设计进行中，对齐年度营收目标"},{"subject":"宾利左舵仪表台数据调整","dueTime":"2026-04-18T18:00:00+08:00","priority":"P1","description":"设计进行中，对齐年度营收目标"},{"subject":"尾门开关调整缩短设计统筹（曹一彪执行）","dueTime":"2026-04-18T18:00:00+08:00","priority":"P1","description":"优先级高于注塑门板，涉及量产准备"}]'
+=== STDOUT ===
+=== STDERR ===
+{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "unknown flag: --tasks",
+    "suggestion": "available: task, run: dws todo --help"
+  }
+}

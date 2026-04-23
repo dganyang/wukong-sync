@@ -1,0 +1,560 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "paragraphList": [
+      {
+        "endTime": 10680,
+        "gmtCreate": 1776262477262,
+        "gmtModified": 1776262477262,
+        "nickName": "发言人 1",
+        "paragraph": "对你其实量大肯定是钢模划算，但是有些竟然开钢模就没必要嘛。对，但是主要是能不能达到达到质量标准，能达到质量标准就行。我一批可能几十个。",
+        "paragraphId": 1776262477264000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 5240,
+            "sentence": "对你其实量大肯定是钢模划算，但是有些竟然开钢模就没必要嘛。",
+            "startTime": 960,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 9640,
+            "sentence": "对，但是主要是能不能达到达到质量标准，能达到质量标准就行。",
+            "startTime": 5680,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 10680,
+            "sentence": "我一批可能几十个。",
+            "startTime": 9720,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 960,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 20840,
+        "gmtCreate": 1776262477271,
+        "gmtModified": 1776262477271,
+        "nickName": "发言人 2",
+        "paragraph": "一批几十个这样的就行。嗯，对我们这种好处呢，虽然说它成本高，但是它好处就是说你要品多的话，你可以不用不用备那么多库存。",
+        "paragraphId": 1776262477275000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 12080,
+            "sentence": "一批几十个这样的就行。",
+            "startTime": 10720,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 20840,
+            "sentence": "嗯，对我们这种好处呢，虽然说它成本高，但是它好处就是说你要品多的话，你可以不用不用备那么多库存。",
+            "startTime": 12200,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 10720,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 36220,
+        "gmtCreate": 1776262477285,
+        "gmtModified": 1776262477285,
+        "nickName": "发言人 1",
+        "paragraph": "对，就是快，因为有一天我们也不知道这个新品它的，它销量怎么样嘛，有可能弄出来以后，哎，它有时候一个月多，有时候一个月少，你不好讲的。如果真正很很爆那种的话，那肯定在切换钢膜嘛。对，如果是不爆那种，他就用用用覆膜嘛。",
+        "paragraphId": 1776262477287000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 30460,
+            "sentence": "对，就是快，因为有一天我们也不知道这个新品它的，它销量怎么样嘛，有可能弄出来以后，哎，它有时候一个月多，有时候一个月少，你不好讲的。",
+            "startTime": 21900,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 33660,
+            "sentence": "如果真正很很爆那种的话，那肯定在切换钢膜嘛。",
+            "startTime": 30580,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 36220,
+            "sentence": "对，如果是不爆那种，他就用用用覆膜嘛。",
+            "startTime": 33820,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 21900,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 49980,
+        "gmtCreate": 1776262477299,
+        "gmtModified": 1776262477299,
+        "nickName": "发言人 2",
+        "paragraph": "对对对对对，就是就是提供多一个选择。然后你品类多，你可能对我们这种需求就会多一点。你要品类少，而且你感觉量都还行，那就直接开干模。",
+        "paragraphId": 1776262477302000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 41260,
+            "sentence": "对对对对对，就是就是提供多一个选择。",
+            "startTime": 36660,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 44780,
+            "sentence": "然后你品类多，你可能对我们这种需求就会多一点。",
+            "startTime": 41660,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 49980,
+            "sentence": "你要品类少，而且你感觉量都还行，那就直接开干模。",
+            "startTime": 45220,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 36660,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 68960,
+        "gmtCreate": 1776262477310,
+        "gmtModified": 1776262477310,
+        "nickName": "发言人 1",
+        "paragraph": "对，主要是用途，我会把用途描述给你，用途描述给你以后，然后呃看需不需要画图画图的话，然后确认确认完3D 打样。打压完以后，然后就发过来各方面 ok 的这些先做，如果做的好的话，就两边都一起用，其实都可以，刚摸这个东西都一起用都行，是这样的一个情况。",
+        "paragraphId": 1776262477312000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 59940,
+            "sentence": "对，主要是用途，我会把用途描述给你，用途描述给你以后，然后呃看需不需要画图画图的话，然后确认确认完3D 打样。",
+            "startTime": 51380,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 68960,
+            "sentence": "打压完以后，然后就发过来各方面 ok 的这些先做，如果做的好的话，就两边都一起用，其实都可以，刚摸这个东西都一起用都行，是这样的一个情况。",
+            "startTime": 60080,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 51380,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 70360,
+        "gmtCreate": 1776262477322,
+        "gmtModified": 1776262477322,
+        "nickName": "发言人 2",
+        "paragraph": "嗯，可以的。",
+        "paragraphId": 1776262477322000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 70360,
+            "sentence": "嗯，可以的。",
+            "startTime": 69200,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 69200,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 73920,
+        "gmtCreate": 1776262477330,
+        "gmtModified": 1776262477330,
+        "nickName": "发言人 1",
+        "paragraph": "可以的，行，那好，那行吧，那就过几天过几天啊。",
+        "paragraphId": 1776262477332000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 73920,
+            "sentence": "可以的，行，那好，那行吧，那就过几天过几天啊。",
+            "startTime": 71120,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 71120,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 78960,
+        "gmtCreate": 1776262477341,
+        "gmtModified": 1776262477341,
+        "nickName": "发言人 2",
+        "paragraph": "你说好，你发个定位给我咯，我经常会去白云增城。",
+        "paragraphId": 1776262477342000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 78960,
+            "sentence": "你说好，你发个定位给我咯，我经常会去白云增城。",
+            "startTime": 74000,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 74000,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 83750,
+        "gmtCreate": 1776262477352,
+        "gmtModified": 1776262477352,
+        "nickName": "发言人 1",
+        "paragraph": "好啊好啊好啊好啊，没问题没问题，我稍后发给你好吧。",
+        "paragraphId": 1776262477354000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 83750,
+            "sentence": "好啊好啊好啊好啊，没问题没问题，我稍后发给你好吧。",
+            "startTime": 80230,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 80230,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 87710,
+        "gmtCreate": 1776262477362,
+        "gmtModified": 1776262477362,
+        "nickName": "发言人 2",
+        "paragraph": "好好好，或者你你过东莞也可以过来坐坐。",
+        "paragraphId": 1776262477363000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 87710,
+            "sentence": "好好好，或者你你过东莞也可以过来坐坐。",
+            "startTime": 83950,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 83950,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 92710,
+        "gmtCreate": 1776262477372,
+        "gmtModified": 1776262477372,
+        "nickName": "发言人 1",
+        "paragraph": "你也可以发个钉钉给我，我有机会过去。我现在其实附膜也是东莞那边一家。",
+        "paragraphId": 1776262477374000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 90590,
+            "sentence": "你也可以发个钉钉给我，我有机会过去。",
+            "startTime": 88790,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 92710,
+            "sentence": "我现在其实附膜也是东莞那边一家。",
+            "startTime": 90630,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 88790,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 96830,
+        "gmtCreate": 1776262477382,
+        "gmtModified": 1776262477382,
+        "nickName": "发言人 2",
+        "paragraph": "做的啊，你有人介绍的，你有做附膜是不是有做过？",
+        "paragraphId": 1776262477383000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 96830,
+            "sentence": "做的啊，你有人介绍的，你有做附膜是不是有做过？",
+            "startTime": 92710,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 92710,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 102330,
+        "gmtCreate": 1776262477392,
+        "gmtModified": 1776262477392,
+        "nickName": "发言人 1",
+        "paragraph": "有啊，我现在有几个瓶子是覆膜，还有一些瓶子是钢膜，有一些瓶子是覆膜的。",
+        "paragraphId": 1776262477393000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 102330,
+            "sentence": "有啊，我现在有几个瓶子是覆膜，还有一些瓶子是钢膜，有一些瓶子是覆膜的。",
+            "startTime": 98290,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 98290,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 107810,
+        "gmtCreate": 1776262477401,
+        "gmtModified": 1776262477401,
+        "nickName": "发言人 2",
+        "paragraph": "嗯，这这怎么样呢？就是质量。",
+        "paragraphId": 1776262477403000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 104170,
+            "sentence": "嗯，这这怎么样呢？",
+            "startTime": 102610,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 107810,
+            "sentence": "就是质量。",
+            "startTime": 104810,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 102610,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 118900,
+        "gmtCreate": 1776262477412,
+        "gmtModified": 1776262477412,
+        "nickName": "发言人 1",
+        "paragraph": "就是感觉不稳定嘛，就是没跟我稳定。所以说我在担心这个东西，而且有没有按标准做这个东西，我感觉要有个标准吧。",
+        "paragraphId": 1776262477414000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 113940,
+            "sentence": "就是感觉不稳定嘛，就是没跟我稳定。",
+            "startTime": 109460,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 118900,
+            "sentence": "所以说我在担心这个东西，而且有没有按标准做这个东西，我感觉要有个标准吧。",
+            "startTime": 114060,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 109460,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 130160,
+        "gmtCreate": 1776262477423,
+        "gmtModified": 1776262477423,
+        "nickName": "发言人 2",
+        "paragraph": "嗯，那那行啊，到时候你是这样子的，我们现在做做产品，我们所有的你需要装配的东西啊，就是你你要给个装配件给我们。",
+        "paragraphId": 1776262477424000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 130160,
+            "sentence": "嗯，那那行啊，到时候你是这样子的，我们现在做做产品，我们所有的你需要装配的东西啊，就是你你要给个装配件给我们。",
+            "startTime": 119620,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 119620,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 148650,
+        "gmtCreate": 1776262477436,
+        "gmtModified": 1776262477436,
+        "nickName": "发言人 1",
+        "paragraph": "对，一般他过来以后，我会告诉他我要怎么改，用途在哪里，那么哪个地方是需要把支撑件，哪个地方力大一点，哪个地方受力，或者怎么样，我都会把用途告诉他，然后再一起探讨，哎，这个位置用什么材料，怎么样，他也会给建议，我们都是沟通的来的，基本上就这样。",
+        "paragraphId": 1776262477437000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 148650,
+            "sentence": "对，一般他过来以后，我会告诉他我要怎么改，用途在哪里，那么哪个地方是需要把支撑件，哪个地方力大一点，哪个地方受力，或者怎么样，我都会把用途告诉他，然后再一起探讨，哎，这个位置用什么材料，怎么样，他也会给建议，我们都是沟通的来的，基本上就这样。",
+            "startTime": 132250,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 132250,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 154220,
+        "gmtCreate": 1776262477447,
+        "gmtModified": 1776262477447,
+        "nickName": "发言人 2",
+        "paragraph": "那行。那行，那我我发定位给你。",
+        "paragraphId": 1776262477448000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 150170,
+            "sentence": "那行。",
+            "startTime": 149330,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 154220,
+            "sentence": "那行，那我我发定位给你。",
+            "startTime": 151220,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 149330,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 160620,
+        "gmtCreate": 1776262477457,
+        "gmtModified": 1776262477457,
+        "nickName": "发言人 1",
+        "paragraph": "好好好，我也发我公司定位给你好不好？好好，OK，谢谢，那就这样好，拜拜。",
+        "paragraphId": 1776262477458000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 156820,
+            "sentence": "好好好，我也发我公司定位给你好不好？",
+            "startTime": 154980,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          },
+          {
+            "endTime": 160620,
+            "sentence": "好好，OK，谢谢，那就这样好，拜拜。",
+            "startTime": 156900,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 154980,
+        "unionId": "yaBt1CX8FtQiE"
+      },
+      {
+        "endTime": 182040,
+        "gmtCreate": 1776262477468,
+        "gmtModified": 1776262477468,
+        "nickName": "发言人 1",
+        "paragraph": "嗯嗯。",
+        "paragraphId": 1776262477469000,
+        "recordId": 127911245,
+        "sentenceList": [
+          {
+            "endTime": 182040,
+            "sentence": "嗯嗯。",
+            "startTime": 180960,
+            "unionId": "yaBt1CX8FtQiE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 180960,
+        "unionId": "yaBt1CX8FtQiE"
+      }
+    ]
+  },
+  "success": true
+}

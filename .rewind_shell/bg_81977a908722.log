@@ -1,0 +1,24 @@
+听记列表
+
+Usage:
+  dws minutes list [flags]
+  dws minutes list [command]
+
+Available Commands:
+  all         查询我有权限访问的所有听记列表
+  mine        查询我创建的听记列表
+  shared      查询他人共享给我的听记列表
+
+Flags:
+  -h, --help   help for list
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws minutes list [command] --help" for more information about a command.

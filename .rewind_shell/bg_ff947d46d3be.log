@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "unknown subcommand \"list\" for \"dws aitable table\"\n  available: create, delete, get, update\n  hint: dws aitable table --help"
+  }
+}

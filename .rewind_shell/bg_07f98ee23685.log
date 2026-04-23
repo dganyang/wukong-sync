@@ -1,0 +1,80 @@
+{
+  "data": {
+    "fields": [
+      {
+        "config": {
+          "options": [
+            {
+              "id": "gOOuB1gFIW",
+              "name": "需求调研"
+            },
+            {
+              "id": "giAcIbyztw",
+              "name": "UI设计"
+            },
+            {
+              "id": "0hMqoPncez",
+              "name": "开发中"
+            },
+            {
+              "id": "bz86ReOoRp",
+              "name": "测试中"
+            },
+            {
+              "id": "Ifx4wFvzfu",
+              "name": "已上线"
+            },
+            {
+              "id": "QU4bbrYXnV",
+              "name": "进行中"
+            },
+            {
+              "id": "H5ZfxWi05m",
+              "name": "需求沟通"
+            },
+            {
+              "id": "ibe5zUBm51",
+              "name": "需求确认"
+            }
+          ]
+        },
+        "fieldId": "GxhLVjv",
+        "fieldName": "当前阶段",
+        "type": "singleSelect"
+      },
+      {
+        "config": {
+          "options": [
+            {
+              "id": "zh98zFzxbn",
+              "name": "P0"
+            },
+            {
+              "id": "XUfnl0SPGl",
+              "name": "P1"
+            },
+            {
+              "id": "MRtEYiaLDg",
+              "name": "P2"
+            },
+            {
+              "id": "UyRtWwVHY5",
+              "name": "高"
+            },
+            {
+              "id": "H9hyqAauSP",
+              "name": "中"
+            }
+          ]
+        },
+        "fieldId": "gbx2ilg",
+        "fieldName": "优先级",
+        "type": "singleSelect"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 2 fields from table wsKdaJ0"
+}

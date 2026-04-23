@@ -1,0 +1,67 @@
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "e72aacf57a8196b201cb61cf2e84f6c2b3b3008176666efccdabd6e850c9d591",
+    "offset": 0,
+    "total": 8,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-10-09 14:56:12",
+        "memberCount": 3,
+        "openConversationId": "cid29JodQlhQasAnLeL0UdigA==",
+        "title": "广东乾润科技TB共创客户"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-11-26 09:09:51",
+        "memberCount": 1,
+        "openConversationId": "ciddeylMelLulDZoZs41efUPw==",
+        "title": "杨华客户服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-10 20:07:11",
+        "memberCount": 1,
+        "openConversationId": "cid7G3TeqeZIMMqQ/9yfFRcQA==",
+        "title": "刘万春客户服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-10 20:05:41",
+        "memberCount": 2,
+        "openConversationId": "cid1QFyNbCBtEUoMOsb5IMSuw==",
+        "title": "丁亚婷客户服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-10 20:00:54",
+        "memberCount": 2,
+        "openConversationId": "cideZ6SYUBC6nU/HdqFyvqqWA==",
+        "title": "邓光飞客户服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-10 19:58:28",
+        "memberCount": 1,
+        "openConversationId": "cidMQv+dwnXmn15q5Wc5UVy4g==",
+        "title": "董怡英客户服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-08 09:34:14",
+        "memberCount": 2,
+        "openConversationId": "cidw3r16sg6JI6ANnjCiv3XGw==",
+        "title": "沈奇汕客户服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2020-11-16 16:21:18",
+        "memberCount": 1,
+        "openConversationId": "cid13K7Zx5mGGorAsWPf0d0Ug==",
+        "title": "网络吸引大批精准客户"
+      }
+    ]
+  },
+  "success": true
+}

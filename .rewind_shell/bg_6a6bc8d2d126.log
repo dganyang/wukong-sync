@@ -1,0 +1,28 @@
+管理钉钉会话与群聊：创建群、搜索群、查看群成员、添加机器人到群、修改群名称、拉取会话消息、发送群消息、机器人消息与 Webhook。
+
+Usage:
+  dws chat [flags]
+  dws chat [command]
+
+Aliases:
+  chat, im
+
+Available Commands:
+  bot         机器人管理
+  group       群组管理
+  message     会话消息管理
+  search      根据名称搜索会话列表
+
+Flags:
+  -h, --help   help for chat
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws chat [command] --help" for more information about a command.

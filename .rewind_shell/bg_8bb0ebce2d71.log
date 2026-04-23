@@ -1,0 +1,72 @@
+{
+  "data": {
+    "fields": [
+      {
+        "config": {
+          "options": [
+            {
+              "id": "dC5ykiHurO",
+              "name": "生产工艺优化"
+            },
+            {
+              "id": "FoRD6ymoAB",
+              "name": "营销工作"
+            },
+            {
+              "id": "A2rVZNzHLT",
+              "name": "流程管理优化"
+            },
+            {
+              "id": "Td9PY9nQP0",
+              "name": "人事"
+            },
+            {
+              "id": "rR6LaBoCcY",
+              "name": "管理杂事"
+            }
+          ]
+        },
+        "fieldId": "8zrGOkD",
+        "fieldName": "大类",
+        "type": "singleSelect"
+      },
+      {
+        "config": {
+          "options": [
+            {
+              "id": "fsRUkARV2v",
+              "name": "待处理"
+            },
+            {
+              "id": "jTsCjhvyLk",
+              "name": "进行中"
+            },
+            {
+              "id": "0RNDBLMQLw",
+              "name": "已完成"
+            },
+            {
+              "id": "JJqQTNLYBe",
+              "name": "已延期"
+            }
+          ]
+        },
+        "fieldId": "L3D8Pbm",
+        "fieldName": "状态",
+        "type": "singleSelect"
+      },
+      {
+        "config": {
+          "formatter": "YYYY-MM-DD"
+        },
+        "fieldId": "OE3CiXF",
+        "fieldName": "截止时间",
+        "type": "date"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 3 fields from table xy7M4Z8"
+}

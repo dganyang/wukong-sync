@@ -1,0 +1,30 @@
+{
+  "data": {
+    "bases": [
+      {
+        "baseId": "YMyQA2dXW7prRBm7fMnLGyP4VzlwrZgb",
+        "baseName": "公司事项总表-分类管理"
+      },
+      {
+        "baseId": "G1DKw2zgV2Myr6p7fBZqkqqDWB5r9YAn",
+        "baseName": "保时捷911 内饰升级项目管理系统"
+      },
+      {
+        "baseId": "NZQYprEoWoAbgB1GTqwdayzpJ1waOeDk",
+        "baseName": "公司事项总表"
+      },
+      {
+        "baseId": "vy20BglGWOZMN4o9TGwDZLLE8A7depqY",
+        "baseName": "claw私域团队"
+      },
+      {
+        "baseId": "YndMj49yWj0mKwRGiDrl3RpkJ3pmz5aA",
+        "baseName": "AI部署计划"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Listed 5 recent bases. URL rules: AI 表格访问地址: https://docs.dingtalk.com/i/nodes/{baseId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

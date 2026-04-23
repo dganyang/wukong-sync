@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "error": {
+    "code": "INVALID_RECORDS",
+    "message": "records must contain at least one writable record",
+    "retryable": false,
+    "type": "INPUT_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to create records because no valid writable records remain for table 8BwE5FZ. Skipped records with no writable cells after compatibility cleanup (1): 0. Ignored unknown field keys (6): fld8BwE5FZ0, fld8BwE5FZ2, fld8BwE5FZ1, fld8BwE5FZ4, fld8BwE5FZ3, fld8BwE5FZ5",
+  "trace_id": "2127d89817755703743827458e0a60"
+}

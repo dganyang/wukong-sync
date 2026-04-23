@@ -1,0 +1,33 @@
+=== COMMAND ===
+dws minutes list all --format json 2>&1 | python3 -c "
+import json, sys
+data = json.load(sys.stdin)
+items = data.get('result', {}).get('itemList', [])
+print(f'Total all items: {len(items)}')
+for item in items:
+    url = item.get('shareUrl', '')
+    if '3638373933' in url:
+        print('Found:', item.get('title', ''))
+        print('TranscriptId:', item.get('transcriptId', ''))
+        print('URL:', url)
+        break
+else:
+    print('Not found, searching for partial match...')
+    for item in items:
+        url = item.get('shareUrl', '')
+        print(f'URL: {url}')
+"
+=== STDOUT ===
+Total all items: 10
+Not found, searching for partial match...
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323533313931353838303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323532373738343631303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323532373931303136303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323532363937383631303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323532373137343132303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323532333730323935303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323436363834363439303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323435363333363731303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323434323033353934303330355f32343636323332315f35
+URL: https://shanji.dingtalk.com/app/transcribes/7632756964323434323836303438303330355f32343636323332315f35
+=== STDERR ===

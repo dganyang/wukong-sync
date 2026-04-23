@@ -1,0 +1,27 @@
+获取听记内容
+
+Usage:
+  dws minutes get [flags]
+  dws minutes get [command]
+
+Available Commands:
+  batch         批量查询听记详情
+  info          获取听记基础信息
+  keywords      获取听记关键字列表
+  summary       获取听记 AI 摘要
+  todos         获取听记中提取的待办事项
+  transcription 获取听记语音转写原文
+
+Flags:
+  -h, --help   help for get
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws minutes get [command] --help" for more information about a command.

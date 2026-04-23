@@ -1,0 +1,234 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "items": [
+      {
+        "createTime": 1772251401000,
+        "dentryId": "212272805015",
+        "fileId": "G1DKw2zgV2moMD46IB5X9Z40WB5r9YAn",
+        "modifyTime": 1772251403000,
+        "name": "短视频",
+        "path": "/短视频",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1740749145000,
+        "dentryId": "171100580606",
+        "fileId": "YQBnd5ExVENlD30BfEkymmQwJyeZqMmz",
+        "modifyTime": 1740749145000,
+        "name": "员工左宏吴的文件",
+        "path": "/员工左宏吴的文件",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1729477408000,
+        "dentryId": "157088491511",
+        "fileId": "m9bN7RYPWd2qZ0RYimqgg0jwJZd1wyK0",
+        "modifyTime": 1729477408000,
+        "name": "员工曹一彪的文件",
+        "path": "/员工曹一彪的文件",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1713400461000,
+        "dentryId": "137279694861",
+        "fileId": "jb9Y4gmKWrOp5K4qi373oQ1vVGXn6lpz",
+        "modifyTime": 1713400461000,
+        "name": "员工汪修超的文件",
+        "path": "/员工汪修超的文件",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1678172696000,
+        "dentryId": "98320440838",
+        "fileId": "dpYLaezmVNnqzB5KT7aojXm4VrMqPxX6",
+        "modifyTime": 1678172696000,
+        "name": "员工刘文彬的文件",
+        "path": "/员工刘文彬的文件",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1676544360000,
+        "dentryId": "96620019259",
+        "fileId": "e5vdDPq4wYa8addAQnmkJj7nbm10NkB9",
+        "modifyTime": 1676544360000,
+        "name": "员工刘万春的文件",
+        "path": "/员工刘万春的文件",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1667570216000,
+        "dentryId": "72808567900",
+        "fileId": "Obva6QBXJwDm5gMqsYrqqOzN8n4qY5Pr",
+        "modifyTime": 1667570216000,
+        "name": "热点文档",
+        "path": "/热点文档",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1638492450000,
+        "dentryId": "47737555226",
+        "fileId": "14lgGw3P8v9a5DgqfOdYqmEbJ5daZ90D",
+        "modifyTime": 1667570156000,
+        "name": "员工陈建明的文件",
+        "path": "/员工陈建明的文件",
+        "status": "NORMAL",
+        "type": "FOLDER"
+      },
+      {
+        "createTime": 1622274661000,
+        "dentryId": "35820057596",
+        "extension": "axls",
+        "fileId": "MNDoBb60VLalpqPBhbM9ZoZbJlemrZQ3",
+        "fileSize": 185207,
+        "modifyTime": 1622708278000,
+        "name": "模具项目跟进表.axls",
+        "path": "/模具项目跟进表.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622270855000,
+        "dentryId": "35817361861",
+        "extension": "adoc",
+        "fileId": "a9E05BDRVQ0lm4K9fRgK0EjBW63zgkYA",
+        "fileSize": 159580,
+        "modifyTime": 1622707676000,
+        "name": "待办工作清单.adoc",
+        "path": "/待办工作清单.adoc",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622274328000,
+        "dentryId": "35819840139",
+        "extension": "axls",
+        "fileId": "NZQYprEoWo3NAlqBFkOGd06LW1waOeDk",
+        "fileSize": 57522,
+        "modifyTime": 1622274445000,
+        "name": "OKR目标管理进度表-副本.axls",
+        "path": "/OKR目标管理进度表-副本.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622273808000,
+        "dentryId": "35819466912",
+        "extension": "axls",
+        "fileId": "kDnRL6jAJMmq2lwBIlvzqbARJyMoPYe1",
+        "fileSize": 44301,
+        "modifyTime": 1622273808000,
+        "name": "研发需求的进度管理.axls",
+        "path": "/研发需求的进度管��.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622273780000,
+        "dentryId": "35819382221",
+        "extension": "axls",
+        "fileId": "ZgpG2NdyVXK6vNjXS6k1GnNAWMwvDqPk",
+        "fileSize": 49587,
+        "modifyTime": 1622273780000,
+        "name": "工作计划表（研发）.axls",
+        "path": "/工作计划表（研发）.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622273530000,
+        "dentryId": "35819235198",
+        "extension": "axls",
+        "fileId": "ydxXB52LJqxX5EKqSkRepABYVqjMp697",
+        "fileSize": 157530,
+        "modifyTime": 1622273659000,
+        "name": "任务进度管理.axls",
+        "path": "/任务进度管理.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622273554000,
+        "dentryId": "35819240655",
+        "extension": "axls",
+        "fileId": "YQBnd5ExVENlD30BfovLAkzlJyeZqMmz",
+        "fileSize": 56429,
+        "modifyTime": 1622273554000,
+        "name": "项目管理(1).axls",
+        "path": "/项目管理(1).axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622273494000,
+        "dentryId": "35819225472",
+        "extension": "axls",
+        "fileId": "AR4GpnMqJzjRrNkes34BD0wBJKe0xjE3",
+        "fileSize": 0,
+        "modifyTime": 1622273494000,
+        "name": "无标题表格(1).axls",
+        "path": "/无标题表格(1).axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622273442000,
+        "dentryId": "35819175223",
+        "extension": "axls",
+        "fileId": "o14dA3GK8gaKn3YxhN1GrLNaV9ekBD76",
+        "fileSize": 44631,
+        "modifyTime": 1622273466000,
+        "name": "敏捷开发迭代管理-副本.axls",
+        "path": "/敏捷开发迭代管理-副本.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622273213000,
+        "dentryId": "35818928999",
+        "extension": "axls",
+        "fileId": "R1zknDm0WRbqnv4DsY3lRoo5WBQEx5rG",
+        "fileSize": 112858,
+        "modifyTime": 1622273362000,
+        "name": "项目管理.axls",
+        "path": "/项目管理.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622271215000,
+        "dentryId": "35816846984",
+        "extension": "axls",
+        "fileId": "YMyQA2dXW7blpkMBsBNglvvk8zlwrZgb",
+        "fileSize": 0,
+        "modifyTime": 1622271215000,
+        "name": "无标题表格.axls",
+        "path": "/无标题表格.axls",
+        "status": "NORMAL",
+        "type": "FILE"
+      },
+      {
+        "createTime": 1622270384000,
+        "dentryId": "35816966091",
+        "extension": "adoc",
+        "fileId": "14lgGw3P8v9a5DgqfEXmy43RJ5daZ90D",
+        "fileSize": 59640,
+        "modifyTime": 1622270632000,
+        "name": "会议纪要.adoc",
+        "path": "/会议纪要.adoc",
+        "status": "NORMAL",
+        "type": "FILE"
+      }
+    ]
+  },
+  "success": true
+}

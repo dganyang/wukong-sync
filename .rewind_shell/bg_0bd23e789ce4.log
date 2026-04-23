@@ -1,0 +1,27 @@
+获取指定听记的完整语音转写原文。
+每条记录包含：发言人信息、转写文本、对应时间戳。
+
+--direction:
+  0 = 正序（时间递增，默认）
+  1 = 倒序（时间递减）
+
+Usage:
+  dws minutes get transcription [flags]
+
+Examples:
+  dws minutes get transcription --id <taskUuid>
+  dws minutes get transcription --id <taskUuid> --direction 1
+
+Flags:
+      --direction string   排序方向: 0=正序, 1=倒序 (默认 0) (default "0")
+  -h, --help               help for transcription
+      --id string          听记 taskUuid (必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

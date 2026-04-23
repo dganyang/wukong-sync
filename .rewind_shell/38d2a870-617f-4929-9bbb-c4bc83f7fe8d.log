@@ -1,0 +1,32 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace && python3 -c "
+import subprocess
+import json
+
+# 创建AI表格
+result = subprocess.run(
+    ['dws', 'aitable', 'base', 'create', '--name', '公司事项总表-分类管理', '--format', 'json'],
+    capture_output=True,
+    text=True,
+    cwd='/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace'
+)
+
+print('STDOUT:', result.stdout)
+print('STDERR:', result.stderr)
+print('Return code:', result.returncode)
+"
+=== STDOUT ===
+STDOUT: {
+  "data": {
+    "baseId": "YMyQA2dXW7prRBm7fMnLGyP4VzlwrZgb",
+    "baseName": "公司事项总表-分类管理"
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Created base '公司事项总表-分类管理' (id=YMyQA2dXW7prRBm7fMnLGyP4VzlwrZgb). URL rules: AI 表格访问地址: https://docs.dingtalk.com/i/nodes/{baseId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}
+
+STDERR: 
+Return code: 0
+=== STDERR ===

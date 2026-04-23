@@ -1,0 +1,67 @@
+=== COMMAND ===
+cd /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace && python3 -c "
+import subprocess
+import json
+
+base_id = 'YMyQA2dXW7prRBm7fMnLGyP4VzlwrZgb'
+
+# 先获取默认表的tableId
+result = subprocess.run(
+    ['dws', 'aitable', 'table', 'list', '--base-id', base_id, '--format', 'json'],
+    capture_output=True,
+    text=True,
+    cwd='/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace'
+)
+
+data = json.loads(result.stdout)
+print('Tables:', json.dumps(data, indent=2, ensure_ascii=False))
+
+if data.get('data') and len(data['data']) > 0:
+    table_id = data['data'][0]['tableId']
+    print(f'\nUsing table_id: {table_id}')
+    
+    # 定义要创建的字段
+    fields = [
+        {'name': '事项标题', 'type': 'text'},
+        {'name': '事项描述', 'type': 'textarea'},
+        {'name': '大类', 'type': 'singleSelect', 'options': ['生产工艺优化', '营销工作', '流程管理优化', '人事', '管理杂事']},
+        {'name': '小类', 'type': 'text'},
+        {'name': '优先级', 'type': 'singleSelect', 'options': ['高', '中', '低']},
+        {'name': '状态', 'type': 'singleSelect', 'options': ['待处理', '进行中', '已完成', '已取消']},
+        {'name': '负责人', 'type': 'text'},
+        {'name': '截止时间', 'type': 'date'},
+        {'name': '来源听记', 'type': 'text'},
+        {'name': '创建时间', 'type': 'date'}
+    ]
+    
+    for field in fields:
+        cmd = ['dws', 'aitable', 'field', 'create', '--table-id', table_id]
+        if field['type'] == 'singleSelect':
+            cmd.extend(['--type', field['type'], '--name', field['name']])
+            for opt in field['options']:
+                cmd.extend(['--option', opt])
+        else:
+            cmd.extend(['--type', field['type'], '--name', field['name']])
+        cmd.append('--format')
+        cmd.append('json')
+        
+        result = subprocess.run(cmd, capture_output=True, text=True, cwd='/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace')
+        print(f\"Field '{field['name']}': {result.returncode}\")
+        if result.stderr:
+            print(f\"  Error: {result.stderr}\")
+else:
+    print('No tables found')
+"
+=== STDOUT ===
+=== STDERR ===
+Traceback (most recent call last):
+  File "<string>", line 15, in <module>
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

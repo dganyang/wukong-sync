@@ -1,0 +1,5 @@
+=== COMMAND ===
+[450 chars: dws aitable table create --base-id N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3 --table-name "内部研发项目表" --fields '[{"fieldName":"项目名称","type":"text"},{"fieldName":"项目负责人","type":"user"},{"fieldName":"当前阶段","type":"singleSelect","config":{"options":[{"name":"需求调研"},{"name":"UI设计"},{"name":"开发中"},{"name":"测试中"},{"name":"已上线"}]}},{"fieldName":"预计上线日","type":"date"},{"fieldName":"优先级","type":"singleSelect","config":{"options":[{"name":"P0"},{"name":"P1"},{"name":"P2"}]}},{"fieldName":"关键备注","type":"text"}]' --format json]
+=== STDOUT ===
+=== STDERR ===
+sandbox-exec: execvp() of '[450' failed: No such file or directory

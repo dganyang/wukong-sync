@@ -1,0 +1,51 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"联系先锋品牌负责人并安排视频沟通\"}",
+      "{\"mark\":[],\"value\":\"确认行车记录仪四路录像功能需求并与客户沟通\"}",
+      "{\"mark\":[],\"value\":\"提供摄像头产品照片给客户参考\"}",
+      "{\"mark\":[],\"value\":\"查询深圳消费电子展的具体信息并反馈\"}",
+      "{\"mark\":[],\"value\":\"核实行车记录仪出厂价格并告知客户\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 794410,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774928673078996",
+        "title": "联系先锋品牌负责人并安排视频沟通"
+      },
+      {
+        "createdTime": 428610,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774928673078998",
+        "title": "提供摄像头产品照片给客户参考"
+      },
+      {
+        "createdTime": 359870,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774928673079000",
+        "title": "核实行车记录仪出厂价格并告知客户"
+      },
+      {
+        "createdTime": 244430,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774928673078999",
+        "title": "查询深圳消费电子展的具体信息并反馈"
+      },
+      {
+        "createdTime": 63570,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1774928673078997",
+        "title": "确认行车记录仪四路录像功能需求并与客户沟通"
+      }
+    ]
+  },
+  "success": true
+}

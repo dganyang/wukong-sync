@@ -1,0 +1,10 @@
+{
+  "errorCode": 0,
+  "errorMessage": "ok",
+  "result": {
+    "flowControlledStaffIdList": [],
+    "invalidStaffIdList": [],
+    "processQueryKey": "WNF2HDzPVpynyamp8OcN2wY9nk7RjpeDnfQOYphXNjg="
+  },
+  "success": true
+}

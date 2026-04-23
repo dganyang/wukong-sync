@@ -1,0 +1,553 @@
+=== COMMAND ===
+dws chat message list --group "cidEhOGiVQjFQqFsuJv7bmKpg==" --time "2025-01-01 00:00:00" --forward=false --limit 100 --format json
+=== STDOUT ===
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "hasMore": true,
+    "messages": [
+      {
+        "content": "![图片](@lQLPKHUEPpun2lnNAp7NA6ywADKVjXRKoIUHWEPL55xmAA)",
+        "createTime": "2024-12-31 10:40:37",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 海狮中网20套(1)(1)(1).xls",
+        "createTime": "2024-12-30 16:44:56",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@许洋(许洋) @左宏吴(左宏吴) ",
+        "createTime": "2024-12-27 11:06:46",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "灯罩要提供原厂件，复膜件不能用",
+        "createTime": "2024-12-27 11:06:37",
+        "quotedMessage": {
+          "content": "![图片](@lQLPJwDVlDkHkAnNAf_NBnOwuUrQlqkfD94HUyM_2BPuAA)",
+          "createTime": "2024-12-27 11:06:00",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 20套宾利车灯(1).xls",
+        "createTime": "2024-12-27 11:06:14",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwDVlDkHkAnNAf_NBnOwuUrQlqkfD94HUyM_2BPuAA)",
+        "createTime": "2024-12-27 11:06:00",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@许洋(许洋) ",
+        "createTime": "2024-12-25 10:55:23",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 20套宾利车灯.xls",
+        "createTime": "2024-12-25 10:55:11",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 侧墙扶手+通舱无雨伞.xls",
+        "createTime": "2024-12-24 17:53:07",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 宝马7系 -乾润报价单.xls",
+        "createTime": "2024-12-24 17:50:17",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "宝马七系 20套报价",
+        "createTime": "2024-12-24 17:50:03",
+        "quotedMessage": {
+          "content": "![图片](@lQLPJwZzfZDTXGnNAprNBbiwe8p6Be91hEwHT6LZcvsKAA)",
+          "createTime": "2024-12-24 17:49:34",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwZzfZDTXGnNAprNBbiwe8p6Be91hEwHT6LZcvsKAA)",
+        "createTime": "2024-12-24 17:49:34",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@左宏吴(左宏吴) ",
+        "createTime": "2024-12-24 17:31:36",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJyGYB54nnYnNAmzNA6SwrDwyILKmAsEHT563BpbPAA)",
+        "createTime": "2024-12-24 17:31:31",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwpbBoeX3jXNAdvNBBOwld4QKFTT5c4HRjifohGsAA)",
+        "createTime": "2024-12-17 10:19:08",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 164仪表30套报价清单.xlsx",
+        "createTime": "2024-12-17 10:05:56",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润报价单-164 门板 30套报价(1).xls",
+        "createTime": "2024-12-17 09:34:02",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKde4MhEwzy3NArPNA4KwOb8ankChmgAHRQV1yEn3AA)",
+        "createTime": "2024-12-16 11:57:07",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwI4SE1zTH3NApTNBBWwwG9QHauqLPIHRPh8efXfAA)",
+        "createTime": "2024-12-16 11:00:26",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润报价单(2).xls",
+        "createTime": "2024-12-12 08:44:09",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "富安门板报价清单@林伟峰(林伟峰) ",
+        "createTime": "2024-12-11 17:04:09",
+        "quotedMessage": {
+          "content": "[文件] 门板需求清单.xls",
+          "createTime": "2024-12-11 17:03:46",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 门板需求清单.xls",
+        "createTime": "2024-12-11 17:03:46",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润报价单(1).xls",
+        "createTime": "2024-12-11 17:03:22",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwsjHTSVRXHNAavNAtGwpGuC8f4ge-8HPZbVq5NgAA)",
+        "createTime": "2024-12-10 17:24:25",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxpf79ef1XnNAp_NA2ewmx4-XmzSNtUHOa5adLEcAA)",
+        "createTime": "2024-12-07 16:33:15",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwzXq9PVQXnNAqDNA1uwtsGKZFzJgnEHOa5WzPVjAA)",
+        "createTime": "2024-12-07 16:33:11",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "164   30套门板报价清单@许洋(许洋) @左宏吴(左宏吴) ",
+        "createTime": "2024-12-07 16:28:48",
+        "quotedMessage": {
+          "content": "[文件] 乾润报价单-164 门板 30套报价.xls",
+          "createTime": "2024-12-07 16:28:11",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润报价单-164 门板 30套报价.xls",
+        "createTime": "2024-12-07 16:28:11",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwFV0Ysks9HNAn3NA5KwQEKmPrV7lXMHOFBLhDoLAA)",
+        "createTime": "2024-12-06 15:03:50",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxTM8H9ytvHNAg_NAx2wwOXF5Y7mZKoHOAOObZnNAA)",
+        "createTime": "2024-12-06 09:28:33",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "中央扶手20.30套报价@左宏吴(左宏吴) ",
+        "createTime": "2024-12-05 14:25:11",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润报价单-中央扶手20套.xls",
+        "createTime": "2024-12-05 14:24:53",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "老金",
+        "createTime": "2024-12-04 17:17:34",
+        "quotedMessage": {
+          "content": "![图片](@lQLPKeGOlivvlenNAtPNBY-wRQWDB2_NoeoHNdu0mjISAA)",
+          "createTime": "2024-12-04 17:17:29",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKeGOlivvlenNAtPNBY-wRQWDB2_NoeoHNdu0mjISAA)",
+        "createTime": "2024-12-04 17:17:29",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@左宏吴(左宏吴)![图片](@lQLPKGewuutLVOnNAd3NAxGwNi0NctvXBt8HNdsOj6BxAA)",
+        "createTime": "2024-12-04 17:14:39",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "问界",
+        "createTime": "2024-12-04 10:40:25",
+        "quotedMessage": {
+          "content": "![图片](@lQLPJxliMAzTTCHNAkbNBASwiZTq-P2J8GcHNYDJLsUJAA)",
+          "createTime": "2024-12-04 10:40:14",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxliMAzTTCHNAkbNBASwiZTq-P2J8GcHNYDJLsUJAA)",
+        "createTime": "2024-12-04 10:40:14",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKeNWPhvtZY3NAafNAyewm3pyLFDy29oHL16tbw41AA)",
+        "createTime": "2024-11-29 16:20:20",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 崔总 乾润.xls",
+        "createTime": "2024-11-29 16:20:00",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJx3lPuTG1-3NAqvNA46wHiTooGeJxh0HL1peGphUAA)",
+        "createTime": "2024-11-29 16:01:30",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKdd5cLhGlm3NAkrNA1Sw3EFojhP_-yMHL1pZKss8AA)",
+        "createTime": "2024-11-29 16:01:25",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxv6Hm0MhXXNAf3NBcKwVo-Z12HklqIHLgfKRs92AA)",
+        "createTime": "2024-11-28 15:22:14",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@左宏吴(左宏吴) ",
+        "createTime": "2024-11-27 17:44:02",
+        "emotionReplyList": [
+          {
+            "emoji": "OK",
+            "replyUsers": [
+              "左宏吴"
+            ]
+          }
+        ],
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJx2ASq5rY8XNAojNA_KwEMVV90Sjuu8HLN6lhisLAA)",
+        "createTime": "2024-11-27 17:44:00",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润报价单-盛唐.xls",
+        "createTime": "2024-11-26 18:03:31",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@左宏吴(左宏吴) ",
+        "createTime": "2024-11-25 12:05:04",
+        "emotionReplyList": [
+          {
+            "emoji": "OK",
+            "replyUsers": [
+              "左宏吴"
+            ]
+          }
+        ],
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润报价单.xls",
+        "createTime": "2024-11-25 12:04:56",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwXXDqWaO7XNAlzNBamwHOgcLD56b7QHKfht6g3qAA)",
+        "createTime": "2024-11-25 11:41:12",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKefRHbc9nY3NAlXNA3mwOHMEBXDZwCMHJfdJepAZAA)",
+        "createTime": "2024-11-22 09:02:18",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKIJXwi9xWU3NAr_NBBmwqW9YIigSHTMHJfYT0lnqAA)",
+        "createTime": "2024-11-22 08:57:01",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKHvhY0WHuH_NAs7NBFiwCN7sf7YXn7EGvgGl1Qf0AA)",
+        "createTime": "2024-11-22 08:51:29",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxOp5qVX_QXNAfzNBDmwigZ0tu8EMsIHJQEkSAkPAA)",
+        "createTime": "2024-11-21 15:06:51",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 5件套报价.xls",
+        "createTime": "2024-11-21 14:56:41",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@左宏吴(左宏吴) ",
+        "createTime": "2024-11-21 14:21:56",
+        "emotionReplyList": [
+          {
+            "emoji": "OK",
+            "replyUsers": [
+              "左宏吴"
+            ]
+          }
+        ],
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKH92KJnV4gXNAkLNA0SwTyNnHyHguRsHJPbY1QQ0AA)",
+        "createTime": "2024-11-21 14:21:54",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "这个按照50套报价 素材抛光",
+        "createTime": "2024-11-21 11:58:17",
+        "sender": "许洋"
+      },
+      {
+        "content": "![图片](@lQLPJx_ikEExqFXNAWbNAs2w6u-cYTvDbVQHJNXWGjk2AA)",
+        "createTime": "2024-11-21 11:57:39",
+        "sender": "许洋"
+      },
+      {
+        "content": "![图片](@lQDPJwG48_KQVTHNBDjNB3-wzsV8f4tklRwHIPFgP84FAA)",
+        "createTime": "2024-11-18 11:24:03",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJw5wCOLnezHNAR_NAhiwhiXzgs-lkdwHIPFPMC0IAA)",
+        "createTime": "2024-11-18 11:23:46",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@林伟峰(林伟峰) ",
+        "createTime": "2024-11-18 10:39:27",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJv9GT53FYfnNAp_NA7CwnokT6_ztF5wHIOcmZN_AAA)",
+        "createTime": "2024-11-18 10:39:23",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@许洋(许洋) ",
+        "createTime": "2024-11-16 11:51:51",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwHTVBjBLeHNAl_NA0iw9uf_MazZHRAHHmSKBBLQAA)",
+        "createTime": "2024-11-16 11:51:46",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKcg546SBVEHNAQjNAWSw9TOahB-C5HgHHBfR2g_fAA)",
+        "createTime": "2024-11-14 16:59:37",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxJqqzCcLsHNAljNA42wIVzJoVS3u8sHHBey0RAdAA)",
+        "createTime": "2024-11-14 16:59:05",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "含税13%",
+        "createTime": "2024-11-14 16:58:55",
+        "quotedMessage": {
+          "content": "![图片](@lQLPJw6ECy9gI8HNAgHNAuewLK3JUU35HYwHHBeiBVqiAA)",
+          "createTime": "2024-11-14 16:58:47",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJw6ECy9gI8HNAgHNAuewLK3JUU35HYwHHBeiBVqiAA)",
+        "createTime": "2024-11-14 16:58:47",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@许洋(许洋) ",
+        "createTime": "2024-11-14 16:58:27",
+        "emotionReplyList": [
+          {
+            "emoji": "OK",
+            "replyUsers": [
+              "许洋"
+            ]
+          }
+        ],
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxCKdJPS88HNAgvNAziwOJ-fd1y81CEHHBeLSM-zAA)",
+        "createTime": "2024-11-14 16:58:24",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@林伟峰(林伟峰) ",
+        "createTime": "2024-11-13 15:58:04",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 三件套报价.xls",
+        "createTime": "2024-11-13 15:57:57",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润、报价单三件套.xls",
+        "createTime": "2024-11-12 14:33:58",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] KB241111073乾润报价单.xls",
+        "createTime": "2024-11-12 08:14:37",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 乾润、报价单M18(2).xls",
+        "createTime": "2024-11-11 14:14:13",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 海狮中网20套(1)(1).xls",
+        "createTime": "2024-11-09 17:56:43",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "@左宏吴(左宏吴) ",
+        "createTime": "2024-11-05 17:35:04",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQDPJwdhxz6ci63NBP_NBqqw2mUzhPDDBooHEImY-lyBAA)",
+        "createTime": "2024-11-05 17:34:56",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 马鞍报价单.xls",
+        "createTime": "2024-11-05 17:34:44",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJx5TS3s_Is3NAlPNA6-wAsTkhpjITMcHEIaw6R1OAA)",
+        "createTime": "2024-11-05 17:22:15",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJw7nLZ-9w83NAm_NA9mw6EwGSoWoGiEHEH4jIr8GAA)",
+        "createTime": "2024-11-05 16:44:52",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 发光车标报价单.xls",
+        "createTime": "2024-11-04 11:13:21",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQDPKHEJnC69jOXNBqrNBP-wJ_q_kkFCNbwHCzaMscjbAA)",
+        "createTime": "2024-11-01 14:19:42",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 储物兜报价单.xls",
+        "createTime": "2024-11-01 14:19:31",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 海狮报价清单.xls",
+        "createTime": "2024-10-31 19:16:27",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJwh4FUX3aB3NAvvNBGSwnK1aFUgn3BEHCgu8rQVoAA)",
+        "createTime": "2024-10-31 16:34:10",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "[文件] 轮眉报价单.xls",
+        "createTime": "2024-10-31 16:33:48",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "包边会有不均匀现象",
+        "createTime": "2024-10-31 14:51:07",
+        "quotedMessage": {
+          "content": "![图片](@lQLPJxP7wZiiuY3NAjvNA7-wefyljbtpbvAHCfQVsfGFAA)",
+          "createTime": "2024-10-31 14:50:49",
+          "sender": "null"
+        },
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxP7wZiiuY3NAjvNA7-wefyljbtpbvAHCfQVsfGFAA)",
+        "createTime": "2024-10-31 14:50:49",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJxFSi060ei3NAhzNA-2w4wuJFcTGdA0HCfFuMILUAA)300套",
+        "createTime": "2024-10-31 14:39:14",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJws_TuAlZg3NAprNA6ywssnpPwDV6j0HCev4dw6uAA)",
+        "createTime": "2024-10-31 14:15:22",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJx7i_qke4W3NA7_NBBuwjzXliQe0_KEHCenT8S8AAA)",
+        "createTime": "2024-10-31 14:06:01",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPKc01ADUwMk3NAXrNBVCw-STQNO25Y4EHCebgvVE8AA)",
+        "createTime": "2024-10-31 13:53:08",
+        "sender": "丁亚婷"
+      },
+      {
+        "content": "![图片](@lQLPJyEHa5KUhH3NAs7NBD-wiaQCpJeVj8wHCc0JMX_HAA)",
+        "createTime": "2024-10-31 12:00:13",
+        "sender": "丁亚婷"
+      }
+    ],
+    "nextCursor": 1730345427900
+  },
+  "success": true
+}
+=== STDERR ===

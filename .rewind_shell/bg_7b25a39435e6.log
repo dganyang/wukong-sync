@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/generate_lin_weifeng_weekly_plan.py", line 195, in <module>
+    create_weekly_plan()
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/generate_lin_weifeng_weekly_plan.py", line 35, in create_weekly_plan
+    section1.font.color.rgb = RGBColor(255, 0, 0)
+    ^^^^^^^^^^^^^
+AttributeError: 'Paragraph' object has no attribute 'font'

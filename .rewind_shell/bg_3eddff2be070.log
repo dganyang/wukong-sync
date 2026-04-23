@@ -1,0 +1,21 @@
+获取由 AI 对听记转写原文进行结构化提炼生成的摘要，返回 Markdown 格式。
+内容涵盖会议主题、核心结论、关键讨论点等。
+
+Usage:
+  dws minutes get summary [flags]
+
+Examples:
+  dws minutes get summary --id <taskUuid>
+
+Flags:
+  -h, --help        help for summary
+      --id string   听记 taskUuid (必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

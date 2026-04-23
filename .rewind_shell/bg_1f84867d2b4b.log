@@ -1,0 +1,18 @@
+{
+  "result": {
+    "hasMore": false,
+    "nextCursor": "3a8c834dcce3ab5091c5b853bb971a66c8dc46ff7bf65c6efaf5f871267c72f8",
+    "offset": 0,
+    "total": 1,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2023-06-20 08:55:20",
+        "memberCount": 4,
+        "openConversationId": "cidEhOGiVQjFQqFsuJv7bmKpg==",
+        "title": "项目核价群"
+      }
+    ]
+  },
+  "success": true
+}

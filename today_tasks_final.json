@@ -1,0 +1,40 @@
+{
+  "query_date": "2026-04-07",
+  "all_tasks": [
+    {
+      "record_id": "aoqRi7N8Bb",
+      "date": "2026-04-07",
+      "task_name": "腾龙智冷-方成：皮纹样件寄样品",
+      "status": "待办",
+      "task_type": "客户跟进",
+      "priority": "高",
+      "note": "客户：广东腾龙智冷科技有限公司 方成 13418501704 fangcheng@cztl.cn 地址：肇庆市高新技术开发区科技大街2号",
+      "owner_ids": []
+    },
+    {
+      "record_id": "ircVu7Khmk",
+      "date": "2026-04-11",
+      "task_name": "钢模数据修改及模具厂技术对接",
+      "status": "",
+      "task_type": "",
+      "priority": "🔴紧急重要",
+      "note": "需重点关注钢模数据的精度，确保与原厂图纸一致；模具厂沟通需明确交期和试模时间。数据已经发给模具厂评估初步成本，但不是最终数据",
+      "owner_ids": [
+        "672660400436941641",
+        "manager7986"
+      ]
+    }
+  ],
+  "today_tasks": [
+    {
+      "record_id": "aoqRi7N8Bb",
+      "date": "2026-04-07",
+      "task_name": "腾龙智冷-方成：皮纹样件寄样品",
+      "status": "待办",
+      "task_type": "客户跟进",
+      "priority": "高",
+      "note": "客户：广东腾龙智冷科技有限公司 方成 13418501704 fangcheng@cztl.cn 地址：肇庆市高新技术开发区科技大街2号",
+      "owner_ids": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   110    0     0  100   110      0     91  0:00:01  0:00:01 --:--:--    91100   701  100   591  100   110    357     66  0:00:01  0:00:01 --:--:--   423100   701  100   591  100   110    357     66  0:00:01  0:00:01 --:--:--   423
+{"id":"062bb589584093fafe22f0356c9a3c5f","choices":[{"finish_reason":"length","index":0,"message":{"content":"<think>\nThe user says\n</think>\n","role":"assistant","name":"MiniMax AI","audio_content":""}}],"created":1776059017,"model":"MiniMax-M2.7","object":"chat.completion","usage":{"total_tokens":47,"total_characters":0,"prompt_tokens":42,"completion_tokens":5,"completion_tokens_details":{"reasoning_tokens":5}},"input_sensitive":false,"output_sensitive":false,"input_sensitive_type":0,"output_sensitive_type":0,"output_sensitive_int":0,"base_resp":{"status_code":0,"status_msg":""}}
+curl: (3) URL rejected: Malformed input to a URL function
+curl: (3) URL rejected: Malformed input to a URL function
+curl: (3) URL rejected: Malformed input to a URL function

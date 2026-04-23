@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"result\": {}, \"success\": false, \"dingOpenErrcode\": 300, \"errorMsg\": \"P_ParamsError\", \"trace_id\": \"2132f5ca17751763620644300e0a7c\"}"
+  }
+}

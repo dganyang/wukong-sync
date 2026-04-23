@@ -1,0 +1,21 @@
+查询指定听记中由系统提取的待办事项列表。
+每条记录包含：待办内容、待办唯一ID、参与人信息、待办时间。
+
+Usage:
+  dws minutes get todos [flags]
+
+Examples:
+  dws minutes get todos --id <taskUuid>
+
+Flags:
+  -h, --help        help for todos
+      --id string   听记 taskUuid (必填)
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

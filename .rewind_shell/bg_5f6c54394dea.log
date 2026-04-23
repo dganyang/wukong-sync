@@ -1,0 +1,43 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "todoDetailModel": {
+      "activities": [
+        {
+          "action": "task.create",
+          "activityId": "13013542513",
+          "creatorId": 24662321
+        }
+      ],
+      "attachments": [],
+      "bizTag": "teambition",
+      "createdTime": 1775798647573,
+      "creatorId": "24662321",
+      "detailUrl": {
+        "appUrl": "https://n.dingtalk.com/dingding/dd-todo/detail/index.html?dd_darkmode=true\u0026android_scroll=false\u0026dd_mini_app_id=5000000004746689\u0026dt_editor=true\u0026dd_full_screen=true\u0026showmenu=false\u0026dd_progress=false\u0026dd_amplify=false\u0026newPage=true\u0026at_iframe=1\u0026from=homePage\u0026taskId=52132264272\u0026bizTag=teambition#/detail",
+        "pcUrl": "https://n.dingtalk.com/dingding/dd-todo/detail/index.html?dd_darkmode=true\u0026android_scroll=false\u0026dd_mini_app_id=5000000004746689\u0026dt_editor=true\u0026dd_full_screen=true\u0026showmenu=false\u0026dd_progress=false\u0026dd_amplify=false\u0026newPage=true\u0026at_iframe=1\u0026from=homePage\u0026taskId=52132264272\u0026bizTag=teambition#/detail"
+      },
+      "dueTime": 1775811600000,
+      "executorIds": [
+        "24662321"
+      ],
+      "finishTime": 0,
+      "isDone": false,
+      "modifiedTime": 1775798647632,
+      "modifierId": "24662321",
+      "orgId": 90488011,
+      "participantIds": [
+        "24662321"
+      ],
+      "priority": 40,
+      "source": "teambition",
+      "subject": "成都盈卡样品物流跟进（宋总样品到货状态）",
+      "taskId": "52132264272",
+      "tenantId": "24662321",
+      "tenantType": "user"
+    }
+  },
+  "success": true
+}

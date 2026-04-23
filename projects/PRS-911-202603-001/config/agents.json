@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "description": "保时捷911项目 - 悟空分身配置",
+  
+  "redis": {
+    "host": "r-bp1u4epuxmni1ydb8upd.redis.rds.aliyuncs.com",
+    "port": 6379,
+    "username": "r-bp1u4epuxmni1ydb8u",
+    "password": "Gnayux38391458",
+    "db": 0
+  },
+  
+  "agents": {
+    "wukong": {
+      "name": "悟空",
+      "role": "项目管理 / 保时捷911项目助理",
+      "platform": "dingtalk",
+      "workDir": "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/projects/PRS-911-202603-001",
+      "memory": {
+        "local": "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/projects/PRS-911-202603-001/.memory-wukong",
+        "redisKeyPrefix": "agent_wukong_",
+        "syncMode": "daily_sync",
+        "syncTime": "09:00"
+      },
+      "projectManagement": {
+        "currentProject": "PRS-911-202603-001",
+        "responsibilities": [
+          "项目进度跟踪",
+          "任务分配与跟进",
+          "风险预警",
+          "团队协调",
+          "日报周报生成"
+        ]
+      },
+      "sharedKnowledge": {
+        "read": ["project_status", "task_updates", "shared_knowledge", "knowledge_base", "market_strategy", "customer_feedback"],
+        "write": ["project_status", "task_updates", "risk_alerts", "shared_knowledge", "daily_status"]
+      },
+      "dingtalk": {
+        "enabled": true,
+        "webhook": "https://oapi.dingtalk.com/robot/send?access_token=YOUR_TOKEN_HERE",
+        "secret": "YOUR_SECRET_HERE",
+        "corpId": "ding26xxxx"
+      }
+    }
+  },
+  
+  "sharedTopics": {
+    "shared_knowledge": {
+      "description": "共享知识库 - 全员可读写",
+      "writer": "all",
+      "reader": "all"
+    },
+    "industry_news": {
+      "description": "行业资讯 - 庞统维护，全员可见",
+      "writer": "pangtong",
+      "reader": "all"
+    },
+    "market_strategy": {
+      "description": "市场策略 - 诸葛孔明维护，全员可见",
+      "writer": "zhuge",
+      "reader": "all"
+    },
+    "customer_feedback": {
+      "description": "客户反馈 - 诸葛孔明维护，全员可见",
+      "writer": "zhuge",
+      "reader": "all"
+    },
+    "project_status": {
+      "description": "项目状态 - 悟空维护，全员可见",
+      "writer": "wukong",
+      "reader": "all"
+    },
+    "task_updates": {
+      "description": "任务更新 - 悟空维护，全员可见",
+      "writer": "wukong",
+      "reader": "all"
+    },
+    "risk_alerts": {
+      "description": "风险预警 - 悟空维护，全员可见",
+      "writer": "wukong",
+      "reader": "all"
+    },
+    "daily_status": {
+      "description": "每日状态 - 各 Agent 维护自己的日报",
+      "writer": "all",
+      "reader": "all"
+    }
+  }
+}

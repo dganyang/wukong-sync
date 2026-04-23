@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "error": {
+    "code": "CREATE_RECORDS_ERROR",
+    "message": "userId cannot be converted to uid",
+    "retryable": true,
+    "type": "SYSTEM_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to create records",
+  "trace_id": "2106d98117757086182471098e0a6f"
+}

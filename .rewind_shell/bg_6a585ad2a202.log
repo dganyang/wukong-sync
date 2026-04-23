@@ -1,0 +1,11 @@
+{
+  "data": {
+    "baseId": "NZQYprEoWoAbgB1GTqwdayzpJ1waOeDk",
+    "tableId": "JcmCLyS",
+    "tableName": "待办事项"
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "create_table succeeded.\ntable_name: requested=待办事项, actual=待办事项, auto_renamed=false\nfields: requested_total=6, created_now=6, deferred_for_create_fields=0, default_primary_injected=false\ncreate_fields_follow_up: required=false, deferred_fields=(none), fallback_append_used=false\ncurrent_tables: 待办事项\ncurrent_fields: (not included for this request). URL rules: AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

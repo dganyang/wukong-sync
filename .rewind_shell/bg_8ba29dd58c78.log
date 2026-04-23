@@ -1,0 +1,176 @@
+{
+  "data": {
+    "tables": [
+      {
+        "fields": [
+          {
+            "fieldId": "X1vW3fU",
+            "fieldName": "日期",
+            "type": "date"
+          },
+          {
+            "fieldId": "pf3uvvg",
+            "fieldName": "所属周",
+            "type": "text"
+          },
+          {
+            "fieldId": "4yk9yyC",
+            "fieldName": "今日目标",
+            "type": "text"
+          },
+          {
+            "fieldId": "pU7CCof",
+            "fieldName": "实际完成",
+            "type": "text"
+          },
+          {
+            "fieldId": "pUhRAgC",
+            "fieldName": "完成状态",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "99ggwVT",
+            "fieldName": "阻碍问题",
+            "type": "text"
+          },
+          {
+            "fieldId": "BB7ycmp",
+            "fieldName": "明日计划",
+            "type": "text"
+          },
+          {
+            "fieldId": "WUZ0UGM",
+            "fieldName": "任务类型",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "1oCq9Vd",
+            "fieldName": "优先级",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "w0JXBqR",
+            "fieldName": "预计耗时",
+            "type": "number"
+          },
+          {
+            "fieldId": "qTpSBGn",
+            "fieldName": "实际耗时",
+            "type": "number"
+          },
+          {
+            "fieldId": "z7vDlFl",
+            "fieldName": "负责人",
+            "type": "user"
+          },
+          {
+            "fieldId": "HXeR2ae",
+            "fieldName": "关联周计划",
+            "type": "text"
+          },
+          {
+            "fieldId": "KVMmGS9",
+            "fieldName": "备注",
+            "type": "text"
+          }
+        ],
+        "tableId": "8cqzyyi",
+        "tableName": "每日任务表",
+        "views": [
+          {
+            "type": "Grid",
+            "viewId": "xYZmnIN",
+            "viewName": "表格视图"
+          }
+        ]
+      },
+      {
+        "fields": [
+          {
+            "fieldId": "G3ysbxF",
+            "fieldName": "周次",
+            "type": "text"
+          },
+          {
+            "fieldId": "RKUOgOT",
+            "fieldName": "所属月份",
+            "type": "text"
+          },
+          {
+            "fieldId": "Pk6aNbZ",
+            "fieldName": "周目标金额",
+            "type": "number"
+          },
+          {
+            "fieldId": "eSyKLNh",
+            "fieldName": "周实际完成",
+            "type": "number"
+          },
+          {
+            "fieldId": "IVTDPA9",
+            "fieldName": "周完成率",
+            "type": "number"
+          },
+          {
+            "fieldId": "MhGzPSY",
+            "fieldName": "关键任务",
+            "type": "text"
+          },
+          {
+            "fieldId": "4r8zCCt",
+            "fieldName": "协同需求",
+            "type": "text"
+          },
+          {
+            "fieldId": "NXP2Oj5",
+            "fieldName": "风险预警",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "Eevu4Vl",
+            "fieldName": "负责人",
+            "type": "user"
+          },
+          {
+            "fieldId": "uoqn1io",
+            "fieldName": "团队成员",
+            "type": "user"
+          },
+          {
+            "fieldId": "gg5JPPd",
+            "fieldName": "状态",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "56Gx8Fj",
+            "fieldName": "开始日期",
+            "type": "date"
+          },
+          {
+            "fieldId": "OdfJwWl",
+            "fieldName": "结束日期",
+            "type": "date"
+          },
+          {
+            "fieldId": "2aGDUTP",
+            "fieldName": "周总结",
+            "type": "text"
+          }
+        ],
+        "tableId": "q7gvb0M",
+        "tableName": "周计划表",
+        "views": [
+          {
+            "type": "Grid",
+            "viewId": "kzwgrHV",
+            "viewName": "表格视图"
+          }
+        ]
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 2 tables from base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3. URL rules: AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}; AI 表格视图访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}%26viewId%3D{viewId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

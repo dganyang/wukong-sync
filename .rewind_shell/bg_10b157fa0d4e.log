@@ -1,0 +1,75 @@
+{
+  "data": {
+    "nextCursor": "ircVu7Khmk",
+    "records": [
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "AI客户电话系统对接-完成找客户目标",
+          "KVMmGS9": "参与人：许洋、玲姐 | 关联项目：AI客户电话系统对接 | 本周完成",
+          "WUZ0UGM": {
+            "id": "S1BdPjb6sB",
+            "name": "内部研发"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "w0JXBqR": "8"
+        },
+        "recordId": "CziRReiTug"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "腾龙智冷-方成：皮纹样件寄样品",
+          "KVMmGS9": "客户：广东腾龙智冷科技有限公司 方成 13418501704 fangcheng@cztl.cn 地址：肇庆市高新技术开发区科技大街2号",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "HkjtaFBloM",
+            "name": "待办"
+          }
+        },
+        "recordId": "aoqRi7N8Bb"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "W21kU8OrVV",
+            "name": "🔴紧急重要"
+          },
+          "4yk9yyC": "钢模数据修改及模具厂技术对接",
+          "HXeR2ae": "宾利飞驰13后款升级项目",
+          "KVMmGS9": "需重点关注钢模数据的精度，确保与原厂图纸一致；模具厂沟通需明确交期和试模时间。数据已经发给模具厂评估初步成本，但不是最终数据",
+          "X1vW3fU": "2026-04-11T00:00:00+08:00",
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "672660400436941641"
+            },
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "ircVu7Khmk"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 3 record(s) from table 8cqzyyi in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}

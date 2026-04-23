@@ -1,0 +1,25 @@
+人员查询
+
+Usage:
+  dws contact user [flags]
+  dws contact user [command]
+
+Available Commands:
+  get           批量获取用户详情
+  get-self      获取当前用户信息
+  search        按关键词搜索用户
+  search-mobile 按手机号搜索用户
+
+Flags:
+  -h, --help   help for user
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws contact user [command] --help" for more information about a command.

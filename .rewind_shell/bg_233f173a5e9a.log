@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "error": {
+    "code": "InvalidRequest.ResourceNotFound",
+    "message": "The requested resource was not found by the identifier '6G33B0'. Please fix the identifier and try again.",
+    "retryable": false,
+    "type": "USER_ERROR"
+  },
+  "meta": {},
+  "status": "error",
+  "summary": "Failed to create records",
+  "trace_id": "213ee25c17755689129374350e0acf"
+}

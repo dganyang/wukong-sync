@@ -1,0 +1,29 @@
+{
+  "robotList": [
+    {
+      "robotCode": "dingdwqpkdvyay8zon6w",
+      "robotName": "乾润AI头子"
+    },
+    {
+      "robotCode": "dinghxrydtxpzuohz5ow",
+      "robotName": "两亿"
+    },
+    {
+      "robotCode": "dingwi6tll4cveibwbit",
+      "robotName": "两亿"
+    },
+    {
+      "robotCode": "dingj69y9bfqdmujnqjz",
+      "robotName": "openclaw2"
+    },
+    {
+      "robotCode": "dingpkfbc5jr1txg4ql5",
+      "robotName": "雅典娜"
+    },
+    {
+      "robotCode": "dingazefqtkfqk9ui3vx",
+      "robotName": "刘邦"
+    }
+  ],
+  "success": true
+}

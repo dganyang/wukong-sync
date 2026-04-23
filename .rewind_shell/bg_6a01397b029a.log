@@ -1,0 +1,24 @@
+管理钉钉AI听记：查询列表、获取详情、摘要、转写、待办、关键字，以及修改标题。
+
+Usage:
+  dws minutes [flags]
+  dws minutes [command]
+
+Available Commands:
+  get         获取听记内容
+  list        听记列表
+  update      更新听记信息
+
+Flags:
+  -h, --help   help for minutes
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)
+
+Use "dws minutes [command] --help" for more information about a command.

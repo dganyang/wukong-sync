@@ -1,0 +1,42 @@
+{
+  "data": {
+    "failedCount": 0,
+    "results": [
+      {
+        "fieldId": "coc9uoX",
+        "fieldName": "项目类型",
+        "success": true
+      },
+      {
+        "fieldId": "T3zhICO",
+        "fieldName": "目标金额",
+        "success": true
+      },
+      {
+        "fieldId": "XqUHuYD",
+        "fieldName": "当前完成率",
+        "success": true
+      },
+      {
+        "fieldId": "QBbwQ9x",
+        "fieldName": "开始日期",
+        "success": true
+      },
+      {
+        "fieldId": "W5Ym1Uv",
+        "fieldName": "结束日期",
+        "success": true
+      },
+      {
+        "fieldId": "yvSI8us",
+        "fieldName": "关联客户",
+        "success": true
+      }
+    ],
+    "successCount": 6
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Processed 6 fields for table wsKdaJ0: 6 succeeded, 0 failed"
+}

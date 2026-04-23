@@ -1,0 +1,8 @@
+total 24
+drwxr-xr-x@   7 misszhang  staff   224  4  2 23:40 .
+drwxr-xr-x@ 177 misszhang  staff  5664  4  8 22:03 ..
+-rw-r--r--@   1 misszhang  staff     1  4  2 23:40 .gitignore
+drwxr-xr-x@  14 misszhang  staff   448  4  2 23:40 bin
+-rw-r--r--@   1 misszhang  staff    43  4  2 23:40 CACHEDIR.TAG
+drwxr-xr-x@   3 misszhang  staff    96  4  2 23:40 lib
+-rw-r--r--@   1 misszhang  staff   158  4  2 23:40 pyvenv.cfg

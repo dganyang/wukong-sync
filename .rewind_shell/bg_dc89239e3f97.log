@@ -1,0 +1,30 @@
+--group 指定群聊 ID 发群消息；--user 指定用户 userId 发单聊；--open-dingtalk-id 指定用户 openDingTalkId 发单聊。三者只能选其一，不能同时指定。消息内容为位置参数，支持 Markdown。可选 --title 作为消息标题。
+
+Usage:
+  dws chat message send [flags]
+
+Examples:
+  dws chat message send --group <openconversation_id> "hello"
+  dws chat message send --user <userId> "请查收"
+  dws chat message send --open-dingtalk-id <openDingTalkId> "请查收"
+  dws chat message send --group <openconversation_id> --title "周报提醒" "请大家本周五前提交周报"
+  # 查询群 ID: dws chat search --query "群名"
+  # 查询 userId: dws contact user search --keyword "姓名"
+
+Flags:
+      --at-all                    @所有人（仅群聊时生效，可选）,设置时，消息内容中一定要包含对应的占位符<@all>
+      --at-users string           @指定成员的 userId 列表，逗号分隔（仅群聊时生效，可选）,设置--at-users userId1,userId2时，消息内容中一定要包含对应格式的占位符<@userId1> <@userId2>
+      --group string              群聊 openconversation_id（群聊时必填）
+  -h, --help                      help for send
+      --open-dingtalk-id string   接收人 openDingTalkId（单聊时与 --user 二选一，适用于无法获取 userId 的场景）
+      --title string              消息标题，显示在消息列表（可选，默认「消息」） (default "消息")
+      --user string               接收人 userId（单聊时与 --open-dingtalk-id 二选一）
+
+Global Flags:
+      --debug           显示调试日志
+      --dry-run         预览操作内容，不实际执行
+  -f, --format string   输出格式: json|table|raw (default "table")
+      --mock            使用 Mock 数据 (开发调试用)
+      --timeout int     HTTP 请求超时时间 (秒) (default 30)
+  -v, --verbose         显示详细日志
+  -y, --yes             跳过确认提示 (AI Agent 模式)

@@ -1,0 +1,8 @@
+  提取待办: 7632756964323435363333363731303330355f32343636323332315f35
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace/scripts/minutes_extract_todos.py", line 110, in <module>
+    main()
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/.skills/bundled/dingtalk-workspace/scripts/minutes_extract_todos.py", line 88, in main
+    t['_source'] = title
+    ~^^^^^^^^^^^
+TypeError: 'str' object does not support item assignment

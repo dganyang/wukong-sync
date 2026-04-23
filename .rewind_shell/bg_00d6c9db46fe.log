@@ -1,0 +1,22 @@
+📦 Packaging skill: .
+
+🔍 Validating skill...
+✅ Skill is valid!
+
+  Added: qianrun-weekly-review-skill/SKILL.md
+  Added: qianrun-weekly-review-skill/qianrun-weekly-review-skill.skill
+  Added: qianrun-weekly-review-skill/references/review_metrics.md
+  Added: qianrun-weekly-review-skill/scripts/run_eval.py
+  Added: qianrun-weekly-review-skill/scripts/package_skill.py
+  Added: qianrun-weekly-review-skill/scripts/quick_validate.py
+  Added: qianrun-weekly-review-skill/scripts/improve_description.py
+  Added: qianrun-weekly-review-skill/scripts/aggregate_benchmark.py
+  Added: qianrun-weekly-review-skill/scripts/__init__.py
+  Added: qianrun-weekly-review-skill/scripts/run_loop.py
+  Added: qianrun-weekly-review-skill/scripts/generate_report.py
+  Added: qianrun-weekly-review-skill/scripts/utils.py
+  Skipped: qianrun-weekly-review-skill/scripts/__pycache__/quick_validate.cpython-312.pyc
+  Skipped: qianrun-weekly-review-skill/scripts/__pycache__/package_skill.cpython-312.pyc
+  Skipped: qianrun-weekly-review-skill/scripts/__pycache__/__init__.cpython-312.pyc
+
+✅ Successfully packaged skill to: /Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/qianrun-weekly-review-skill/qianrun-weekly-review-skill.skill

@@ -1,0 +1,230 @@
+{
+  "data": {
+    "nextCursor": "yhykIUeUAi",
+    "records": [
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "腾龙智冷-方成：皮纹样件寄样品",
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "HkjtaFBloM",
+            "name": "待办"
+          }
+        },
+        "recordId": "7RmI1Bcuof"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "AI客户电话系统对接-完成找客户目标",
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          }
+        },
+        "recordId": "CziRReiTug"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "保存客户联系人电话18666454360",
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "i2yctPO7SL",
+            "name": "已完成"
+          },
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "DDx3CtgLrK"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "日本陈小姐来访行程确认",
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          }
+        },
+        "recordId": "KsTzfLbUGa"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "北京盛世汽车需求对接",
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          }
+        },
+        "recordId": "M2WzNDUpuH"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "发送AI电话系统资料至合作方微信群",
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "8DouNuIbQA",
+            "name": "待开始"
+          },
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "XEfgMSYGuC"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "AI获客系统训练进度监督",
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          }
+        },
+        "recordId": "XKeq7pHOuV"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "腾龙智冷-方成：皮纹样件寄样品",
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "HkjtaFBloM",
+            "name": "待办"
+          }
+        },
+        "recordId": "aoqRi7N8Bb"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "准备AI电话系统开通资料（营业执照、法人身份证、话术模板）",
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "bTvII6ZRiv"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "onfv9S81Wz",
+            "name": "高"
+          },
+          "4yk9yyC": "AI客户电话系统对接-完成找客户目标",
+          "X1vW3fU": "2026-04-07T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          }
+        },
+        "recordId": "hjj3ei2w35"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "W21kU8OrVV",
+            "name": "🔴紧急重要"
+          },
+          "4yk9yyC": "钢模数据修改及模具厂技术对接",
+          "X1vW3fU": "2026-04-11T00:00:00+08:00",
+          "z7vDlFl": [
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "672660400436941641"
+            },
+            {
+              "corpId": "dingda4d7dd798dbf58a35c2f4657eb6378f",
+              "userId": "manager7986"
+            }
+          ]
+        },
+        "recordId": "ircVu7Khmk"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "成都盈卡宋总样品物流跟进",
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          }
+        },
+        "recordId": "uxqsu41x2o"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "朋友圈懂行式互动建立技术信任",
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          }
+        },
+        "recordId": "yhykIUeUAi"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 13 record(s) from table 8cqzyyi in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}

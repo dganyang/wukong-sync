@@ -1,0 +1,151 @@
+{
+  "result": {
+    "hasMore": true,
+    "nextCursor": "d503c3f7db8073fbf078f945d5787ee72e85ad172cd86eaa129e9ba816347df2",
+    "offset": 0,
+    "total": 44,
+    "value": [
+      {
+        "extension": null,
+        "gmtCreateAt": "2024-01-22 21:33:12",
+        "memberCount": 3,
+        "openConversationId": "cidhtd+49LAZGDUJcKZzxkv7Q==",
+        "title": "广东乾润科技有限公司|钉钉OKR-叮当版服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2023-04-03 10:12:16",
+        "memberCount": 2,
+        "openConversationId": "cid/iYgPAHZwS9W1rRgCXlVfQ==",
+        "title": "广东乾润科技有限公司|授客学堂服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-12-31 04:25:55",
+        "memberCount": 5,
+        "openConversationId": "cid9Iwg2jlqIQeKfl7KJ+/pLw==",
+        "title": "广东乾润科技有限公司|钉钉专业版服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-12-03 08:29:58",
+        "memberCount": 4,
+        "openConversationId": "cidPJ5MEvHU36Z9s59cmNTxjQ==",
+        "title": "广东乾润科技有限公司|北极星绩效服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-11-16 17:10:59",
+        "memberCount": 2,
+        "openConversationId": "cidNKZFqp4ZAID3rzCW4UMbyg==",
+        "title": "广东乾润科技有限公司|宜搭服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-10-09 18:33:35",
+        "memberCount": 2,
+        "openConversationId": "cidUOKB59XqUbgVwDr8DI+qBw==",
+        "title": "广东乾润科技有限公司|Teambition服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-10-09 14:56:12",
+        "memberCount": 3,
+        "openConversationId": "cid29JodQlhQasAnLeL0UdigA==",
+        "title": "广东乾润科技TB共创客户"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-07-26 10:49:44",
+        "memberCount": 2,
+        "openConversationId": "cidiNb2+6Lf8KCAsFcl9XjAaw==",
+        "title": "广东乾润科技有限公司|源目标OKR服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-28 00:51:08",
+        "memberCount": 4,
+        "openConversationId": "cid7rRmf7iE9nLyawHjhVKwIw==",
+        "title": "广东乾润科技有限公司|Teambition 项目助手服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-27 18:30:20",
+        "memberCount": 2,
+        "openConversationId": "cidOtF5MKHCjX5bRvve4oNGSw==",
+        "title": "广东乾润科技有限公司|蒲公英OKR服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-27 17:25:20",
+        "memberCount": 1,
+        "openConversationId": "cidC056Hsq5aHUdgqHK9GetAQ==",
+        "title": "广东乾润科技有限公司|Tower协作服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-27 10:57:28",
+        "memberCount": 3,
+        "openConversationId": "cidFKIlAFS64tXlZoTzgt9gFg==",
+        "title": "广东乾润科技有限公司|功倍OKR服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-24 11:09:43",
+        "memberCount": 7,
+        "openConversationId": "cid435R0qLWTVni2XvGC16qzg==",
+        "title": "VIPC广东乾润科技有限公司|北极星OKR服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-24 10:50:20",
+        "memberCount": 2,
+        "openConversationId": "cidP3ETawh6VK8VgFgQQmLELA==",
+        "title": "广东乾润科技有限公司|日事清服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-10 09:55:45",
+        "memberCount": 2,
+        "openConversationId": "cid1RjfduYb/zT3SIUhsiyX/Q==",
+        "title": "广东乾润科技有限公司|互成协作服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2022-06-10 09:26:19",
+        "memberCount": 2,
+        "openConversationId": "cidgJILqFF4q4cdXvFqaAYfqw==",
+        "title": "广东乾润科技有限公司|Teams OKR服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-12-23 10:23:53",
+        "memberCount": 3,
+        "openConversationId": "cid7zFMytexNcq16ej1/8YBDQ==",
+        "title": "广东乾润科技有限公司|维格表服务群@#"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-10-25 10:39:37",
+        "memberCount": 2,
+        "openConversationId": "cid83VK9A6fStxadt2LbEv2eg==",
+        "title": "广东乾润科技有限公司|智能绩效服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-08-27 13:54:11",
+        "memberCount": 5,
+        "openConversationId": "cidItcCTqn8cdUEEvnyjA5SLg==",
+        "title": "广东乾润科技有限公司|悦积分服务群"
+      },
+      {
+        "extension": null,
+        "gmtCreateAt": "2021-05-05 08:26:20",
+        "memberCount": 1,
+        "openConversationId": "cidWsFZ5h3ACXwjmZX/91JjMQ==",
+        "title": "乾润组织文化"
+      }
+    ]
+  },
+  "success": true
+}

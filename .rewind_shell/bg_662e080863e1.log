@@ -1,0 +1,32 @@
+============================================================
+🔧 三维数据分析工具 - 乾润科技
+============================================================
+
+📁 模型文件：d.stp
+   文件大小：26.91 MB
+📁 输出目录：/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/3d_analysis_output
+
+【步骤 1/3】获取六视图...
+   正在调用 API...
+
+❌ 错误：Command '['curl', '-s', '-X', 'POST', 'http://42.121.217.152:18183/api/cad/parse/views', '-F', 'file=@/Users/misszhang/Desktop/d.stp', '--connect-timeout', '30', '--max-time', '120']' timed out after 120 seconds
+Traceback (most recent call last):
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/analyze_3d_model.py", line 238, in <module>
+    main()
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/analyze_3d_model.py", line 122, in main
+    views_resp = run_curl(API_VIEWS, str(model_file))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/users/user-63be64ac827428b23a4391bd26807f93/workspace/analyze_3d_model.py", line 24, in run_curl
+    result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/Users/misszhang/.real/.bin/python-3.12-mac-arm64/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['curl', '-s', '-X', 'POST', 'http://42.121.217.152:18183/api/cad/parse/views', '-F', 'file=@/Users/misszhang/Desktop/d.stp', '--connect-timeout', '30', '--max-time', '120']' timed out after 120 seconds

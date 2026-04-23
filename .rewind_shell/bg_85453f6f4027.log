@@ -1,0 +1,91 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "actions": [
+      "{\"mark\":[],\"value\":\"阿茂的轮毂盖需在周六前完成10套并交付\"}",
+      "{\"mark\":[],\"value\":\"老崔的三套3D新单样件最迟本周六发往喷油，确保周一可发货给客户\"}",
+      "{\"mark\":[],\"value\":\"山西项目样件最迟周六完成打磨并安排外发喷油，雷雕工艺需统一处理\"}",
+      "{\"mark\":[],\"value\":\"童丽项目加急打印件需周四返回，周五完成发货\"}",
+      "{\"mark\":[],\"value\":\"911门板和仪表需在周五与客户视频确认最终方案\"}",
+      "{\"mark\":[],\"value\":\"老师出风口喷油件需优先安排本周内分批外发，以应急组装需求\"}",
+      "{\"mark\":[],\"value\":\"丁丽项目修改后需进行打印测试，确保及时交付\"}",
+      "{\"mark\":[],\"value\":\"权伟琦客户报价及设计费沟通由发言人2负责跟进\"}",
+      "{\"mark\":[],\"value\":\"发言人1需统筹宾利翻转屏、桃木后壳及三连表等组件的一体化出货安排\"}",
+      "{\"mark\":[],\"value\":\"发言人1需每日发布朋友圈维护老客户，文案由杨楠辅助编辑但内容由其本人输出\"}"
+    ],
+    "dingtalkTodoList": [
+      {
+        "createdTime": 1133320,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646997",
+        "title": "丁丽项目修改后需进行打印测试，确保及时交付"
+      },
+      {
+        "createdTime": 1095920,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646996",
+        "title": "老师出风口喷油件需优先安排本周内分批外发，以应急组装需求"
+      },
+      {
+        "createdTime": 1030070,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546647000",
+        "title": "发言人1需每日发布朋友圈维护老客户，文案由杨楠辅助编辑但内容由其本人输出"
+      },
+      {
+        "createdTime": 944730,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646994",
+        "title": "童丽项目加急打印件需周四返回，周五完成发货"
+      },
+      {
+        "createdTime": 944730,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646998",
+        "title": "权伟琦客户报价及设计费沟通由发言人2负责跟进"
+      },
+      {
+        "createdTime": 828560,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646993",
+        "title": "山西项目样件最迟周六完成打磨并安排外发喷油，雷雕工艺需统一处理"
+      },
+      {
+        "createdTime": 794440,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646992",
+        "title": "老崔的三套3D新单样件最迟本周六发往喷油，确保周一可发货给客户"
+      },
+      {
+        "createdTime": 777850,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646991",
+        "title": "阿茂的轮毂盖需在周六前完成10套并交付"
+      },
+      {
+        "createdTime": 265110,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646999",
+        "title": "发言人1需统筹宾利翻转屏、桃木后壳及三连表等组件的一体化出货安排"
+      },
+      {
+        "createdTime": 112480,
+        "creatorUnionId": "",
+        "executorList": [],
+        "minutesTodoId": "1776262546646995",
+        "title": "911门板和仪表需在周五与客户视频确认最终方案"
+      }
+    ]
+  },
+  "success": true
+}

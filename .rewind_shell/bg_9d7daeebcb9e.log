@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "INPUT_MISSING_PARAM",
+    "exit_code": 3,
+    "message": "unknown subcommand \"members\" for \"dws contact dept\"\n  available: list-members, search\n  hint: dws contact dept --help"
+  }
+}

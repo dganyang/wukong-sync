@@ -1,0 +1,18 @@
+time=2026-04-03T23:59:58.404+08:00 level=INFO msg="calling tool (direct)" tool=create_fields server=aitable endpoint=https://mcp-gw.dingtalk.com/server/5f0d121611f14e878f7d42c3e32bf6c4a790d433066adae38c062a657c397047
+{
+  "data": {
+    "failedCount": 0,
+    "results": [
+      {
+        "fieldId": "jlo6nrg",
+        "fieldName": "大类",
+        "success": true
+      }
+    ],
+    "successCount": 1
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Processed 1 fields for table JcmCLyS: 1 succeeded, 0 failed"
+}

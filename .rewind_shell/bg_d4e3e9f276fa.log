@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"success\": false, \"deptUserList\": [], \"trace_id\": \"0b5deb3217758920644952140e0be6\"}"
+  }
+}

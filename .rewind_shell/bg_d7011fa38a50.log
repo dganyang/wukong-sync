@@ -1,0 +1,58 @@
+{
+  "data": {
+    "tables": [
+      {
+        "fields": [
+          {
+            "fieldId": "UMqcJXq",
+            "fieldName": "公司名称",
+            "type": "text"
+          },
+          {
+            "fieldId": "pzln8az",
+            "fieldName": "联系人",
+            "type": "text"
+          },
+          {
+            "fieldId": "qRymiFC",
+            "fieldName": "职位",
+            "type": "text"
+          },
+          {
+            "fieldId": "lOQ4qP5",
+            "fieldName": "手机号",
+            "type": "text"
+          },
+          {
+            "fieldId": "chxVDOz",
+            "fieldName": "客户等级",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "QSXGkd4",
+            "fieldName": "合作状态",
+            "type": "singleSelect"
+          },
+          {
+            "fieldId": "naAf3MV",
+            "fieldName": "项目表 1",
+            "type": "bidirectionalLink"
+          }
+        ],
+        "tableId": "8BwE5FZ",
+        "tableName": "客户表",
+        "views": [
+          {
+            "type": "Grid",
+            "viewId": "5OohJh4",
+            "viewName": "表格视图"
+          }
+        ]
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Got 1 tables from base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3. URL rules: AI 表格数据表访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}; AI 表格视图访问地址: https://docs.dingtalk.com/i/nodes/{baseId}?iframeQuery=sheetId%3D{tableId}%26viewId%3D{viewId}. User-facing guidance: 面向用户时要以人为本、友好直观，优先展示 **实体名称**、可点击链接和必要上下文，尽量隐藏 `baseId`、`tableId`、`viewId`、`dashboardId`、`documentId` 等技术细节；除非用户明确索要或排障必须，否则不要直接呈现这些 ID。"
+}

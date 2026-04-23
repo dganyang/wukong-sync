@@ -1,0 +1,11 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "hasMore": false,
+    "itemList": [],
+    "offset": ""
+  },
+  "success": true
+}

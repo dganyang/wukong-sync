@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "MCP_TOOL_ERROR",
+    "exit_code": 1,
+    "message": "{\"success\": false, \"error\": \"请求超时\", \"message\": \"请求超时。服务响应较慢，请稍后重试\", \"code\": \"TIMEOUT_ERROR\", \"retryable\": true, \"trace_id\": \"0b5deb3217752319717412395e0c49\"}"
+  }
+}

@@ -1,0 +1,130 @@
+=== COMMAND ===
+dws aitable record query --base-id N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3 --table-id 8cqzyyi --record-ids uxqsu41x2o,yhykIUeUAi,KsTzfLbUGa,XKeq7pHOuV,M2WzNDUpuH --format json
+=== STDOUT ===
+{
+  "data": {
+    "nextCursor": "yhykIUeUAi",
+    "records": [
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "成都盈卡宋总样品物流跟进",
+          "HXeR2ae": "关联成都盈卡宋总项目",
+          "KVMmGS9": "上午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "1.5"
+        },
+        "recordId": "uxqsu41x2o"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "LhoFi8ju0e",
+            "name": "P0"
+          },
+          "4yk9yyC": "朋友圈懂行式互动建立技术信任",
+          "HXeR2ae": "关联成都盈卡宋总项目",
+          "KVMmGS9": "上午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "LlK7NkV9Vu",
+            "name": "进行中"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "1"
+        },
+        "recordId": "yhykIUeUAi"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "日本陈小姐来访行程确认",
+          "HXeR2ae": "关联日本陈小姐项目",
+          "KVMmGS9": "上午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "0.5"
+        },
+        "recordId": "KsTzfLbUGa"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "AI获客系统训练进度监督",
+          "HXeR2ae": "关联Clawbot AI获客系统项目",
+          "KVMmGS9": "下午时段执行",
+          "WUZ0UGM": {
+            "id": "S1BdPjb6sB",
+            "name": "内部研发"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "2"
+        },
+        "recordId": "XKeq7pHOuV"
+      },
+      {
+        "cells": {
+          "1oCq9Vd": {
+            "id": "oeZ6wqvWSg",
+            "name": "P1"
+          },
+          "4yk9yyC": "北京盛世汽车需求对接",
+          "HXeR2ae": "关联北京盛世汽车项目",
+          "KVMmGS9": "下午时段执行",
+          "WUZ0UGM": {
+            "id": "I01AwAIa3y",
+            "name": "客户跟进"
+          },
+          "X1vW3fU": "2026-04-09T00:00:00+08:00",
+          "pUhRAgC": {
+            "id": "VbPRHIDElI",
+            "name": "未开始"
+          },
+          "pf3uvvg": "2026年第15周",
+          "w0JXBqR": "1"
+        },
+        "recordId": "M2WzNDUpuH"
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "summary": "Successfully queried 5 record(s) from table 8cqzyyi in base N7dx2rn0Jb2NP0p3S6PEmMOoJMGjLRb3"
+}
+=== STDERR ===

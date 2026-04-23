@@ -1,0 +1,3 @@
+ChatbotHandler TOPIC: None
+ChatbotHandler 所有属性:
+  - TOPIC_CARD_CALLBACK = /v1.0/card/instances/callback
