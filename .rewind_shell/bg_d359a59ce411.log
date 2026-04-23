@@ -1,0 +1,10 @@
+2026年 4月23日 星期四 10时06分57秒 CST: 同步成功。
+2026年 4月23日 星期四 10时39分20秒 CST: 同步成功。
+2026年 4月23日 星期四 11时10分23秒 CST: 同步成功。
+2026年 4月23日 星期四 11时41分02秒 CST: 同步成功。
+2026年 4月23日 星期四 12时11分41秒 CST: 同步成功。
+2026年 4月23日 星期四 12时42分25秒 CST: 同步成功。
+[2026-04-23 12:42:32] sync_push.sh 执行结果: 本地提交成功，但远程推送失败。错误: fatal: could not read Username for 'https://github.com': Device not configured。建议配置 Git Credential Helper 或检查远程仓库认证设置。
+2026年 4月23日 星期四 13时13分12秒 CST: 同步成功。
+2026年 4月23日 星期四 13时43分55秒 CST: 同步成功。
+2026年 4月23日 星期四 13时44分02秒 CST: [ERROR] 推送失败 - fatal: could not read Username for 'https://github.com': Device not configured。原因：远程仓库地址为占位符且缺少 GitHub 认证凭据。
