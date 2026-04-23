@@ -1,0 +1,9 @@
+[2026-04-23 14:14:42] 同步失败：
+错误信息：fatal: could not read Username for 'https://github.com': Device not configured
+原因分析：
+1. 脚本中的远程仓库地址仍为占位符 `https://github.com/yourname/wukong-sync.git`，需替换为实际有效的 GitHub 仓库地址。
+2. HTTPS 推送缺少认证凭据（如 Personal Access Token）。由于沙箱环境无法配置交互式登录或 osxkeychain，建议：
+   - 方案 A：将远程地址更改为 SSH 格式（如 `git@github.com:username/repo.git`），并确保已配置 SSH Key。
+   - 方案 B：在远程 URL 中嵌入 Token（注意安全性）：`https://<USERNAME>:<TOKEN>@github.com/username/repo.git`。
+
+当前状态：本地提交已完成 (Commit ID: b4d781a)，但推送到远程仓库失败。
