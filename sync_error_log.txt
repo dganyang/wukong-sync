@@ -7,3 +7,8 @@
    - 方案 B：在远程 URL 中嵌入 Token（注意安全性）：`https://<USERNAME>:<TOKEN>@github.com/username/repo.git`。
 
 当前状态：本地提交已完成 (Commit ID: b4d781a)，但推送到远程仓库失败。
+--- [2026-04-23 14:45:31] Sync Attempt Failed ---
+Error: fatal: could not read Username for 'https://github.com': Device not configured
+Reason: Missing authentication credentials (PAT or SSH Key) for HTTPS push.
+Status: Local commit created (ID: 352c506), but remote push failed.
+Action Required: Configure Git credentials or switch to SSH protocol.
